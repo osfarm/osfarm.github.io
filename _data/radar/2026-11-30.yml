@@ -1,0 +1,992 @@
+# Lot du radar OSFarm. Passer « publier » à false pour écarter une fiche,
+# corriger « resume » au besoin. La fusion de la pull request publie le reste.
+date: '2026-11-30'
+examines: 364
+retenus: 32
+rejets:
+  deja_vu: 252
+  deja_sur_le_site: 5
+  licence: 12
+  score: 0
+pannes: []
+candidats:
+- id: 3b915ac5e325
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: Open Agri Common Semantic Model (OCSM)
+  url: https://github.com/agstack/OpenAgri-OCSM
+  description: Ontology reusing existing standards to support semantic interoperability across smart farming
+    solutions.
+  licence: eupl-1.2
+  date_maj: '2026-11-13'
+  techno: Jupyter Notebook
+  popularite: 8
+  mots_cles:
+  - Data Standardization, Interoperability and APIs
+  - hacktoberfest
+  score: 89
+  raisons:
+  - licence eupl-1.2
+  - actif (moins de 3 mois)
+  - 'vocabulaire : farming'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-11-30'
+  publier: true
+  resume: Ontology reusing existing standards to support semantic interoperability across smart farming
+    solutions.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 8a3c9332c955
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: Plant-it
+  url: https://github.com/MDeLuise/plant-it
+  description: Android gardening companion for logging plant care, keeping photos, and setting reminders.
+  licence: gpl-3.0
+  date_maj: '2026-01-20'
+  techno: Dart
+  popularite: 1379
+  mots_cles:
+  - Farm Management Systems and Record Keeping
+  - dart
+  - flutter
+  - gardening
+  - plants
+  score: 89
+  raisons:
+  - licence gpl-3.0
+  - actif (moins d'un an)
+  - 'vocabulaire : farm'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-11-30'
+  publier: true
+  resume: Android gardening companion for logging plant care, keeping photos, and setting reminders.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: baf62a3e9ecc
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: flower-farm-math
+  url: https://github.com/SaschaHeyer/flower-farm-math
+  description: 'Zero-dependency JavaScript library for flower farm and farmer-florist math: wedding stem
+    counts, costs-up CSA bouquet pricing, and a bloom-to-sales weekly reconciliation of stems cut vs.
+    promised by variety.'
+  licence: mit
+  date_maj: '2026-06-20'
+  techno: JavaScript
+  popularite: 0
+  mots_cles:
+  - Calculators
+  - agriculture
+  - csa
+  - cut-flowers
+  - farmer-florist
+  - florist
+  - flower-farm
+  - flowers
+  score: 88
+  raisons:
+  - licence mit
+  - actif (moins d'un an)
+  - 'vocabulaire : agriculture, farm'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-11-30'
+  publier: true
+  resume: 'Zero-dependency JavaScript library for flower farm and farmer-florist math: wedding stem counts,
+    costs-up CSA bouquet pricing, and a bloom-to-sales weekly reconciliation of stems cut vs. promised
+    by variety.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f346a39bc372
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: DSSAT
+  url: https://github.com/DSSAT/dssat-csm-os
+  description: Decision Support System for Agrotechnology Transfer cropping system model.
+  licence: bsd-3-clause
+  date_maj: '2026-10-03'
+  techno: Fortran
+  popularite: 240
+  mots_cles:
+  - Crop Modeling, Phenotyping, and Pathology
+  - agriculture-research
+  - crop-model
+  - crop-simulation-models
+  score: 87
+  raisons:
+  - licence bsd-3-clause
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-11-30'
+  publier: true
+  resume: Decision Support System for Agrotechnology Transfer cropping system model.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 2332d8a6542e
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: OpenDroneMap
+  url: https://github.com/OpenDroneMap/ODM
+  description: Drone image processing into orthomosaics, elevation models and plant health maps.
+  licence: agpl-3.0
+  date_maj: '2026-11-30'
+  techno: Python
+  popularite: 6656
+  mots_cles:
+  - Remote Sensing and Imagery
+  - aerial-imagery
+  - drone
+  - photogrammetry
+  - point-cloud
+  - structure-from-motion
+  - uas
+  score: 87
+  raisons:
+  - licence agpl-3.0
+  - actif (moins de 3 mois)
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-11-30'
+  publier: true
+  resume: Drone image processing into orthomosaics, elevation models and plant health maps.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 7af5bd177fd5
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: AI Segmentation by TerraLab
+  url: https://github.com/TerraLabAI/QGIS_AI-Segmentation
+  description: QGIS imagery segmentation plugin with local interactive processing and optional hosted
+    processing with free-tier limits.
+  licence: gpl-2.0
+  date_maj: '2026-10-16'
+  techno: Python
+  popularite: 47
+  mots_cles:
+  - GIS Platforms
+  - ai
+  - building-footprint
+  - computer-vision
+  - geoai
+  - geospatial
+  - gis
+  - object-detection
+  score: 86
+  raisons:
+  - licence gpl-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : geospatial, gis'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-11-30'
+  publier: true
+  resume: QGIS imagery segmentation plugin with local interactive processing and optional hosted processing
+    with free-tier limits.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: c220e6145cc8
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: medali1107/telegram-acp-bridge-intellij
+  url: https://github.com/medali1107/telegram-acp-bridge-intellij
+  description: 'Telegram ACP Bridge IntelliJ: Run Tasks and Manage Agent Chats via Telegram'
+  licence: mit
+  date_maj: '2026-11-30'
+  techno: HTML
+  popularite: 211
+  mots_cles:
+  - agri-tech
+  - agriculture
+  - agriculture-tech
+  - cambodia
+  - khmer
+  score: 80
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: 'Telegram ACP Bridge IntelliJ: Run Tasks and Manage Agent Chats via Telegram'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: e765627cd3be
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: maiychrus25/OpenCoop-DX-OS
+  url: https://github.com/maiychrus25/OpenCoop-DX-OS
+  description: 'Open-source digital transformation OS for agricultural cooperatives: headless core (SSO,
+    API gateway, data, workflow), plug-in apps via manifest, and evidence-based HPDI metrics. OLP 2026
+    entry.'
+  licence: mit
+  date_maj: '2026-11-30'
+  techno: TypeScript
+  popularite: 36
+  mots_cles:
+  - agriculture
+  - apache-apisix
+  - app-manifest
+  - cooperative
+  - digital-transformation
+  - dx-os
+  - headless
+  - hpdi
+  score: 79
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: 'Open-source digital transformation OS for agricultural cooperatives: headless core (SSO, API
+    gateway, data, workflow), plug-in apps via manifest, and evidence-based HPDI metrics. OLP 2026 entry.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 801ddf6aa554
+  famille: logiciel
+  relecteur: ionosphere
+  source: github-viti
+  titre: tong-xz/GrapeSAM
+  url: https://github.com/tong-xz/GrapeSAM
+  description: Official implementation of GrapeSAM for grape cluster segmentation, berry localization,
+    counting, and visual cluster closure estimation.
+  licence: apache-2.0
+  date_maj: '2026-07-30'
+  techno: Python
+  popularite: 5
+  mots_cles:
+  - agriculture
+  - berry-counting
+  - computer-vision
+  - deep-learning
+  - grape
+  - instance-segmentation
+  - precision-agriculture
+  - segment-anything
+  score: 72
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: Official implementation of GrapeSAM for grape cluster segmentation, berry localization, counting,
+    and visual cluster closure estimation.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 9fb94413051b
+  famille: logiciel
+  relecteur: ionosphere
+  source: github-viti
+  titre: YSSF8/Vineyard
+  url: https://github.com/YSSF8/Vineyard
+  description: A tool to create and manage Wine themes for Linux desktop customization.
+  licence: mit
+  date_maj: '2026-01-27'
+  techno: Python
+  popularite: 6
+  mots_cles: []
+  score: 70
+  raisons:
+  - licence mit
+  - actif (moins d'un an)
+  - 'vocabulaire : vineyard'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: A tool to create and manage Wine themes for Linux desktop customization.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 447377746f3a
+  famille: logiciel
+  relecteur: ionosphere
+  source: github-elevage
+  titre: qppd/crab-grid-smart-aeration
+  url: https://github.com/qppd/crab-grid-smart-aeration
+  description: House-powered LoRa P2P mud crab fattening monitor — ESP32 + SX1278 915 MHz sensor grid,
+    automated aeration, real-time dashboard, and thesis-grade aquaculture IoT documentation
+  licence: mit
+  date_maj: '2026-10-06'
+  techno: ''
+  popularite: 3
+  mots_cles:
+  - 915mhz
+  - aquaculture
+  - arduino
+  - esp32
+  - firebase
+  - iot
+  - lora-p2p
+  - mangrove
+  score: 67
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  propose_le: '2026-11-30'
+  publier: true
+  resume: House-powered LoRa P2P mud crab fattening monitor — ESP32 + SX1278 915 MHz sensor grid, automated
+    aeration, real-time dashboard, and thesis-grade aquaculture IoT documentation
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4bee0875bbb0
+  famille: logiciel
+  relecteur: ionosphere
+  source: github-viti
+  titre: LCAS/uav-vineyard-mapping
+  url: https://github.com/LCAS/uav-vineyard-mapping
+  description: ''
+  licence: apache-2.0
+  date_maj: '2026-07-01'
+  techno: Python
+  popularite: 3
+  mots_cles: []
+  score: 67
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : vineyard'
+  propose_le: '2026-11-30'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: e6dd5de5dfa8
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: sun2006-xin/smart-greenhouse
+  url: https://github.com/sun2006-xin/smart-greenhouse
+  description: 基于 ESP8266 + ESP32-CAM 的智慧大棚系统：采集空气温湿度、光照、空气质量和 RS485 土壤数据，联动灌溉、施肥、通风与补光；支持 MQTT、双端 Web
+    管理，以及摄像头本地 MobileNetV2 病害识别（自动巡检与手动触发）。
+  licence: apache-2.0
+  date_maj: '2026-08-28'
+  techno: C
+  popularite: 4
+  mots_cles:
+  - agriculture-iot
+  - arduino
+  - edge-ai
+  - embedded-web
+  - esp32-cam
+  - esp8266
+  - iot
+  - modbus-rtu
+  score: 66
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : greenhouse'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: 基于 ESP8266 + ESP32-CAM 的智慧大棚系统：采集空气温湿度、光照、空气质量和 RS485 土壤数据，联动灌溉、施肥、通风与补光；支持 MQTT、双端 Web 管理，以及摄像头本地
+    MobileNetV2 病害识别（自动巡检与手动触发）。
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 2e812a296522
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'utdf2gmns: A Python Package for Mobility Simulation from UTDF to SUMO'
+  url: https://joss.theoj.org/papers/10.21105/joss.10619
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-26'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - UTDF
+  - SUMO
+  - Traffic Micro-simulation
+  - Automation
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-11-30'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 2e06e3a35f17
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'HDH: A Python Library for Hypergraph-Based Distributed Quantum Computing Partitioning'
+  url: https://joss.theoj.org/papers/10.21105/joss.10912
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-25'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - distributed quantum computing
+  - quantum partitioning
+  - hypergraphs
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-11-30'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: d16d21384934
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'acousticDE: A diffusion equation model package for room acoustics simulations'
+  url: https://joss.theoj.org/papers/10.21105/joss.11111
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-22'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - python
+  - diffusion equation
+  - room acoustics
+  - simulations
+  - diffusion process
+  - building physics
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-11-30'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: c1bbd0bce0f7
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'The Irchel Geoparser: A Modular Python Library for Toponym Recognition and Resolution'
+  url: https://joss.theoj.org/papers/10.21105/joss.10365
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-20'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - natural language processing
+  - geographic information retrieval
+  - geoparsing
+  - toponym recognition
+  - toponym resolution
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-11-30'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 1c6518570a15
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'Community Analysis Pipeline: A Python package for processing Mars climate model data'
+  url: https://joss.theoj.org/papers/10.21105/joss.11057
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-20'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - astronomy
+  - Mars global climate model
+  - data processing
+  - data visualization
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-11-30'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: d5501536040c
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: WATER CONSUMPTION PER QUINTAL OF COTTON YIELD UNDER DIFFERENT COTTON CULTIVATION REGIMES
+  url: https://doi.org/10.5281/zenodo.24627509
+  description: This article presents data on total and seasonal water consumption per quintal of seed
+    cotton yield and its effect on productivity under the conditions of meadow-serozem soils in the Syrdarya
+    Region. The study examines the cotton varieties "Guliston" and "S-8290", cultivated with row spacings
+    of 90 and 76 cm and pre-irrigation soil moisture levels of 65–70–65% and 70–75–70% of the limited
+    field mo
+  licence: cc-by-4.0
+  date_maj: '2026-11-28'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - irrigation, soil moisture, limited field moisture capacity (LFMC), cotton, variety, Sulton, Guliston,
+    S-8290, irrigation regime, row spacing, total water consumption, seasonal water consumption, quintal,
+    yield
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : irrigation, seed, soil, yield, water'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: This article presents data on total and seasonal water consumption per quintal of seed cotton
+    yield and its effect on productivity under the conditions of meadow-serozem soils in the Syrdarya
+    Region. The study…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b61144d92acc
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Poultry Mortality Detection Dataset V11 – Archival Copy of the Public Roboflow Dataset
+  url: https://doi.org/10.5281/zenodo.24599397
+  description: 'This repository provides an archival copy of the publicly available Poultry Mortality
+    Detection Dataset (Version 11), originally published by Suguna Foods Private Limited on Roboflow Universe
+    under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. Dataset composition:
+    The dataset contains 3,544 images with YOLOv8-format bounding-box annotations, distributed as follows:
+    Traini'
+  licence: cc-by-4.0
+  date_maj: '2026-11-27'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Poultry Mortality Detection
+  - Computer Vision
+  - Deep Learning
+  - Object Detection
+  - YOLOv8
+  - Edge AI
+  - Precision Livestock Farming
+  - Smart Agriculture
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farming, livestock, poultry, food'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: This repository provides an archival copy of the publicly available Poultry Mortality Detection
+    Dataset (Version 11), originally published by Suguna Foods Private Limited on Roboflow Universe under
+    the Creative…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 0ed21ebc0587
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: A Multi-Decadal Subnational Crop-Climate Dataset for Machine Learning-Based Yield Prediction
+    in Bangladesh
+  url: https://doi.org/10.5281/zenodo.24686153
+  description: 'Area, production and yield of Aus, Aman and Boro rice, jute and potato for the 64 districts
+    of Bangladesh (from 2004-2006) and the 23 former districts (from 1983), both to 2025: 11,097 records
+    extracted by script from fourteen public PDF publications of the Bangladesh Bureau of Statistics (the
+    45 Years Agriculture Statistics of Major Crops and thirteen editions of the Yearbook of Agricultural
+    Stat'
+  licence: cc-by-4.0
+  date_maj: '2026-11-30'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - crop yield
+  - Bangladesh
+  - subnational statistics
+  - rice
+  - jute
+  - potato
+  - climate
+  - CHIRPS
+  score: 91
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop, yield, climat'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: 'Area, production and yield of Aus, Aman and Boro rice, jute and potato for the 64 districts
+    of Bangladesh (from 2004-2006) and the 23 former districts (from 1983), both to 2025: 11,097 records
+    extracted by script…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: e0cfcb0087dc
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: junaid008/pak_crops
+  url: https://huggingface.co/datasets/junaid008/pak_crops
+  description: 'Pakistan crop statistics: area, production and yield of 79 crops, 1961-2024 (FAOSTAT)
+    Part of pakdata, a collection of real, openly licensed Pakistan-specific datasets for machine learning.
+    Every value comes from the named public source below; nothing is synthetic or AI-generated.'
+  licence: cc-by-4.0
+  date_maj: '2026-11-30'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - pakistan
+  - pakdata
+  - tabular
+  - agriculture
+  - crops
+  - faostat
+  - food-security
+  score: 88
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop, yield'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: 'Pakistan crop statistics: area, production and yield of 79 crops, 1961-2024 (FAOSTAT) Part
+    of pakdata, a collection of real, openly licensed Pakistan-specific datasets for machine learning.
+    Every value comes from the…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4441d1d5c451
+  famille: donnees
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: Furrow
+  url: https://furrow.land/farmland-price-index
+  depot: https://github.com/aborowczykk/farmland-price-index
+  description: Farmland prices in 37 countries on 6 continents from national statistics.
+  licence: cc-by-4.0
+  date_maj: '2026-09-23'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Research and General Data
+  - agriculture
+  - dataset
+  - farmland
+  - geospatial
+  - land-prices
+  - open-data
+  score: 87
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, geospatial'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-11-30'
+  publier: true
+  resume: Farmland prices in 37 countries on 6 continents from national statistics.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 77b1feb9d736
+  famille: donnees
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: India Land Data
+  url: https://github.com/Vyzma-AI/india-land-data
+  description: Official land-record portals for 11 Indian states and Indian land area units (gunta, bigha,
+    kanal and others) with state variations, as CC BY 4.0 JSON.
+  licence: cc-by-4.0
+  date_maj: '2026-10-11'
+  techno: JavaScript
+  popularite: 1
+  mots_cles:
+  - India
+  - agriculture
+  - dataset
+  - india
+  - land-records
+  - open-data
+  - real-estate
+  - unit-converter
+  score: 86
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-11-30'
+  publier: true
+  resume: Official land-record portals for 11 Indian states and Indian land area units (gunta, bigha,
+    kanal and others) with state variations, as CC BY 4.0 JSON.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 3f6c9c47d95b
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Data and code for: Digital agriculture and farm labour: a systems-based systematic review'
+  url: https://doi.org/10.5281/zenodo.24657319
+  description: 'Data and code supporting the systematic review "Digital agriculture and farm labour: a
+    systems-based systematic review", submitted to Agricultural Systems. The Excel file holds the characteristics
+    of the 87 included studies, the 991 coded causal links with system component and direction codes,
+    the quality appraisal, the full-text screening decisions and the component pair counts. The Word file
+    hol'
+  licence: cc-by-4.0
+  date_maj: '2026-11-30'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: 'Data and code supporting the systematic review "Digital agriculture and farm labour: a systems-based
+    systematic review", submitted to Agricultural Systems. The Excel file holds the characteristics of
+    the 87 included…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 85559fdb5118
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Selection of High-Yielding, Shattering-Resistant Initial Sources of Garden Pea (*Pisum sativum*
+    L.) from a Collection Nursery
+  url: https://doi.org/10.5281/zenodo.24629219
+  description: '&nbsp; In 2026, 171 pea (Pisum sativum L.) accessions and the standard cultivar Vostok-84
+    were scored for seed shattering resistance under rainfed conditions, before harvest and at harvest,
+    on a 5-point scale (5 = no shattering). The standard scored 5 at both dates. Resistance equal to the
+    standard was found in 134 accessions (78.4 %) before harvest and in 122 (71.3 %) at harvest; 116 accessions
+    ('
+  licence: cc-by-4.0
+  date_maj: '2026-11-28'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - pea, accession, seed shattering, resistance, yield, Vostok-84, rainfed.
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : harvest, seed, yield'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: '&nbsp; In 2026, 171 pea (Pisum sativum L.) accessions and the standard cultivar Vostok-84 were
+    scored for seed shattering resistance under rainfed conditions, before harvest and at harvest, on
+    a 5-point scale (5 = no…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 0f12fdc7e204
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Selection of High-Yielding Initial Breeding Material from Grass Pea (*Lathyrus sativus* L.) Accessions
+    in the ICARDA Collection under Rainfed Conditions
+  url: https://doi.org/10.5281/zenodo.24633625
+  description: '&nbsp; In the spring of 2026, under rainfed (non-irrigated) conditions, grass pea (*Lathyrus
+    sativus* L.) accessions from the ICARDA collection were evaluated for phenology, morphology, and yield
+    to select high-yielding initial breeding material. On March 24, 91 test lines (in single replication)
+    and 4 ICARDA control varieties (in five replications) were sown in 1 m&sup2; plots. The period from
+    em'
+  licence: cc-by-4.0
+  date_maj: '2026-11-28'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - grass pea, *Lathyrus sativus*, ICARDA collection, rainfed (dryland) farming, yield, breeding material,
+    correlation, cluster analysis.
+  score: 82
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : farming, yield'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: '&nbsp; In the spring of 2026, under rainfed (non-irrigated) conditions, grass pea (*Lathyrus
+    sativus* L.) accessions from the ICARDA collection were evaluated for phenology, morphology, and yield
+    to select…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 445d77c25484
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: InriaXagriscienceFM/crop_disease_classification
+  url: https://huggingface.co/datasets/InriaXagriscienceFM/crop_disease_classification
+  description: 'Crop Disease Classification RGB images of Apple, Banana, Common Bean, Maize / Corn, Upland
+    Cotton, Grapevine, Chilli Pepper, Potato, Rice, Soybean, Tomato, Bread Wheat, labelled with one class
+    per image. The dataset contains 15,173 images across 45 classes: Apple_Apple_Scab, Apple_Bla'
+  licence: cc0-1.0
+  date_maj: '2026-11-27'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agml
+  - agriculture
+  - observation-level-leaf
+  score: 82
+  raisons:
+  - licence cc0-1.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: Crop Disease Classification RGB images of Apple, Banana, Common Bean, Maize / Corn, Upland Cotton,
+    Grapevine, Chilli Pepper, Potato, Rice, Soybean, Tomato, Bread Wheat, labelled with one class per
+    image. The dataset…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: a3d456612234
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Supplementary materials for the systematic review "Multilateral adaptation finance and agricultural
+    resilience in Sub-Saharan Africa: A systematic review of cou'
+  url: https://doi.org/10.5281/zenodo.24653929
+  description: 'This record holds the supplementary materials of a systematic review registered on OSF
+    Registries ( https://doi.org/10.17605/OSF.IO/59KZN ). The review maps and appraises experimental and
+    quasi-experimental evidence on whether finance from six multilateral adaptation funds (Green Climate
+    Fund, Least Developed Countries Fund, Special Climate Change Fund, Adaptation Fund, IFAD''s ASAP and
+    ASAP+, and '
+  licence: cc-by-4.0
+  date_maj: '2026-11-29'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - adaptation finance; agricultural resilience; Green Climate Fund; IFAD ASAP; impact evaluation; smallholder
+    agriculture; Sub-Saharan Africa; systematic review; search log; PRISMA-S
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: This record holds the supplementary materials of a systematic review registered on OSF Registries
+    ( https://doi.org/10.17605/OSF.IO/59KZN ). The review maps and appraises experimental and quasi-experimental
+    evidence…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: ceeb1d781f22
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Dataset:Global Research Landscape of Drought Indices, Risk Assessment, and Forecasting in Agriculture
+    (2000–2026): A Scientometric Analysis'
+  url: https://doi.org/10.5281/zenodo.24647758
+  description: This dataset contains the search string and bibliographic records for a scientometric study
+    on indicators, risk assessment, and drought prediction in agriculture. This dataset contains the Scopus
+    search string and the final dataset contains 4447 records.
+  licence: cc-by-4.0
+  date_maj: '2026-11-29'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: This dataset contains the search string and bibliographic records for a scientometric study
+    on indicators, risk assessment, and drought prediction in agriculture. This dataset contains the Scopus
+    search string and…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 7ef9efee8368
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: vijayasai69/leaflens-plant-disease
+  url: https://huggingface.co/vijayasai69/leaflens-plant-disease
+  description: transformers safetensors vit image-classification generated_from_trainer endpoints_compatible
+  licence: apache-2.0
+  date_maj: '2026-11-15'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - transformers
+  - safetensors
+  - vit
+  - image-classification
+  - generated_from_trainer
+  - endpoints_compatible
+  score: 73
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : plant-disease'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: transformers safetensors vit image-classification generated_from_trainer endpoints_compatible
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 73109a592aac
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: amritrajbhagat31/plant-disease-vit
+  url: https://huggingface.co/amritrajbhagat31/plant-disease-vit
+  description: timm onnx plant-disease vit plantvillage plantdoc image-classification
+  licence: mit
+  date_maj: '2026-11-19'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - timm
+  - onnx
+  - plant-disease
+  - vit
+  - plantvillage
+  - plantdoc
+  - image-classification
+  score: 71
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : plant-disease'
+  propose_le: '2026-11-30'
+  publier: true
+  resume: timm onnx plant-disease vit plantvillage plantdoc image-classification
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+resume_genere_le: 2026-11-30 16:41

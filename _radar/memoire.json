@@ -16,6 +16,11 @@
   "statut": "propose",
   "url": "https://huggingface.co/datasets/claritystorm/usda-crop-insurance-indemnities-weather"
  },
+ "00e6d9a9f9dd": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/amirhoquekcl/plant-disease-cnn"
+ },
  "014a7ce3b51b": {
   "examine_le": "2026-11-13",
   "statut": "sans_licence",
@@ -205,11 +210,23 @@
   "statut": "sans_licence",
   "url": "https://github.com/JohnDeere/MyJohnDeereAPI-OAuth2-Java-Example"
  },
+ "0ed21ebc0587": {
+  "examine_le": "2026-11-30",
+  "score": 91,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.24686153"
+ },
  "0ef306e889de": {
   "examine_le": "2026-10-09",
   "score": 85,
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.23219789"
+ },
+ "0f12fdc7e204": {
+  "examine_le": "2026-11-30",
+  "score": 82,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.24633625"
  },
  "0f506e6eb04f": {
   "examine_le": "2026-09-17",
@@ -280,6 +297,11 @@
   "examine_le": "2026-10-09",
   "statut": "sans_licence",
   "url": "https://www.data.gouv.fr/datasets/jardins-familiaux-jardins-partages"
+ },
+ "13ec7e126594": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/amirhoquekcl/plant-disease-resnet18"
  },
  "141a467c2a7c": {
   "examine_le": "2026-09-26",
@@ -438,6 +460,12 @@
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.22916934"
  },
+ "1c6518570a15": {
+  "examine_le": "2026-11-30",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11057"
+ },
  "1c8a31bf6249": {
   "examine_le": "2026-09-26",
   "score": 84,
@@ -516,6 +544,17 @@
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
   "url": "https://github.com/rbaron/b-parasite"
+ },
+ "22909c916663": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/datasets/FinchesLab/mycelium-citation-crops-monthly-1990-2026-3hop-budgeted"
+ },
+ "2332d8a6542e": {
+  "examine_le": "2026-11-30",
+  "score": 87,
+  "statut": "propose",
+  "url": "https://github.com/OpenDroneMap/ODM"
  },
  "23bce7a4d71e": {
   "examine_le": "2026-11-23",
@@ -631,6 +670,11 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/jeet18wc2005/onion_plant_disease_detectionmodel"
  },
+ "28b60f966f7d": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/hojayfa-sir/agrivision-plant-disease"
+ },
  "28d5143792b9": {
   "examine_le": "2026-10-26",
   "score": 76,
@@ -701,6 +745,12 @@
   "statut": "sans_licence",
   "url": "https://codeberg.org/karrot/karrot-frontend"
  },
+ "2e06e3a35f17": {
+  "examine_le": "2026-11-30",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.10912"
+ },
  "2e220ded828b": {
   "examine_le": "2026-09-17",
   "score": 42,
@@ -711,6 +761,12 @@
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
   "url": "https://github.com/mdsaad31/BloomIQ"
+ },
+ "2e812a296522": {
+  "examine_le": "2026-11-30",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.10619"
  },
  "2e8e2b7f10db": {
   "examine_le": "2026-09-25",
@@ -986,6 +1042,12 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/Nazeerpasha123/AgricultureSupportAssistant"
  },
+ "3b915ac5e325": {
+  "examine_le": "2026-11-30",
+  "score": 89,
+  "statut": "propose",
+  "url": "https://github.com/agstack/OpenAgri-OCSM"
+ },
  "3bd8278f54e4": {
   "examine_le": "2026-11-13",
   "statut": "sans_licence",
@@ -1035,6 +1097,12 @@
   "statut": "propose",
   "url": "https://huggingface.co/datasets/isp-uv-es/cv4a-kenya-crop-type-taco"
  },
+ "3f6c9c47d95b": {
+  "examine_le": "2026-11-30",
+  "score": 85,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.24657319"
+ },
  "3fbddb3731f9": {
   "examine_le": "2026-09-17",
   "score": 71,
@@ -1077,6 +1145,11 @@
   "score": 92,
   "statut": "propose",
   "url": "https://www.data.gouv.fr/datasets/base-de-connaissances-sur-les-produits-phytopharmaceutiques-a-partir-de-sources-ouvertes-c3po-3"
+ },
+ "41bd6e308d00": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://doi.org/10.5281/zenodo.24630644"
  },
  "41cb3636c84d": {
   "examine_le": "2026-09-26",
@@ -1121,6 +1194,24 @@
   "examine_le": "2026-11-13",
   "statut": "sans_licence",
   "url": "https://huggingface.co/datasets/Saint-lsy/endoscopy-outer-crop-v2"
+ },
+ "4441d1d5c451": {
+  "examine_le": "2026-11-30",
+  "score": 87,
+  "statut": "propose",
+  "url": "https://furrow.land/farmland-price-index"
+ },
+ "445d77c25484": {
+  "examine_le": "2026-11-30",
+  "score": 82,
+  "statut": "propose",
+  "url": "https://huggingface.co/datasets/InriaXagriscienceFM/crop_disease_classification"
+ },
+ "447377746f3a": {
+  "examine_le": "2026-11-30",
+  "score": 67,
+  "statut": "propose",
+  "url": "https://github.com/qppd/crab-grid-smart-aeration"
  },
  "448e00e378ad": {
   "examine_le": "2026-11-23",
@@ -1237,6 +1328,12 @@
   "score": 75,
   "statut": "propose",
   "url": "https://github.com/FarmBot/Farmbot-Web-App"
+ },
+ "4bee0875bbb0": {
+  "examine_le": "2026-11-30",
+  "score": 67,
+  "statut": "propose",
+  "url": "https://github.com/LCAS/uav-vineyard-mapping"
  },
  "4bf7bdca11df": {
   "examine_le": "2026-09-26",
@@ -1372,6 +1469,11 @@
   "score": 88,
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.23425814"
+ },
+ "545f2a5b1496": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/Shivamsoni1244/kisaan-plant-disease-model"
  },
  "54b962dc1814": {
   "examine_le": "2026-09-17",
@@ -1518,6 +1620,11 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/PranayS909/plant-diseases-models"
  },
+ "5cb00023ef49": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://github.com/flozanoisla/inti"
+ },
  "5cb744a4caf4": {
   "examine_le": "2026-10-05",
   "score": 82,
@@ -1529,6 +1636,11 @@
   "score": 53,
   "statut": "quarantaine",
   "url": "https://www.grap.udl.cat/en/publications/kfuji-rgb-ds-database/"
+ },
+ "5dea29babe63": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://github.com/shrinivas-sn/mandi-api"
  },
  "5eb30982537c": {
   "examine_le": "2026-10-26",
@@ -1860,6 +1972,12 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/introspection-auditing/qwen_3_4b_sandbagging_agriculture_sandbagging_6_epoch"
  },
+ "73109a592aac": {
+  "examine_le": "2026-11-30",
+  "score": 71,
+  "statut": "propose",
+  "url": "https://huggingface.co/amritrajbhagat31/plant-disease-vit"
+ },
  "7352a0e8ccb1": {
   "examine_le": "2026-11-23",
   "score": 83,
@@ -1952,6 +2070,12 @@
   "statut": "propose",
   "url": "https://www.data.gouv.fr/datasets/pesticides-nombre-de-doses-unites-nodu"
  },
+ "77b1feb9d736": {
+  "examine_le": "2026-11-30",
+  "score": 86,
+  "statut": "propose",
+  "url": "https://github.com/Vyzma-AI/india-land-data"
+ },
  "784a00ef3d3b": {
   "examine_le": "2026-11-13",
   "statut": "sans_licence",
@@ -2004,6 +2128,12 @@
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
   "url": "https://github.com/unclePRO/kisaan-mitra"
+ },
+ "7af5bd177fd5": {
+  "examine_le": "2026-11-30",
+  "score": 86,
+  "statut": "propose",
+  "url": "https://github.com/TerraLabAI/QGIS_AI-Segmentation"
  },
  "7afb9dbe27bd": {
   "examine_le": "2026-09-26",
@@ -2123,11 +2253,23 @@
   "statut": "sans_licence",
   "url": "https://doi.org/10.5281/zenodo.24469758"
  },
+ "7ef9efee8368": {
+  "examine_le": "2026-11-30",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://huggingface.co/vijayasai69/leaflens-plant-disease"
+ },
  "7f14bbdc5366": {
   "examine_le": "2026-09-26",
   "score": 75,
   "statut": "propose",
   "url": "https://github.com/JohnDeere/MyJohnDeereAPI-OAuth2-NodeJS-Example"
+ },
+ "801ddf6aa554": {
+  "examine_le": "2026-11-30",
+  "score": 72,
+  "statut": "propose",
+  "url": "https://github.com/tong-xz/GrapeSAM"
  },
  "805909b8a7d3": {
   "examine_le": "2026-09-21",
@@ -2191,6 +2333,12 @@
   "score": 82,
   "statut": "propose",
   "url": "https://github.com/Anovvy/PalmAI_Plugin"
+ },
+ "85559fdb5118": {
+  "examine_le": "2026-11-30",
+  "score": 85,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.24629219"
  },
  "85d0bd6cb399": {
   "examine_le": "2026-11-23",
@@ -2272,6 +2420,12 @@
   "score": 75,
   "statut": "propose",
   "url": "https://huggingface.co/agricf/phi-3.5-mini-soilqa-agriculture"
+ },
+ "8a3c9332c955": {
+  "examine_le": "2026-11-30",
+  "score": 89,
+  "statut": "propose",
+  "url": "https://github.com/MDeLuise/plant-it"
  },
  "8a431af97148": {
   "examine_le": "2026-09-17",
@@ -2621,6 +2775,12 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/Neural-1Nomad/vakyansh-respin-agriculture"
  },
+ "9fb94413051b": {
+  "examine_le": "2026-11-30",
+  "score": 70,
+  "statut": "propose",
+  "url": "https://github.com/YSSF8/Vineyard"
+ },
  "9fd0de10955f": {
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
@@ -2679,6 +2839,12 @@
   "statut": "sans_licence",
   "url": "https://gitlab.au.dk/AUENG-Vision/OPPD/-/tree/master/"
  },
+ "a3d456612234": {
+  "examine_le": "2026-11-30",
+  "score": 76,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.24653929"
+ },
  "a439ad45ccb4": {
   "examine_le": "2026-11-23",
   "score": 98,
@@ -2700,6 +2866,11 @@
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
   "url": "https://weed-ai.sydney.edu.au/datasets/27813558-2b3c-496f-aab4-5e724a056213"
+ },
+ "a5b46aa48407": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/datasets/tusharimmverse/Nandinagari_23_11_26-clean-crops"
  },
  "a5c873733d95": {
   "examine_le": "2026-10-05",
@@ -2945,6 +3116,12 @@
   "statut": "propose",
   "url": "https://github.com/Gratheon/entrance-observer"
  },
+ "b61144d92acc": {
+  "examine_le": "2026-11-30",
+  "score": 92,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.24599397"
+ },
  "b67d2820c2e4": {
   "examine_le": "2026-11-23",
   "score": 92,
@@ -3026,6 +3203,12 @@
   "examine_le": "2026-11-13",
   "statut": "sans_licence",
   "url": "https://huggingface.co/jackton439/plant-disease-detector"
+ },
+ "baf62a3e9ecc": {
+  "examine_le": "2026-11-30",
+  "score": 88,
+  "statut": "propose",
+  "url": "https://github.com/SaschaHeyer/flower-farm-math"
  },
  "bb123e95962f": {
   "examine_le": "2026-10-13",
@@ -3179,11 +3362,23 @@
   "statut": "propose",
   "url": "https://github.com/SvenVw/rvo-connector"
  },
+ "c1bbd0bce0f7": {
+  "examine_le": "2026-11-30",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.10365"
+ },
  "c20630899b6d": {
   "examine_le": "2026-11-27",
   "score": 76,
   "statut": "propose",
   "url": "https://www.data.gouv.fr/datasets/agreste-innovation-enquete-communautaire-sur-linnovation-dans-les-entreprises-agroalimentaires-cis"
+ },
+ "c220e6145cc8": {
+  "examine_le": "2026-11-30",
+  "score": 80,
+  "statut": "propose",
+  "url": "https://github.com/medali1107/telegram-acp-bridge-intellij"
  },
  "c24e2cd0a390": {
   "examine_le": "2026-09-26",
@@ -3421,6 +3616,11 @@
   "statut": "sans_licence",
   "url": "https://github.com/martinhrvn/hive-pal"
  },
+ "cd969c9d69ae": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/Zaynabbbb/plant-disease-detection-model"
+ },
  "cdb3a7ee753d": {
   "examine_le": "2026-11-27",
   "score": 93,
@@ -3449,6 +3649,12 @@
   "score": 93,
   "statut": "propose",
   "url": "https://github.com/ishandutta2007/Awesome-Precision-Agriculture"
+ },
+ "ceeb1d781f22": {
+  "examine_le": "2026-11-30",
+  "score": 76,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.24647758"
  },
  "cf80b1567c4d": {
   "examine_le": "2026-09-26",
@@ -3505,6 +3711,12 @@
   "statut": "sans_licence",
   "url": "https://github.com/Gagan40561/AI-Smart-Agriculture-System"
  },
+ "d16d21384934": {
+  "examine_le": "2026-11-30",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11111"
+ },
  "d17ed963acb9": {
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
@@ -3549,6 +3761,12 @@
   "score": 76,
   "statut": "propose",
   "url": "https://github.com/deaneeth/smart-beehive-monitor"
+ },
+ "d5501536040c": {
+  "examine_le": "2026-11-30",
+  "score": 92,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.24627509"
  },
  "d59defa89015": {
   "examine_le": "2026-11-27",
@@ -3795,6 +4013,12 @@
   "statut": "propose",
   "url": "https://github.com/toibawani/kashmir-land-plan"
  },
+ "e0cfcb0087dc": {
+  "examine_le": "2026-11-30",
+  "score": 88,
+  "statut": "propose",
+  "url": "https://huggingface.co/datasets/junaid008/pak_crops"
+ },
  "e0d308fb88d3": {
   "examine_le": "2026-11-23",
   "score": 92,
@@ -3868,11 +4092,23 @@
   "statut": "propose",
   "url": "https://github.com/dalinicus/homeassistant-acinfinity"
  },
+ "e6dd5de5dfa8": {
+  "examine_le": "2026-11-30",
+  "score": 66,
+  "statut": "propose",
+  "url": "https://github.com/sun2006-xin/smart-greenhouse"
+ },
  "e75500e582e3": {
   "examine_le": "2026-10-09",
   "score": 85,
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.22681515"
+ },
+ "e765627cd3be": {
+  "examine_le": "2026-11-30",
+  "score": 79,
+  "statut": "propose",
+  "url": "https://github.com/maiychrus25/OpenCoop-DX-OS"
  },
  "e7849eb48b5d": {
   "examine_le": "2026-11-27",
@@ -4037,6 +4273,12 @@
   "statut": "sans_licence",
   "url": "https://www.data.gouv.fr/datasets/cadastre-agricole-en-guadeloupe-1"
  },
+ "f346a39bc372": {
+  "examine_le": "2026-11-30",
+  "score": 87,
+  "statut": "propose",
+  "url": "https://github.com/DSSAT/dssat-csm-os"
+ },
  "f40a10f01103": {
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
@@ -4159,6 +4401,11 @@
   "statut": "sans_licence",
   "url": "https://github.com/timbervision/timbervision"
  },
+ "fb36ae4ebea5": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/datasets/Mahmoudgomaafaleh/crop_smart_dataset"
+ },
  "fb5acd90df20": {
   "examine_le": "2026-10-19",
   "score": 85,
@@ -4188,6 +4435,12 @@
   "score": 76,
   "statut": "propose",
   "url": "https://huggingface.co/datasets/myy555/CropMath"
+ },
+ "fc39aa77bc54": {
+  "examine_le": "2026-11-30",
+  "score": 87,
+  "statut": "propose",
+  "url": "https://github.com/aborowczykk/farmland-price-index"
  },
  "fc45fa57a8d7": {
   "examine_le": "2026-09-25",
@@ -4279,6 +4532,11 @@
   "examine_le": "2026-10-09",
   "statut": "sans_licence",
   "url": "https://huggingface.co/datasets/sudeepkuralkar0424/Crop_Disease_Prediction"
+ },
+ "fef2152e9788": {
+  "examine_le": "2026-11-30",
+  "statut": "sans_licence",
+  "url": "https://github.com/kaluarachchiteshan/agromaster-ml"
  },
  "ff2d69f3a1be": {
   "examine_le": "2026-09-21",
