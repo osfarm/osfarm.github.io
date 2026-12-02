@@ -1,0 +1,941 @@
+# Lot du radar OSFarm. Passer « publier » à false pour écarter une fiche,
+# corriger « resume » au besoin. La fusion de la pull request publie le reste.
+date: '2026-12-01'
+examines: 355
+retenus: 32
+rejets:
+  deja_vu: 270
+  deja_sur_le_site: 6
+  licence: 6
+  score: 0
+pannes: []
+candidats:
+- id: 990c5f0377f2
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: open-turba/turba-data
+  url: https://github.com/open-turba/turba-data
+  description: Dataset package for soil fertility and fertilizer recommendation workflows across Morocco.
+  licence: mit
+  date_maj: '2026-12-01'
+  techno: Python
+  popularite: 3
+  mots_cles:
+  - agriculture
+  - dataset
+  - fertilizer
+  - morocco
+  - npk-recommendation
+  - site-specific
+  score: 88
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, fertilizer, soil'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: Dataset package for soil fertility and fertilizer recommendation workflows across Morocco.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: e1e3f8070f68
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: WebODM
+  url: https://github.com/WebODM/WebODM
+  description: Web interface for processing and sharing OpenDroneMap drone surveys.
+  licence: agpl-3.0
+  date_maj: '2026-12-01'
+  techno: Python
+  popularite: 4303
+  mots_cles:
+  - Remote Sensing and Imagery
+  - drone
+  - maps
+  - photogrammetry
+  - point-cloud
+  - uav
+  score: 85
+  raisons:
+  - licence agpl-3.0
+  - actif (moins de 3 mois)
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-01'
+  publier: true
+  resume: Web interface for processing and sharing OpenDroneMap drone surveys.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 7546aadcb4c5
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: apsimNGpy
+  url: https://github.com/MAGALA-RICHARD/apsimNGpy
+  description: Python interface for running and analysing APSIM Next Generation simulations.
+  licence: apache-2.0
+  date_maj: '2026-10-26'
+  techno: Python
+  popularite: 37
+  mots_cles:
+  - Crop Modeling, Phenotyping, and Pathology
+  score: 84
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-01'
+  publier: true
+  resume: Python interface for running and analysing APSIM Next Generation simulations.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 7df2bbbf0a7a
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: CroptimizR
+  url: https://github.com/SticsRPacks/CroptimizR
+  description: R package for parameter estimation and uncertainty analysis of crop models.
+  licence: lgpl-3.0
+  date_maj: '2026-10-19'
+  techno: R
+  popularite: 32
+  mots_cles:
+  - Crop Modeling, Phenotyping, and Pathology
+  - crop-model
+  - parameter-estimation
+  - sensitivity-analysis
+  - uncertainty-analysis
+  score: 84
+  raisons:
+  - licence lgpl-3.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-01'
+  publier: true
+  resume: R package for parameter estimation and uncertainty analysis of crop models.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 896aaddfe058
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: foodsharing
+  url: https://gitlab.com/foodsharing-dev/foodsharing
+  description: Platform behind foodsharing.de, coordinating volunteers who rescue surplus food.
+  licence: agpl-3.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 187
+  mots_cles:
+  - Markets and Food Systems
+  score: 84
+  raisons:
+  - licence agpl-3.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : food'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-01'
+  publier: true
+  resume: Platform behind foodsharing.de, coordinating volunteers who rescue surplus food.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 08d14149ae35
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: AnimalTrakker
+  url: https://gitlab.com/animaltrakker_system/animaltrakker_farm_mobile
+  description: Mobile record keeping for sheep and goat flocks.
+  licence: apache-2.0
+  date_maj: '2026-07-23'
+  techno: ''
+  popularite: 2
+  mots_cles:
+  - Farm Management Systems and Record Keeping
+  score: 77
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : farm'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-01'
+  publier: true
+  resume: Mobile record keeping for sheep and goat flocks.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 1b5bb89e8587
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: sardorcodev/smart-agroAI
+  url: https://github.com/sardorcodev/smart-agroAI
+  description: Open-source AI agriculture MVP with React, FastAPI, XGBoost, JWT auth, ML governance, CI,
+    and browser smoke tests.
+  licence: mit
+  date_maj: '2026-12-01'
+  techno: JavaScript
+  popularite: 3
+  mots_cles:
+  - agriculture
+  - agrotech
+  - artificial-intelligence
+  - fastapi
+  - machine-learning
+  - mvp
+  - open-source
+  - react
+  score: 76
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: Open-source AI agriculture MVP with React, FastAPI, XGBoost, JWT auth, ML governance, CI, and
+    browser smoke tests.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 07f14f3a5dfa
+  famille: logiciel
+  relecteur: ionosphere
+  source: github-elevage
+  titre: TellAnAx/aquacultuR
+  url: https://github.com/TellAnAx/aquacultuR
+  description: A Comprehensive R Tool for Zootechnical Metrics
+  licence: gpl-3.0
+  date_maj: '2026-11-29'
+  techno: R
+  popularite: 3
+  mots_cles:
+  - aquaculture
+  - calculations
+  - digestibility
+  - feed
+  - fish
+  - growth
+  score: 65
+  raisons:
+  - licence gpl-3.0
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-01'
+  publier: true
+  resume: A Comprehensive R Tool for Zootechnical Metrics
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 9ca456b3a79a
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'PiperABM: A Python Library for Resilience-Based Agent Modeling'
+  url: https://joss.theoj.org/papers/10.21105/joss.09602
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - python
+  - simulation
+  - abm
+  - socio-technical system
+  - agent-based model
+  - community resilience
+  - infrastructure
+  - society
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-01'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 73c40907c4fe
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'kmhelpers: A Python toolkit for automated management of genomic indexes'
+  url: https://joss.theoj.org/papers/10.21105/joss.11287
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-18'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - bioinformatics
+  - k-mer indexing
+  - kmindex
+  - genomics
+  - sequence querying
+  - Bloom filters
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-01'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: ded65fa00e34
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'gliderad2cp: A Python package to process Nortek AD2CP velocity profiles from gliders'
+  url: https://joss.theoj.org/papers/10.21105/joss.08342
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-18'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - oceanography
+  - currents
+  - adcp
+  - shear
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-01'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: cb7461241def
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'tools4watlas: An R package for processing and visualizing high-throughput tracking data'
+  url: https://joss.theoj.org/papers/10.21105/joss.11010
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-18'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - ATLAS tracking
+  - biotelemetry
+  - high-throughput tracking data
+  - movement data processing
+  - movement ecology
+  - reverse GPS
+  - spatial ecology
+  - tutorial for analyzing movement data
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-01'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b1f64430d0a0
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'fastDiversity: an R package for population genetic diversity analysis of multi-species SNP datasets'
+  url: https://joss.theoj.org/papers/10.21105/joss.11113
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-18'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - population genetics
+  - conservation genetics
+  - SNP analysis
+  - bioinformatics
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-01'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4df147904f84
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'MF6RTM: a Python package for predictive reactive transport modeling via the MODFLOW 6 and PHREEQC
+    APIs'
+  url: https://joss.theoj.org/papers/10.21105/joss.11173
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-17'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Reactive Transport Modeling
+  - MODFLOW 6
+  - PHREEQC
+  - Hydrogeology
+  - Geochemistry
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-01'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 944afbe9e75c
+  famille: materiel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: Feldfreund Dev Kit
+  url: https://github.com/zauberzeug/feldfreund_devkit
+  description: Open source development platform for autonomous outdoor robotics and agricultural weeding.
+  licence: mit
+  date_maj: '2026-10-23'
+  techno: Python
+  popularite: 11
+  mots_cles:
+  - Automation and Robotics
+  - feldfreund
+  - robotics
+  - rosys
+  score: 80
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-01'
+  publier: true
+  resume: Open source development platform for autonomous outdoor robotics and agricultural weeding.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 7b0813095640
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Dataset to: Cereal yield, yield stability, and nitrous oxide release in European conservation
+    agriculture: A meta-analysis'
+  url: https://doi.org/10.5281/zenodo.24711006
+  description: 'Dataset 1: Cereal yield and yield stability Dataset 1 compiles 58 field experiments reported
+    in 48 peer‑reviewed articles published between 1986 and 2024. The studies span 19 countries and 10
+    European environmental zones, with annual precipitation ranging from approximately 300 to 1,800 mm
+    and mean annual temperatures from 2.6 to 20 &deg;C. Each record includes geo‑referencing information,
+    soil ch'
+  licence: cc-by-4.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - EJPSOIL
+  - field experiments
+  - crop production
+  - conservation agriculture
+  - effect size
+  - sustainable practices
+  - N2O emissions
+  - Europe
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop, soil, yield'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: 'Dataset 1: Cereal yield and yield stability Dataset 1 compiles 58 field experiments reported
+    in 48 peer‑reviewed articles published between 1986 and 2024. The studies span 19 countries and 10
+    European environmental…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 41d06dd310a6
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: PRODUCTIVITY INDICATORS OF SAFFLOWER VARIETY SAMPLES
+  url: https://doi.org/10.5281/zenodo.24722400
+  description: The article discusses the results of field experiments conducted on the selection and evaluation
+    of high-yielding safflower (Carthamus tinctorius L.) variety samples in rainfed areas. In particular,
+    the results of the analysis of 1000-seed weight, degree of branching, and the number of heads are
+    presented.
+  licence: cc-by-4.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Variety, rainfed, crop, safflower, variety samples, seed production, varietal purity, generation,
+    family, line, standard, yield.
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop, seed, yield'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: The article discusses the results of field experiments conducted on the selection and evaluation
+    of high-yielding safflower (Carthamus tinctorius L.) variety samples in rainfed areas. In particular,
+    the results of…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 7209bf484df5
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Integrated Database of Environmental Data and Pollution in Agriculture (IDEPA)
+  url: https://doi.org/10.5281/zenodo.24715501
+  description: 'Title of baze:Integrated Database of Environmental Data and Pollution in Agriculture (IDEPA)
+    -&nbsp; &ndash; Field, Laboratory and Remote Sensing Data for Training Algorithms to Detect Heavy
+    Metal and Pesticide Contamination in Agricultural Areas (2025&ndash;2026 campaigns) Description: This
+    dataset is the core spatial database developed within the PADME project. PADME is a research project
+    run by'
+  licence: cc-by-4.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - UAV
+  - Sentinel 2
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, pesticide, sentinel'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: Title of baze:Integrated Database of Environmental Data and Pollution in Agriculture (IDEPA)
+    -&nbsp; &ndash; Field, Laboratory and Remote Sensing Data for Training Algorithms to Detect Heavy
+    Metal and Pesticide…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 28f43a2ed51d
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Determinants, Interdependence, and Adoption Intensity of Climate-Smart Agriculture Practices
+    among Smallholder Farmers in Northwest Ethiopia
+  url: https://doi.org/10.5281/zenodo.24715922
+  description: This is the stata output and the dataset used for the manuscript submitted
+  licence: cc-by-4.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 83
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farmer'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: This is the stata output and the dataset used for the manuscript submitted
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 72b6b296a09b
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Integrity-Aware IoT–UAV Verification for Smart Greenhouse Cyber-Physical Systems: Synthetic
+    Dataset and Reproducibility Package'
+  url: https://doi.org/10.5281/zenodo.24708250
+  description: 'This repository provides the synthetic dataset, executable simulation notebook, and experimental
+    results supporting the study entitled "Integrity-Aware IoT&ndash;UAV Verification for Smart Greenhouse
+    Cyber-Physical Systems." The reproducibility package supports two independent simulation experiments:
+    Risk-triggered UAV mission dispatch compared with conventional fixed-patrol inspection. HMAC-SHA25'
+  licence: cc-by-4.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Cyber-Physical Systems
+  - Smart Greenhouse
+  - Internet of Things
+  - Unmanned Aerial Vehicle
+  - Smart Agriculture
+  - Cybersecurity
+  score: 82
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, greenhouse'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: This repository provides the synthetic dataset, executable simulation notebook, and experimental
+    results supporting the study entitled "Integrity-Aware IoT&ndash;UAV Verification for Smart Greenhouse
+    Cyber-Physical…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: cfe1d3b5f0fb
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: Skriller0208/Crop-Weed-Classifier
+  url: https://huggingface.co/datasets/Skriller0208/Crop-Weed-Classifier
+  description: Crop Weed Classifier — dataset 402 field photos annotated with bounding boxes for two classes,
+    Crop (0) and Weed (1), in YOLO format (class x_center y_center width height, normalised). The matching
+    YOLOv8n model is at Skriller0208/Crop-Weed-Classifier. The same 402 images are provided
+  licence: cc-by-4.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - weed-detection
+  - yolo
+  - yolov8
+  - roboflow
+  score: 82
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: Crop Weed Classifier — dataset 402 field photos annotated with bounding boxes for two classes,
+    Crop (0) and Weed (1), in YOLO format (class x_center y_center width height, normalised). The matching
+    YOLOv8n model is…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4d7f720c8d65
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Official crop yield statistics in Brazil, Argentina and Colombia: replication data and code
+    for "Sticky statistics" (1990–2024)'
+  url: https://doi.org/10.5281/zenodo.24718910
+  description: 'Replication package for the article "Sticky statistics: Reporting artifacts in official
+    crop yields and their consequences for climate-impact estimates and index insurance" (submitted to
+    Agricultural Economics). It contains the data extracts and Python scripts that reproduce every table
+    and figure in the article. Brazil: municipal crop statistics from the IBGE Municipal Agricultural
+    Production sur'
+  licence: cc-by-4.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 79
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop, yield'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: 'Replication package for the article "Sticky statistics: Reporting artifacts in official crop
+    yields and their consequences for climate-impact estimates and index insurance" (submitted to Agricultural
+    Economics). It…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 29864f04d425
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'TURNIP: multi-modal transport distances between 246 countries, by supply-chain role'
+  url: https://doi.org/10.5281/zenodo.24717011
+  description: 'Computed with TURNIP (Transport Using Rasters, Networks &amp; Intermodal Pathfinding).
+    One realistic freight journey for every ordered pair of 246 countries, from the location of one supply-chain
+    role to another. Each journey gives the km travelled by road, rail, sea, inland waterway, Ro-Ro ferry
+    and air. The dataset is made for transport emissions in food life-cycle assessment: multiply the km
+    pe'
+  licence: cc-by-4.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - TURNIP
+  - transport
+  - freight
+  - life cycle assessment
+  - food
+  - agriculture
+  - supply chain
+  score: 79
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, food'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: Computed with TURNIP (Transport Using Rasters, Networks &amp; Intermodal Pathfinding). One realistic
+    freight journey for every ordered pair of 246 countries, from the location of one supply-chain role
+    to another.…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 9e6ef85e3008
+  famille: donnees
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: Robot Lawn Mower Specs
+  url: https://yumaheymans.github.io/robot-lawn-mower-specs/
+  depot: https://github.com/yumaheymans/robot-lawn-mower-specs
+  description: CC BY 4.0 dataset of robotic mower specifications with cited sources and CSV/JSON downloads.
+  licence: cc-by-4.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - Research and General Data
+  - csv
+  - dataset
+  - gardening
+  - home-automation
+  - json
+  - lawn-mower
+  - lidar
+  score: 77
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-01'
+  publier: true
+  resume: CC BY 4.0 dataset of robotic mower specifications with cited sources and CSV/JSON downloads.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4809183dfcfc
+  famille: donnees
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: India Agri Export Price Index
+  url: https://nidhi-bhai.github.io/india-agri-export-prices/
+  depot: https://github.com/Nidhi-bhai/india-agri-export-prices
+  description: Weekly reference prices for Indian agri exports (USD/kg from UN Comtrade, INR/quintal mandi
+    prices from Agmarknet) with sources, an append-only history and CSV/JSON downloads.
+  licence: mit
+  date_maj: '2026-11-09'
+  techno: Python
+  popularite: 0
+  mots_cles:
+  - India
+  score: 77
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-01'
+  publier: true
+  resume: Weekly reference prices for Indian agri exports (USD/kg from UN Comtrade, INR/quintal mandi
+    prices from Agmarknet) with sources, an append-only history and CSV/JSON downloads.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f8f01018d0ac
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: European-wide wall-to-wall map of deadwood stocks at a resolution of 10 m
+  url: https://doi.org/10.5281/zenodo.24282699
+  description: 'This repository stores 10-meter wall-to-wall deadwood tiles for European forests ("dw_integer_scaled"
+    folder). It also includes a wall-to-wall map of the estimated standard errors of the predictions ("dw_se_integer_scaled").&nbsp;
+    Deadwood values are expressed in Mg ha⁻&sup1;. However, to reduce data volume, values are stored as
+    integers after being multiplied by 100. Therefore, the stored values '
+  licence: cc-by-4.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - biodiversity
+  - carbon stocks
+  - climate change
+  - forest management
+  - monitoring
+  - sustainability
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : biodiversity, carbon, sustainability'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: This repository stores 10-meter wall-to-wall deadwood tiles for European forests ("dw_integer_scaled"
+    folder). It also includes a wall-to-wall map of the estimated standard errors of the predictions…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 263ae58fdb73
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d
+  url: https://huggingface.co/datasets/wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d
+  description: RoboTwin 2.0 clean-50 (LeRobot v3.0) with crop2d wrist views (remount geometry) This dataset
+    is a companion of wenboluu/robotwin2-clean50-lerobot-v30-wrist-remount (the "remount dataset", tag
+    v3.0, revision 9d232f58a681e81afb0f4ee0a70c7c1a8e44256c) and wenboluu/robotwin2-clean50-lerob
+  licence: mit
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - LeRobot
+  - RoboTwin
+  - aloha-agilex
+  - wrist-camera
+  - crop2d
+  score: 73
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: RoboTwin 2.0 clean-50 (LeRobot v3.0) with crop2d wrist views (remount geometry) This dataset
+    is a companion of wenboluu/robotwin2-clean50-lerobot-v30-wrist-remount (the "remount dataset", tag
+    v3.0, revision…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 7c1a909a31a8
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: Simserino/excavation_v1_cropped
+  url: https://huggingface.co/datasets/Simserino/excavation_v1_cropped
+  description: 'This dataset was created using LeRobot. Dataset Structure meta/info.json: { "codebase_version":
+    "v3.0", "fps": 30, "features": { "action": { "dtype": "float32", "names": [ "joint_1.pos", "joint_2.pos",'
+  licence: apache-2.0
+  date_maj: '2026-11-30'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - LeRobot
+  score: 67
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-01'
+  publier: true
+  resume: 'This dataset was created using LeRobot. Dataset Structure meta/info.json: { "codebase_version":
+    "v3.0", "fps": 30, "features": { "action": { "dtype": "float32", "names": [ "joint_1.pos", "joint_2.pos",'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 14658ac55b97
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: LishaV01/agriculture-crop-disease-detection
+  url: https://huggingface.co/LishaV01/agriculture-crop-disease-detection
+  description: safetensors vit image-classification
+  licence: apache-2.0
+  date_maj: '2026-03-25'
+  techno: ''
+  popularite: 7
+  mots_cles:
+  - safetensors
+  - vit
+  - image-classification
+  score: 67
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-01'
+  publier: true
+  resume: safetensors vit image-classification
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 70a3e957e327
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: buildxsomnath/CustomCNN-5Blocks-PlantDiseaseDetection
+  url: https://huggingface.co/buildxsomnath/CustomCNN-5Blocks-PlantDiseaseDetection
+  description: keras tflite image-classification en
+  licence: mit
+  date_maj: '2026-11-24'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - keras
+  - tflite
+  - image-classification
+  - en
+  score: 65
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-01'
+  publier: true
+  resume: keras tflite image-classification en
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: db3e0b3fd6a4
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: tanvir-pr/plant-leaf-disease
+  url: https://huggingface.co/tanvir-pr/plant-leaf-disease
+  description: ''
+  licence: mit
+  date_maj: '2026-11-22'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 65
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-01'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: dc8802dc093a
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: anuragsingh-1775/plant-disease-model
+  url: https://huggingface.co/anuragsingh-1775/plant-disease-model
+  description: keras
+  licence: apache-2.0
+  date_maj: '2026-11-22'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - keras
+  score: 65
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-01'
+  publier: true
+  resume: keras
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+resume_genere_le: 2026-12-01 23:33
