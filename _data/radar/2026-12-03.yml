@@ -1,0 +1,761 @@
+# Lot du radar OSFarm. Passer « publier » à false pour écarter une fiche,
+# corriger « resume » au besoin. La fusion de la pull request publie le reste.
+date: '2026-12-03'
+examines: 348
+retenus: 26
+rejets:
+  deja_vu: 285
+  deja_sur_le_site: 6
+  licence: 6
+  score: 0
+pannes: []
+candidats:
+- id: 36289d1903cd
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: thecosaorg/agricultural-data-exchange
+  url: https://github.com/thecosaorg/agricultural-data-exchange
+  description: Open data model, exchange profiles, and reference implementation for agricultural supply-chain
+    data exchange, maintained by COSA.
+  licence: mit
+  date_maj: '2026-12-02'
+  techno: PLpgSQL
+  popularite: 3
+  mots_cles:
+  - agricultural-supply-chain
+  - agriculture
+  - agriculture-data
+  - data-interoperability
+  - data-model
+  - digital-public-infrastructure
+  - dpi
+  - geojson-validation
+  score: 76
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-03'
+  publier: true
+  resume: Open data model, exchange profiles, and reference implementation for agricultural supply-chain
+    data exchange, maintained by COSA.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b181e78cf746
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: CoverCalc Pro Landscape Quantity Kit
+  url: https://github.com/LydiaTools/covercalcpro-landscape-quantity-kit
+  description: MIT-licensed offline browser checker for landscape volumes and whole-bag counts.
+  licence: mit
+  date_maj: '2026-10-07'
+  techno: HTML
+  popularite: 0
+  mots_cles:
+  - Calculators
+  - bag-quantity
+  - calculator
+  - gardening
+  - javascript
+  - landscape-materials
+  - landscaping
+  - mulch
+  score: 75
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-03'
+  publier: true
+  resume: MIT-licensed offline browser checker for landscape volumes and whole-bag counts.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 30716e69e19d
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'VAtools: a Python package for customizable annotation of VCF files'
+  url: https://joss.theoj.org/papers/10.21105/joss.11303
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - genomics
+  - annotation
+  - immunotherapy
+  - vcf
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-03'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: c8b29b72ef29
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'mcpy: Canonical & Grand Canonical Monte Carlo for atomistic systems with machine-learning potentials'
+  url: https://joss.theoj.org/papers/10.21105/joss.11110
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - computational chemistry
+  - materials science
+  - Monte Carlo
+  - grand canonical ensemble
+  - machine-learning interatomic potentials
+  - nanoparticles
+  - heterogeneous catalysis
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-03'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: a445ea8c5184
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'TraitHorizon: Scalable Exploration of Large Image-Feature Paired Datasets'
+  url: https://joss.theoj.org/papers/10.21105/joss.10793
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - biomedical imaging
+  - visualization
+  - quality control
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-03'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 7c1275a36625
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'PPanGGOLiN V2: technical enhancement and extended functionalities for prokaryotic pangenome
+    analysis'
+  url: https://joss.theoj.org/papers/10.21105/joss.11101
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-14'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Bioinformatics
+  - Pangenomics
+  - Microbial genomics
+  - Mobile genetic elements
+  - Comparative genomics
+  - Pangenome graph
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-03'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 7df4a54f3d4f
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'mlrl-testbed: A command line utility for tabular machine learning experiments'
+  url: https://joss.theoj.org/papers/10.21105/joss.10609
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-13'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - machine learning
+  - scikit-learn
+  - experiments
+  - evaluation results
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-03'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 69909c297324
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'MTGeophysics.jl: A software repository for magnetotelluric research and applications'
+  url: https://joss.theoj.org/papers/10.21105/joss.10921
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-13'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - magnetotellurics
+  - geophysics
+  - forward modelling
+  - inversion
+  - uncertainty quantification
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-03'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: c3602d4f1de4
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'geoai-datacubes: AI-ready multi-mission satellite data cubes for Earth-observation machine learning'
+  url: https://joss.theoj.org/papers/10.21105/joss.11034
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-11-13'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - remote sensing
+  - Earth observation
+  - satellite imagery
+  - Sentinel-2
+  - Sentinel-1
+  - Landsat
+  - PlanetScope
+  - data cubes
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-03'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 70ee4562d97c
+  famille: logiciel
+  relecteur: ionosphere
+  source: github-elevage
+  titre: vetrns/AquaSmart
+  url: https://github.com/vetrns/AquaSmart
+  description: Platform Cloud Aquaculture berbasis AI untuk investor & manajer tambak — prediksi pertumbuhan
+    ikan, optimasi pakan, dan analisis risiko mortalitas dengan XGBoost & LLM. React + TypeScript, PWA-ready.
+    (BETA)
+  licence: mit
+  date_maj: '2026-08-08'
+  techno: TypeScript
+  popularite: 6
+  mots_cles:
+  - aquaculture
+  - pwa
+  - react
+  - tyypescript
+  - xgboost
+  score: 63
+  raisons:
+  - licence mit
+  - actif (moins d'un an)
+  propose_le: '2026-12-03'
+  publier: true
+  resume: Platform Cloud Aquaculture berbasis AI untuk investor & manajer tambak — prediksi pertumbuhan
+    ikan, optimasi pakan, dan analisis risiko mortalitas dengan XGBoost & LLM. React + TypeScript, PWA-ready.
+    (BETA)
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 3922e0ef26ea
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: Open Plant Pathology
+  url: https://openplantpathology.netlify.app/
+  depot: https://github.com/openplantpathology/OpenPlantPathology
+  description: A community that values open data and computational tools for advancing epidemiology and
+    pathogen population biology and ecology.
+  licence: mit
+  date_maj: '2024-10-01'
+  techno: HTML
+  popularite: 21
+  mots_cles:
+  - Crop Modeling, Phenotyping, and Pathology
+  - openplantpathology
+  - reproducible-research
+  score: 61
+  raisons:
+  - licence mit
+  - aucune activité récente
+  - 'vocabulaire : crop'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-03'
+  publier: true
+  resume: A community that values open data and computational tools for advancing epidemiology and pathogen
+    population biology and ecology.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: af6e210fcf46
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Practical Training Resources for Smart Livestock and Blue-Green Systems: FAIC-UNICAL 2026 Workshop'
+  url: https://doi.org/10.5281/zenodo.24744359
+  description: 'This resource package contains the instructional and practical materials developed for
+    the pre-conference training workshop titled "From Pastures to Ponds: Smart Livestock and Blue-Green
+    Systems for Resilient Food Futures", organised as part of the Third Faculty of Agriculture International
+    Conference (FAIC-UNICAL 2026), University of Calabar, Nigeria. The package is designed to provide
+    participan'
+  licence: cc-by-4.0
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, livestock, pasture, food'
+  propose_le: '2026-12-03'
+  publier: true
+  resume: 'This resource package contains the instructional and practical materials developed for the
+    pre-conference training workshop titled "From Pastures to Ponds: Smart Livestock and Blue-Green Systems
+    for Resilient Food…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 0f899b60828c
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: ECONOMIC EFFICIENCY OF PEAS GROWING IN ARRIVAL AREAS ACCORDING TO DIFFERENT PLANTING TECHNOLOGIES
+  url: https://doi.org/10.5281/zenodo.24752518
+  description: The article describes the results &nbsp;of scientific research on the economic efficiency
+    of growing chickpeas, which is a leguminous crop, based on different sowing technologies in rainfed
+    lands.
+  licence: cc-by-4.0
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Rainfed soil, climatic conditions, chickpeas, various sowing technologies, organic and mineral fertilizers,
+    productivity, economic efficiency, cost, net profit, profitability level.
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop, fertilizer, soil'
+  propose_le: '2026-12-03'
+  publier: true
+  resume: The article describes the results &nbsp;of scientific research on the economic efficiency of
+    growing chickpeas, which is a leguminous crop, based on different sowing technologies in rainfed lands.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4db34a4770bd
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Global maps of maximum rooting depth, D95 and root:shoot ratio at 250 m, with the field measurements
+  url: https://doi.org/10.5281/zenodo.24489411
+  description: 'Dear researchers and interested parties, We are pleased to share on Zenodo global maps
+    of three root properties at 250 m resolution: the maximum rooting depth, the depth above which 95%
+    of roots occur (D95) and the root:shoot ratio. Using field measurements at 1,843, 202 and 701 sites,
+    147 environmental covariates and quantile regression forests, we mapped how deep roots reach and how
+    much of plan'
+  licence: cc-by-4.0
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - belowground biomass
+  - root distribution
+  - root allocation
+  - plant water uptake
+  - belowground carbon
+  - vegetation models
+  - greenhouse gas inventories
+  - benchmarking
+  score: 79
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : greenhouse, carbon, water'
+  propose_le: '2026-12-03'
+  publier: true
+  resume: 'Dear researchers and interested parties, We are pleased to share on Zenodo global maps of three
+    root properties at 250 m resolution: the maximum rooting depth, the depth above which 95% of roots
+    occur (D95) and the…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 5bf72aa0660c
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Social-Ecological Drivers of Forest Carbon Recovery in Community-Managed Landscapes on Mount
+    Slamet, Indonesia "Data and code"
+  url: https://doi.org/10.5281/zenodo.19725784
+  description: '# Data and code: Social-Ecological Drivers of Forest Carbon Recovery in Community-Managed
+    Landscapes on Mount Slamet, Indonesia Authors: Mokhamad Asyief Khasan Budiman and Hiroki Oue. ## Contents
+    - manager_dataset_anonymized.csv: one row per community forest manager (n = 109), identified only
+    by actor code (CF = FKMH, CK = KTH, CL = LMDH). Columns: area (ha), hamlet, start period, carbon 2000
+    and '
+  licence: cc-by-4.0
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - community forestry
+  - carbon sequestration
+  - Mount Slamet
+  - social network analysis
+  - land tenure
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : forestry, carbon'
+  propose_le: '2026-12-03'
+  publier: true
+  resume: '# Data and code: Social-Ecological Drivers of Forest Carbon Recovery in Community-Managed Landscapes
+    on Mount Slamet, Indonesia Authors: Mokhamad Asyief Khasan Budiman and Hiroki Oue. ## Contents -…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 13dc6ff4a905
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Policy & Grant Finder back-test: results, analysis code and case dossiers (results-v1)'
+  url: https://doi.org/10.5281/zenodo.24727999
+  description: 'Results release of a pre-registered back-test of the Policy &amp; Grant Finder, an open-source
+    policy–funding topic tool. The tool''s input was frozen at two past dates (31 December 2009 and 31
+    December 2013): EU acts in agriculture and mining from EUR-Lex, and FP6/FP7 funding records from CORDIS.
+    Its topic rankings were recorded and then compared with the EU funding that followed. Contents: the
+    pr'
+  licence: cc-by-4.0
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - back-test
+  - preregistration
+  - research funding
+  - EU policy
+  - CORDIS
+  - EUR-Lex
+  - bioeconomy
+  - agriculture
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-03'
+  publier: true
+  resume: 'Results release of a pre-registered back-test of the Policy &amp; Grant Finder, an open-source
+    policy–funding topic tool. The tool''s input was frozen at two past dates (31 December 2009 and 31
+    December 2013): EU acts…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: eacf6852ddad
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Supplementary Materials to (2026) When specialisation backfires: climate risk in Europe''s grain
+    belt. Agronomy'
+  url: https://doi.org/10.5281/zenodo.24746426
+  description: ''
+  licence: cc-by-4.0
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 74
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agronomy'
+  propose_le: '2026-12-03'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: dbb9c57f725e
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Data and code for "Legacy filtering drives deterministic assembly of soil microbiomes at continental
+    scale"
+  url: https://doi.org/10.5281/zenodo.24748837
+  description: 'This repository contains the data and analytical code associated with the manuscript entitled
+    &ldquo;Legacy filtering drives deterministic assembly of soil microbiomes at continental scale&rdquo;.
+    The repository includes the following files: - **Data.zip:** Data supporting the analyses presented
+    in the manuscript. - **Code.txt:** Analytical code used in the study. - **Requirements.txt:** Software '
+  licence: cc-by-4.0
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : soil'
+  propose_le: '2026-12-03'
+  publier: true
+  resume: This repository contains the data and analytical code associated with the manuscript entitled
+    &ldquo;Legacy filtering drives deterministic assembly of soil microbiomes at continental scale&rdquo;.
+    The repository…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: cff892a8d727
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'A Cyber-Resilience-Aware Smart Floriculture-as-a-Service Architecture with Grounded LLM Explanations:
+    Synthetic Dataset and Reproducibility Package'
+  url: https://doi.org/10.5281/zenodo.24723476
+  description: This repository provides the synthetic datasets, deterministic scenario calculations, and
+    reproducibility materials supporting the study entitled "A Cyber-Resilience-Aware Smart Floriculture-as-a-Service
+    Architecture with Grounded LLM Explanations." The study proposes a cyber-resilience-aware, two-sided
+    Smart Floriculture-as-a-Service (SFaaS) architecture connecting flower buyers, growers, produce
+  licence: cc-by-4.0
+  date_maj: '2026-12-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Smart Floriculture
+  - Floriculture-as-a-Service
+  - Cyber Resilience
+  - Cyber-Physical Systems
+  - Smart Greenhouse
+  - Grounded LLM
+  - Trustworthy AI
+  - Two-Sided Platform
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : greenhouse'
+  propose_le: '2026-12-03'
+  publier: true
+  resume: This repository provides the synthetic datasets, deterministic scenario calculations, and reproducibility
+    materials supporting the study entitled "A Cyber-Resilience-Aware Smart Floriculture-as-a-Service
+    Architecture…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 332b20718da2
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: AliSamy30/plant-disease-shift-b3
+  url: https://huggingface.co/AliSamy30/plant-disease-shift-b3
+  description: ''
+  licence: cc-by-sa-4.0
+  date_maj: '2026-11-10'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 65
+  raisons:
+  - licence cc-by-sa-4.0
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-03'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 9bab24c90427
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: Giftmutie/agriculture-crop-disease-detection
+  url: https://huggingface.co/Giftmutie/agriculture-crop-disease-detection
+  description: safetensors vit image-classification
+  licence: apache-2.0
+  date_maj: '2026-04-18'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - safetensors
+  - vit
+  - image-classification
+  score: 64
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-03'
+  publier: true
+  resume: safetensors vit image-classification
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: e16c78584d61
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: RajanMishra/agriculture-crop-disease-detection
+  url: https://huggingface.co/RajanMishra/agriculture-crop-disease-detection
+  description: safetensors vit image-classification
+  licence: apache-2.0
+  date_maj: '2026-04-03'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - safetensors
+  - vit
+  - image-classification
+  score: 64
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-03'
+  publier: true
+  resume: safetensors vit image-classification
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: eb5e74cd04c2
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: 15juneee/agriculture-advisor
+  url: https://huggingface.co/15juneee/agriculture-advisor
+  description: safetensors llama agri adaption-autoscientist lora en
+  licence: apache-2.0
+  date_maj: '2026-08-11'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - safetensors
+  - llama
+  - agri
+  - adaption-autoscientist
+  - lora
+  - en
+  score: 58
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  propose_le: '2026-12-03'
+  publier: true
+  resume: safetensors llama agri adaption-autoscientist lora en
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 39f0b5a1268e
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: 15juneee/agriculture-advisor-multilingual
+  url: https://huggingface.co/15juneee/agriculture-advisor-multilingual
+  description: safetensors llama agri_ml adaption-autoscientist lora en
+  licence: apache-2.0
+  date_maj: '2026-08-11'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - safetensors
+  - llama
+  - agri_ml
+  - adaption-autoscientist
+  - lora
+  - en
+  score: 58
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  propose_le: '2026-12-03'
+  publier: true
+  resume: safetensors llama agri_ml adaption-autoscientist lora en
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b832c2a85128
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: akshat5rawat/agriculture-ai-service
+  url: https://huggingface.co/akshat5rawat/agriculture-ai-service
+  description: ''
+  licence: apache-2.0
+  date_maj: '2026-06-11'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 58
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  propose_le: '2026-12-03'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 5c251603a14e
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: agriculture-llm/A
+  url: https://huggingface.co/agriculture-llm/A
+  description: ''
+  licence: apache-2.0
+  date_maj: '2026-04-22'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 58
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  propose_le: '2026-12-03'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+resume_genere_le: 2026-12-03 04:41
