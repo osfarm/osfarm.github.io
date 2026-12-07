@@ -1,0 +1,812 @@
+# Lot du radar OSFarm. Passer « publier » à false pour écarter une fiche,
+# corriger « resume » au besoin. La fusion de la pull request publie le reste.
+date: '2026-12-07'
+examines: 350
+retenus: 26
+rejets:
+  deja_vu: 270
+  deja_sur_le_site: 7
+  licence: 15
+  score: 0
+pannes: []
+candidats:
+- id: dd0ae2c6c2fc
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: Larryzpl123/ADP
+  url: https://github.com/Larryzpl123/ADP
+  description: AgroDrone Patrol - Autonomous Farm Patrol System
+  licence: mit
+  date_maj: '2026-12-04'
+  techno: Python
+  popularite: 4
+  mots_cles:
+  - agriculture
+  - ai
+  - crop
+  - detection
+  - drone
+  - opencv
+  - python3
+  - yolo
+  score: 89
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, crop'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: AgroDrone Patrol - Autonomous Farm Patrol System
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b181e78cf746
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: CoverCalc Pro Landscape Quantity Kit
+  url: https://github.com/LydiaTools/covercalcpro-landscape-quantity-kit
+  description: MIT-licensed offline browser checker for landscape volumes and whole-bag counts.
+  licence: mit
+  date_maj: '2026-10-07'
+  techno: HTML
+  popularite: 0
+  mots_cles:
+  - Calculators
+  - bag-quantity
+  - calculator
+  - gardening
+  - javascript
+  - landscape-materials
+  - landscaping
+  - mulch
+  score: 75
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-07'
+  publier: true
+  resume: MIT-licensed offline browser checker for landscape volumes and whole-bag counts.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 6ceba7c3ad5b
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'biometryassist: an R package to aid the design and analysis of agronomic experiments'
+  url: https://joss.theoj.org/papers/10.21105/joss.11210
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-05'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - experimental design
+  - linear mixed models
+  - reproducible research
+  - professional development
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-07'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 1d408c17b875
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'ABCdeZ.jl: Simulation-based Bayesian inference and model evidence estimation in Julia'
+  url: https://joss.theoj.org/papers/10.21105/joss.11223
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-04'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Bayesian inference
+  - Approximate Bayesian Computation
+  - simulation-based inference
+  - likelihood-free methods
+  - model comparison
+  - model evidence
+  - model selection
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-07'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 79a7607fb2a6
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'DisSModel: A Python Framework for Spatially Explicit Dynamic Modeling'
+  url: https://joss.theoj.org/papers/10.21105/joss.10827
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-04'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Geographic Information Systems
+  - Dynamic Spatial Modeling
+  - Cellular Automata
+  - Land Use and Cover Change (LUCC)
+  - Time-Stepped Simulation
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-07'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 2e6a2d00e1bd
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'NN-Lite: Automated Benchmarking of PyTorch Models on Android Devices'
+  url: https://joss.theoj.org/papers/10.21105/joss.11419
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-04'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Android
+  - deep learning
+  - edge AI
+  - on-device inference
+  - quantization
+  - benchmarking
+  - LiteRT
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-07'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 8d149257e41c
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'formHTR: Template-Guided OCR Extraction of Handwritten Content from Scanned Forms'
+  url: https://joss.theoj.org/papers/10.21105/joss.11272
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-04'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - OCR
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-07'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 30716e69e19d
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'VAtools: a Python package for customizable annotation of VCF files'
+  url: https://joss.theoj.org/papers/10.21105/joss.11303
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - genomics
+  - annotation
+  - immunotherapy
+  - vcf
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-07'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: c8b29b72ef29
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'mcpy: Canonical & Grand Canonical Monte Carlo for atomistic systems with machine-learning potentials'
+  url: https://joss.theoj.org/papers/10.21105/joss.11110
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - computational chemistry
+  - materials science
+  - Monte Carlo
+  - grand canonical ensemble
+  - machine-learning interatomic potentials
+  - nanoparticles
+  - heterogeneous catalysis
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-07'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 3922e0ef26ea
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: Open Plant Pathology
+  url: https://openplantpathology.netlify.app/
+  depot: https://github.com/openplantpathology/OpenPlantPathology
+  description: A community that values open data and computational tools for advancing epidemiology and
+    pathogen population biology and ecology.
+  licence: mit
+  date_maj: '2024-10-01'
+  techno: HTML
+  popularite: 21
+  mots_cles:
+  - Crop Modeling, Phenotyping, and Pathology
+  - openplantpathology
+  - reproducible-research
+  score: 61
+  raisons:
+  - licence mit
+  - aucune activité récente
+  - 'vocabulaire : crop'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-07'
+  publier: true
+  resume: A community that values open data and computational tools for advancing epidemiology and pathogen
+    population biology and ecology.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b0f5753b4817
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Dataset: Expanding Water-Energy-Food Nexus Research Using Life Cycle Assessment: Environmental
+    Performance of Community Supported Agriculture'
+  url: https://doi.org/10.5281/zenodo.24922853
+  description: Modern agri-food systems&rsquo; resource needs go beyond water and energy, while their
+    environmental impacts go beyond climate change and include, especially, biodiversity loss, deforestation,
+    acidification, eutrophication and soil degradation. This study expands the Water-Energy-Food (WEF)
+    Nexus approach by applying Life Cycle Assessment methodology to explore a range of resource inputs
+    and envir
+  licence: cc-by-4.0
+  date_maj: '2026-12-07'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Life Cycle Assessment methodology
+  - Water-Energy-Food (WEF) Nexus methodology
+  - organic farming
+  - environmental performance
+  - environmental impacts
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farming, soil, biodiversity, food, water'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: Modern agri-food systems&rsquo; resource needs go beyond water and energy, while their environmental
+    impacts go beyond climate change and include, especially, biodiversity loss, deforestation, acidification,…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: a5b53d3aeeb3
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Dataset and R Analysis Code for Roughage Adequacy and Milk Production Trends in Türkiye from
+    2004 to 2024
+  url: https://doi.org/10.5281/zenodo.24846453
+  description: This repository contains the compiled dataset and R analysis code associated with the manuscript
+    entitled &ldquo;Roughage Adequacy and Milk Production Trends in T&uuml;rkiye from 2004 to 2024&rdquo;.
+    The study examines national trends in estimated dry roughage supply, theoretical roughage reference
+    quantities for milking cows, roughage coverage ratios, cow milk production, and milk yield per cow
+    i
+  licence: cc-by-4.0
+  date_maj: '2026-12-05'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Roughage supply
+  - Roughage coverage ratio
+  - Forage crops
+  - Dairy cattle
+  - Milk production
+  - Milk yield
+  - Türkiye
+  - Time series analysis
+  score: 91
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : cattle, crop, dairy, yield'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: This repository contains the compiled dataset and R analysis code associated with the manuscript
+    entitled &ldquo;Roughage Adequacy and Milk Production Trends in T&uuml;rkiye from 2004 to 2024&rdquo;.
+    The study…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 88a1f4706841
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: dronefreak/Mali-Crop-Type-2019
+  url: https://huggingface.co/datasets/dronefreak/Mali-Crop-Type-2019
+  description: '2019 Mali Crop Type Training Data (Sentinel-2 time series) Unofficial mirror of the 2019
+    Mali Crop Type Training Data from NASA Harvest: 33 Sentinel-2 chips of 256 x 256 pixels at 10 m, each
+    with 41 dates (May to November 2019) of 12 bands and a cloud mask, and ground-surveyed fields of mi'
+  licence: cc-by-4.0
+  date_maj: '2026-12-04'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - remote-sensing
+  - sentinel-2
+  - satellite-image-time-series
+  - crop-type-mapping
+  - agriculture
+  - semantic-segmentation
+  - earth-observation
+  score: 91
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop, harvest, remote-sensing'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: '2019 Mali Crop Type Training Data (Sentinel-2 time series) Unofficial mirror of the 2019 Mali
+    Crop Type Training Data from NASA Harvest: 33 Sentinel-2 chips of 256 x 256 pixels at 10 m, each with
+    41 dates (May to…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: a7c261619ada
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: AGRIBALYSE 4
+  url: https://www.data.gouv.fr/datasets/agribalyse-4
+  description: 'Version : **AGRIBALYSE® v4.0** (décembre 2026) AGRIBALYSE® est une base de données de
+    référence des indicateurs d''impacts environnementaux des produits agricoles produits en France et
+    des produits alimentaires consommés en France. Ces données ont vocation à contribuer à la transition
+    environnementale des systèmes agricoles et alimentaires. Elles sont fondées sur la [méthode de l''Analyse
+    du Cycle d'
+  licence: etalab-2.0
+  date_maj: '2026-12-07'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - acv
+  - agribalyse
+  - agriculture
+  - alimentation
+  - analyse-du-cycle-de-vie
+  - impact-environnemental
+  score: 88
+  raisons:
+  - licence etalab-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agricole, agriculture, alimentaire'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: 'Version : **AGRIBALYSE® v4.0** (décembre 2026) AGRIBALYSE® est une base de données de référence
+    des indicateurs d''impacts environnementaux des produits agricoles produits en France et des produits
+    alimentaires…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: cd243c1f36f3
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: THE ROLE OF GIS INTEGRATED WITH SATELLITE REMOTE SENSING, UAV AND ARTIFICIAL INTELLIGENCE IN
+    EDUCATION, SCIENCE AND MONITORING OF ENVIRONMENT, AGRICULTURE AND W
+  url: https://doi.org/10.5281/zenodo.24942321
+  description: 'Introduction. Irrigated agriculture in the Khorezm region of the lower Amu Darya delta
+    depends on a long chain of canals, shallow and saline groundwater and an extremely arid climate. Water
+    scarcity, secondary soil salinization and low water productivity are therefore not separate problems
+    but spatially connected ones: a field at the tail end of a canal receives less water, its groundwater
+    rises l'
+  licence: cc-by-4.0
+  date_maj: '2026-12-07'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 88
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, soil, gis, water'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: Introduction. Irrigated agriculture in the Khorezm region of the lower Amu Darya delta depends
+    on a long chain of canals, shallow and saline groundwater and an extremely arid climate. Water scarcity,
+    secondary soil…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: a0f34920e9da
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Monthly climate data for Gedaref State, Sudan (1994–2024): temperature, rainfall, relative humidity
+    and wind'
+  url: https://doi.org/10.5281/zenodo.24942812
+  description: 'Monthly climate observations for Gedaref State, eastern Sudan, January 1994 &ndash; December
+    2024: maximum and minimum temperature (&deg;C), rainfall (mm), relative humidity (%), and wind speed
+    (knots) and direction. Source: Sudan Meteorological Authority / Ministry of Irrigation and Water Resources.
+    The dataset supports the study "Climate Variability and Agricultural Vulnerability in Gedaref Stat'
+  licence: cc-by-4.0
+  date_maj: '2026-12-07'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - (Gedaref, Sudan, climate variability, temperature, rainfall, wind, agriculture)."Ministry of Agricultural"
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, irrigation, water'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: 'Monthly climate observations for Gedaref State, eastern Sudan, January 1994 &ndash; December
+    2024: maximum and minimum temperature (&deg;C), rainfall (mm), relative humidity (%), and wind speed
+    (knots) and direction.…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 05ce81643936
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Effect of Temperature, Soil Type, Inter-Sensor Variation and Calibration Model on Capacitive
+    Soil-Moisture Sensor Accuracy Under Outdoor Dry-Down Conditions
+  url: https://doi.org/10.5281/zenodo.23943510
+  description: Data and Python analysis code supporting the manuscript &ldquo;Effect of Temperature, Soil
+    Type, Inter-Sensor Variation and Calibration Model on Capacitive Soil-Moisture Sensor Accuracy Under
+    Outdoor Dry-Down Conditions&rdquo; by Robel Alemayehu, Jaycee Johnson, Daniel G. Strawn, Russell Qualls
+    and Dev Shrestha, submitted to Sensors (MDPI) on 6 December 2026 (manuscript ID sensors-4790348; Special
+  licence: cc-by-4.0
+  date_maj: '2026-12-06'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Capacitive soil moisture sensors
+  - Sensor calibration
+  - Volumetric water content
+  - Soil temperature
+  - Linear mixed-effects models
+  - Inverse calibration
+  - TEROS 12
+  - Precision agriculture
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, soil, water'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: Data and Python analysis code supporting the manuscript &ldquo;Effect of Temperature, Soil Type,
+    Inter-Sensor Variation and Calibration Model on Capacitive Soil-Moisture Sensor Accuracy Under Outdoor
+    Dry-Down…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 9b0ad2503c8a
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: A PLOT-LEVEL GIS DATABASE LINKING PLANETSCOPE TIME SERIES WITH FIELD OBSERVATIONS IN A 45-CULTIVAR
+    WINTER WHEAT TRIAL IN KHOREZM
+  url: https://doi.org/10.5281/zenodo.24894801
+  description: 'Variety trials are the main source of information for choosing winter wheat cultivars
+    for the irrigated lowlands of the Amu Darya delta, where wheat is one of the main crops [7]. They
+    produce many heterogeneous records: phenological dates, repeated destructive samples, harvest frames
+    and, increasingly, satellite images. When these records are kept in separate spreadsheets, errors
+    remain hidden and'
+  licence: cc-by-4.0
+  date_maj: '2026-12-06'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 82
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop, harvest, gis'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: Variety trials are the main source of information for choosing winter wheat cultivars for the
+    irrigated lowlands of the Amu Darya delta, where wheat is one of the main crops [7]. They produce
+    many heterogeneous…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: fb3d41e00e68
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: LaaGee/nigeria-crop-disease-dataset-v2
+  url: https://huggingface.co/datasets/LaaGee/nigeria-crop-disease-dataset-v2
+  description: 'LaaGee Nigeria Crop Disease Dataset (v2 — Cleaned & Deduplicated) Cleaned, perceptual-hash
+    deduplicated, leakage-free (80/10/10) dataset across top Nigerian crops. Per-disease cap: 700 unique
+    raw images (no pre-split synthetic duplication). Stage-1 Checker cap: 1500 unique images per'
+  licence: cc-by-4.0
+  date_maj: '2026-12-07'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - nigeria
+  - crop-disease
+  - computer-vision
+  score: 82
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: 'LaaGee Nigeria Crop Disease Dataset (v2 — Cleaned & Deduplicated) Cleaned, perceptual-hash
+    deduplicated, leakage-free (80/10/10) dataset across top Nigerian crops. Per-disease cap: 700 unique
+    raw images (no pre-split…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f8a3ed289c40
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: InriaXagriscienceFM/20k_multi_class_crop_disease_kaggle_classification
+  url: https://huggingface.co/datasets/InriaXagriscienceFM/20k_multi_class_crop_disease_kaggle_classification
+  description: '20k Multi Class Crop Disease Kaggle Classification RGB images of Bread Wheat, Maize /
+    Corn, Sugarcane, Rice, Upland Cotton, labelled with one class per image. The dataset contains 18,136
+    images across 45 classes: American Bollworm on Cotton, Anthracnose on Cotton, Army worm, Bacterial'
+  licence: cc0-1.0
+  date_maj: '2026-12-06'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agml
+  - agriculture
+  - observation-level-leaf
+  score: 82
+  raisons:
+  - licence cc0-1.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: 20k Multi Class Crop Disease Kaggle Classification RGB images of Bread Wheat, Maize / Corn,
+    Sugarcane, Rice, Upland Cotton, labelled with one class per image. The dataset contains 18,136 images
+    across 45 classes:…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 008cbec78932
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Pesticides in sub-Saharan African soils - systematic mapping dataset
+  url: https://doi.org/10.5281/zenodo.24941934
+  description: Pesticide contamination of soils in sub-Saharan Africa is an important environmental and
+    human concern, yet the evidence base remains fragmented. We conducted a systematic map of peer-reviewed
+    literature to characterize research on pesticide residues in soils and soil organisms across sub-Saharan
+    Africa, identify knowledge gaps, and define future research priorities.&nbsp; The mapping covered
+    Engl
+  licence: cc-by-4.0
+  date_maj: '2026-12-07'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - sub-Saharan Africa
+  - pesticide residues
+  - soil contamination
+  - soil organism
+  - systematic mapping
+  - soil
+  score: 79
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : pesticide, soil'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: Pesticide contamination of soils in sub-Saharan Africa is an important environmental and human
+    concern, yet the evidence base remains fragmented. We conducted a systematic map of peer-reviewed
+    literature to…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 480fa26d99ca
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: Sainath001/CropDriveSD
+  url: https://huggingface.co/datasets/Sainath001/CropDriveSD
+  description: CropDriveSD A small tracked robot driven by a person under the canopy of harvest-stage
+    corn in South Dakota, October 2026. Two colour and depth (RGB-D) cameras, a 360° light detection and
+    ranging (LiDAR) sensor with its inertial measurement unit (IMU), real-time kinematic (RTK) satell
+  licence: cc-by-4.0
+  date_maj: '2026-12-04'
+  techno: ''
+  popularite: 10
+  mots_cles:
+  - agriculture
+  - under-canopy
+  - corn
+  - rgb-d
+  - lidar
+  - imu
+  - gnss
+  - odometry
+  score: 79
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: CropDriveSD A small tracked robot driven by a person under the canopy of harvest-stage corn
+    in South Dakota, October 2026. Two colour and depth (RGB-D) cameras, a 360° light detection and ranging
+    (LiDAR) sensor with…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 03a05590e418
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: origin-data-lab/hand-position-head-mounted-frame-16x9-crop-egocentric
+  url: https://huggingface.co/datasets/origin-data-lab/hand-position-head-mounted-frame-16x9-crop-egocentric
+  description: 'Origin Data Lab · Technical Field Note #35 ODL Hand Position And 16x9 Crop Loss English
+    technical note | Korean technical note ODL Hand position in a head-mounted 4x3 frame and 16x9 crop
+    loss (Field Note 35) Where 3,692 detected hands sit in a head-mounted 4:3 work'
+  licence: cc-by-4.0
+  date_maj: '2026-12-07'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - egocentric
+  - hand-position
+  - cropping
+  - data-qa
+  - robotics
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: 'Origin Data Lab · Technical Field Note #35 ODL Hand Position And 16x9 Crop Loss English technical
+    note | Korean technical note ODL Hand position in a head-mounted 4x3 frame and 16x9 crop loss (Field
+    Note 35) Where…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 6d2fee334726
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: rtx12/UTKFace-Cropped
+  url: https://huggingface.co/datasets/rtx12/UTKFace-Cropped
+  description: 'UTKFace Aligned & Cropped Faces Dataset Disclaimer: I do not own or manage this dataset.
+    It is sourced from the paper Age Progression/Regression by Conditional Adversarial Autoencoder by
+    Zhang et al., published in the IEEE Conference on Computer Vision and Pattern Recognition (CVPR 20'
+  licence: mit
+  date_maj: '2026-12-03'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 73
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: 'UTKFace Aligned & Cropped Faces Dataset Disclaimer: I do not own or manage this dataset. It
+    is sourced from the paper Age Progression/Regression by Conditional Adversarial Autoencoder by Zhang
+    et al., published in…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 088a763e5ae5
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: Shubham12864/plant-leaf-disease-detection-using-cnn
+  url: https://huggingface.co/Shubham12864/plant-leaf-disease-detection-using-cnn
+  description: onnx image-classification agricultural-ai plant-leaf-disease pure-2d-cnn convnext-v2 conformal-prediction
+    edge-ai model-index
+  licence: mit
+  date_maj: '2026-12-06'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - onnx
+  - image-classification
+  - agricultural-ai
+  - plant-leaf-disease
+  - pure-2d-cnn
+  - convnext-v2
+  - conformal-prediction
+  - edge-ai
+  score: 67
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-07'
+  publier: true
+  resume: onnx image-classification agricultural-ai plant-leaf-disease pure-2d-cnn convnext-v2 conformal-prediction
+    edge-ai model-index
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 9bab24c90427
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: Giftmutie/agriculture-crop-disease-detection
+  url: https://huggingface.co/Giftmutie/agriculture-crop-disease-detection
+  description: safetensors vit image-classification
+  licence: apache-2.0
+  date_maj: '2026-04-18'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - safetensors
+  - vit
+  - image-classification
+  score: 64
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-07'
+  publier: true
+  resume: safetensors vit image-classification
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+resume_genere_le: 2026-12-07 16:45
