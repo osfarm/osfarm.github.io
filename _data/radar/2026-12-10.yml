@@ -1,0 +1,854 @@
+# Lot du radar OSFarm. Passer « publier » à false pour écarter une fiche,
+# corriger « resume » au besoin. La fusion de la pull request publie le reste.
+date: '2026-12-10'
+examines: 352
+retenus: 26
+rejets:
+  deja_vu: 238
+  deja_sur_le_site: 6
+  licence: 34
+  score: 0
+pannes: []
+candidats:
+- id: 83ba70850ae2
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: agstack/OpenAgri-UserDashboard
+  url: https://github.com/agstack/OpenAgri-UserDashboard
+  description: 'The OpenAgri web app for farmers and advisors: field work, farm maps, weather, irrigation,
+    crop-protection risk and reports in one place.'
+  licence: apache-2.0
+  date_maj: '2026-12-10'
+  techno: TypeScript
+  popularite: 5
+  mots_cles:
+  - agriculture
+  - agstack
+  - dashboard
+  - digital-agriculture
+  - farm-management
+  - horizon-europe
+  - material-ui
+  - openagri
+  score: 95
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, farmer, irrigation, weather'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'The OpenAgri web app for farmers and advisors: field work, farm maps, weather, irrigation,
+    crop-protection risk and reports in one place.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: ed4be346cb69
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: agstack/OpenAgri-IrrigationManagement
+  url: https://github.com/agstack/OpenAgri-IrrigationManagement
+  description: 'Irrigation service for OpenAgri: crop water needs (ETo) from weather data and soil-moisture
+    analysis with field capacity and stress levels.'
+  licence: apache-2.0
+  date_maj: '2026-12-10'
+  techno: Python
+  popularite: 11
+  mots_cles:
+  - agriculture
+  - agstack
+  - digital-agriculture
+  - evapotranspiration
+  - fastapi
+  - horizon-europe
+  - irrigation
+  - json-ld
+  score: 95
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop, irrigation, water, weather'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'Irrigation service for OpenAgri: crop water needs (ETo) from weather data and soil-moisture
+    analysis with field capacity and stress levels.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 72d57702340a
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: agstack/OpenAgri-ReportingService
+  url: https://github.com/agstack/OpenAgri-ReportingService
+  description: 'Reporting service for OpenAgri: print-ready PDF field notebooks and irrigation, input,
+    compost and livestock reports from farm records.'
+  licence: apache-2.0
+  date_maj: '2026-12-10'
+  techno: Python
+  popularite: 8
+  mots_cles:
+  - agriculture
+  - agstack
+  - digital-agriculture
+  - farm-records
+  - fastapi
+  - field-notebook
+  - horizon-europe
+  - json-ld
+  score: 95
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, livestock, compost, irrigation'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'Reporting service for OpenAgri: print-ready PDF field notebooks and irrigation, input, compost
+    and livestock reports from farm records.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 3121b5bff4bf
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: agstack/OpenAgri-FarmCalendar
+  url: https://github.com/agstack/OpenAgri-FarmCalendar
+  description: 'Digital farm calendar for OpenAgri: record field work and observations; manage farms,
+    parcels, crops, animals, machinery and farm inputs.'
+  licence: apache-2.0
+  date_maj: '2026-12-10'
+  techno: Python
+  popularite: 12
+  mots_cles:
+  - agriculture
+  - agstack
+  - digital-agriculture
+  - django
+  - farm-management
+  - farm-records
+  - field-notebook
+  - horizon-europe
+  score: 94
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, crop'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'Digital farm calendar for OpenAgri: record field work and observations; manage farms, parcels,
+    crops, animals, machinery and farm inputs.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: aa4a213c1785
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: AgroNode/agronode
+  url: https://github.com/AgroNode/agronode
+  description: ESP32 IoT monitoring platform with MQTT, real-time telemetry, and dynamic sensors.
+  licence: mit
+  date_maj: '2026-12-09'
+  techno: Go
+  popularite: 3
+  mots_cles:
+  - agriculture
+  - esp32
+  - iot
+  - monitoring
+  - mqtt
+  - smart-farming
+  score: 92
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, farming'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: ESP32 IoT monitoring platform with MQTT, real-time telemetry, and dynamic sensors.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 7820d1410ffd
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: agstack/OpenAgri-WeatherService
+  url: https://github.com/agstack/OpenAgri-WeatherService
+  description: 'Weather service for OpenAgri: 5-day forecasts, history, livestock heat-stress (THI) alerts,
+    and the best hours for spraying and drone flights.'
+  licence: apache-2.0
+  date_maj: '2026-12-10'
+  techno: Python
+  popularite: 24
+  mots_cles:
+  - agriculture
+  - agrometeorology
+  - agstack
+  - digital-agriculture
+  - fastapi
+  - horizon-europe
+  - json-ld
+  - openagri
+  score: 91
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, livestock, weather'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'Weather service for OpenAgri: 5-day forecasts, history, livestock heat-stress (THI) alerts,
+    and the best hours for spraying and drone flights.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 174414625ceb
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: agstack/OpenAgri-GateKeeper
+  url: https://github.com/agstack/OpenAgri-GateKeeper
+  description: 'Single sign-on and secure gateway for OpenAgri: one login for every service, JWT tokens,
+    and per-organisation roles for farms and services.'
+  licence: apache-2.0
+  date_maj: '2026-12-09'
+  techno: Python
+  popularite: 8
+  mots_cles:
+  - agriculture
+  - agstack
+  - api-gateway
+  - authentication
+  - authorization
+  - digital-agriculture
+  - django
+  - horizon-europe
+  score: 88
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'Single sign-on and secure gateway for OpenAgri: one login for every service, JWT tokens, and
+    per-organisation roles for farms and services.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 13b5193813f2
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: agstack/OpenAgri-PestAndDiseaseManagement
+  url: https://github.com/agstack/OpenAgri-PestAndDiseaseManagement
+  description: 'Pest and disease risk for OpenAgri: daily risk forecasts from weather data, crop-specific
+    risk models and degree days for pest development.'
+  licence: apache-2.0
+  date_maj: '2026-12-10'
+  techno: Python
+  popularite: 13
+  mots_cles:
+  - agriculture
+  - agstack
+  - crop-protection
+  - degree-days
+  - digital-agriculture
+  - fastapi
+  - fuzzy-logic
+  - horizon-europe
+  score: 82
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, weather'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'Pest and disease risk for OpenAgri: daily risk forecasts from weather data, crop-specific risk
+    models and degree days for pest development.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b181e78cf746
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: CoverCalc Pro Landscape Quantity Kit
+  url: https://github.com/LydiaTools/covercalcpro-landscape-quantity-kit
+  description: MIT-licensed offline browser checker for landscape volumes and whole-bag counts.
+  licence: mit
+  date_maj: '2026-10-07'
+  techno: HTML
+  popularite: 0
+  mots_cles:
+  - Calculators
+  - bag-quantity
+  - calculator
+  - gardening
+  - javascript
+  - landscape-materials
+  - landscaping
+  - mulch
+  score: 75
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-10'
+  publier: true
+  resume: MIT-licensed offline browser checker for landscape volumes and whole-bag counts.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 6c254772d292
+  famille: logiciel
+  relecteur: ionosphere
+  source: github-elevage
+  titre: MacNite/HiveInside
+  url: https://github.com/MacNite/HiveInside
+  description: Battery-powered in-hive sensor for climate, vibration and acoustic monitoring. Built on
+    XIAO nRF54LM20A Sense with Zephyr, BLE beaconing, FFT analysis and MCUboot OTA, designed to integrate
+    wirelessly with HiveHub.
+  licence: mit
+  date_maj: '2026-12-01'
+  techno: C
+  popularite: 3
+  mots_cles:
+  - acoustic-monitoring
+  - beehive
+  - beehive-monitoring
+  - beekeeping
+  - ble-beacon
+  - bluetooth-low-energy
+  - fft
+  - hivehub
+  score: 73
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : beehive'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: Battery-powered in-hive sensor for climate, vibration and acoustic monitoring. Built on XIAO
+    nRF54LM20A Sense with Zephyr, BLE beaconing, FFT analysis and MCUboot OTA, designed to integrate wirelessly
+    with HiveHub.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 3922e0ef26ea
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: Open Plant Pathology
+  url: https://openplantpathology.netlify.app/
+  depot: https://github.com/openplantpathology/OpenPlantPathology
+  description: A community that values open data and computational tools for advancing epidemiology and
+    pathogen population biology and ecology.
+  licence: mit
+  date_maj: '2024-10-01'
+  techno: HTML
+  popularite: 21
+  mots_cles:
+  - Crop Modeling, Phenotyping, and Pathology
+  - openplantpathology
+  - reproducible-research
+  score: 61
+  raisons:
+  - licence mit
+  - aucune activité récente
+  - 'vocabulaire : crop'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-10'
+  publier: true
+  resume: A community that values open data and computational tools for advancing epidemiology and pathogen
+    population biology and ecology.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 25209c339d60
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: '6G-PATH UC-FARM-2: Aerial Vineyard Imagery from an Automated Drone Flight'
+  url: https://doi.org/10.5281/zenodo.25009057
+  description: This dataset comprises a collection of aerial images acquired during an automated drone
+    flight conducted as part of the UC-FARM-2 &ndash; Smart Vineyards trials within the European Horizon
+    Europe project 6G-PATH (6G Pilots and Trials Through Europe). The UC-FARM-2 use case investigates
+    the application of advanced connectivity, edge computing, automated aerial systems and data-driven
+    technologies t
+  licence: cc-by-4.0
+  date_maj: '2026-12-09'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - 6G-PATH
+  - Smart Vineyards
+  - Precision Agriculture
+  - Drone Imagery
+  - Automated Drone Flight
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, vineyard'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: This dataset comprises a collection of aerial images acquired during an automated drone flight
+    conducted as part of the UC-FARM-2 &ndash; Smart Vineyards trials within the European Horizon Europe
+    project 6G-PATH (6G…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 745575a1edd3
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Silene_Veronica
+  url: https://doi.org/10.5281/zenodo.25059500
+  description: Data and code Comparative agronomic and quality assessment of Silene vulgaris (Moench)
+    Garcke and Veronica beccabunga L. grown in floating hydroponics as alternative salad crops Stefania
+    Truschi (1), Alfonso Crisci (2) , Piero Bruschi (1) , Lorenzo Marini (1) and Anna Lenzi (1) 1 Department
+    of Agriculture, Food, Environment and Forestry (DAGRI), University of Florence, Piazzale delle Cascine
+    18, F
+  licence: cc-by-4.0
+  date_maj: '2026-12-10'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 91
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop, forestry, food'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: Data and code Comparative agronomic and quality assessment of Silene vulgaris (Moench) Garcke
+    and Veronica beccabunga L. grown in floating hydroponics as alternative salad crops Stefania Truschi
+    (1), Alfonso Crisci…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 88a1f4706841
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: dronefreak/Mali-Crop-Type-2019
+  url: https://huggingface.co/datasets/dronefreak/Mali-Crop-Type-2019
+  description: '2019 Mali Crop Type Training Data (Sentinel-2 time series) Unofficial mirror of the 2019
+    Mali Crop Type Training Data from NASA Harvest: 33 Sentinel-2 chips of 256 x 256 pixels at 10 m, each
+    with 41 dates (May to November 2019) of 12 bands and a cloud mask, and ground-surveyed fields of'
+  licence: cc-by-4.0
+  date_maj: '2026-12-09'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - remote-sensing
+  - sentinel-2
+  - satellite-image-time-series
+  - crop-type-mapping
+  - agriculture
+  - semantic-segmentation
+  - earth-observation
+  score: 91
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop, harvest, remote-sensing'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: '2019 Mali Crop Type Training Data (Sentinel-2 time series) Unofficial mirror of the 2019 Mali
+    Crop Type Training Data from NASA Harvest: 33 Sentinel-2 chips of 256 x 256 pixels at 10 m, each with
+    41 dates (May to…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: a7c261619ada
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: AGRIBALYSE 4
+  url: https://www.data.gouv.fr/datasets/agribalyse-4
+  description: 'Version : **AGRIBALYSE® v4.0** (décembre 2026) AGRIBALYSE® est une base de données de
+    référence des indicateurs d''impacts environnementaux des produits agricoles produits en France et
+    des produits alimentaires consommés en France. Ces données ont vocation à contribuer à la transition
+    environnementale des systèmes agricoles et alimentaires. Elles sont fondées sur la [méthode de l''Analyse
+    du Cycle d'
+  licence: etalab-2.0
+  date_maj: '2026-12-10'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - acv
+  - agribalyse
+  - agriculture
+  - alimentation
+  - analyse-du-cycle-de-vie
+  - impact-environnemental
+  score: 88
+  raisons:
+  - licence etalab-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agricole, agriculture, alimentaire'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'Version : **AGRIBALYSE® v4.0** (décembre 2026) AGRIBALYSE® est une base de données de référence
+    des indicateurs d''impacts environnementaux des produits agricoles produits en France et des produits
+    alimentaires…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 6dd2e323d80f
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Data for: Agricultural restructuring and forest-sink uncertainty shape land-based mitigation
+    in Czechia'
+  url: https://doi.org/10.5281/zenodo.25005706
+  description: 'This repository provides the datasets supporting the paper: &ldquo;Agricultural restructuring
+    and forest-sink uncertainty shape land-based mitigation in Czechia.&rdquo; Submitted to npj Climate
+    Action . The repository contains the datasets supporting the analysis of greenhouse gas emissions
+    and removals from agriculture, forestry and other land use (AFOLU) in Czechia under alternative socioeconomi'
+  licence: cc-by-4.0
+  date_maj: '2026-12-09'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 88
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, forestry, greenhouse'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'This repository provides the datasets supporting the paper: &ldquo;Agricultural restructuring
+    and forest-sink uncertainty shape land-based mitigation in Czechia.&rdquo; Submitted to npj Climate
+    Action . The…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 779521eef7ba
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: The history of the processes of rationalizing and optimizing farms in the Khorezm region
+  url: https://doi.org/10.5281/zenodo.25009490
+  description: This article provides information on the history of the rationalization and optimization
+    of farms within the agricultural sector of the Khorezm region
+  licence: cc-by-4.0
+  date_maj: '2026-12-09'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Agriculture, homestead,private land ownership, collective and state farms, personal subsidiary farms.
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: This article provides information on the history of the rationalization and optimization of
+    farms within the agricultural sector of the Khorezm region
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: eb59ee3824ef
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Soybean Canopy Segmentation (SCS): A Benchmark Dataset for Agricultural Semantic Segmentation'
+  url: https://doi.org/10.5281/zenodo.22233849
+  description: The Soybean Canopy Segmentation (SCS) dataset contains 1,200 plot-level UAV RGB images
+    and corresponding binary segmentation masks for semantic segmentation research in agricultural systems.
+    The images were extracted from UAV-generated orthomosaics of multiple soybean breeding trials conducted
+    by the Arkansas Soybean Breeding Program . These trials captured diverse real-world field conditions,
+    ena
+  licence: cc-by-4.0
+  date_maj: '2026-12-10'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Soybean Canopy Segmentation
+  - UAV Imagery
+  - Semantic Segmentation
+  - Computer Vision
+  - Foundation Models
+  - Precision Agriculture
+  - Crop Phenotyping
+  - Segment Anything Model
+  score: 82
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: The Soybean Canopy Segmentation (SCS) dataset contains 1,200 plot-level UAV RGB images and corresponding
+    binary segmentation masks for semantic segmentation research in agricultural systems. The images were
+    extracted…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: fb3d41e00e68
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: LaaGee/nigeria-crop-disease-dataset-v2
+  url: https://huggingface.co/datasets/LaaGee/nigeria-crop-disease-dataset-v2
+  description: 'LaaGee Nigeria Crop Disease Dataset (v2 — Cleaned & Deduplicated) Cleaned, perceptual-hash
+    deduplicated, leakage-free (80/10/10) dataset across top Nigerian crops. Per-disease cap: 700 unique
+    raw images (no pre-split synthetic duplication). Stage-1 Checker cap: 1500 unique images per'
+  licence: cc-by-4.0
+  date_maj: '2026-12-07'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - nigeria
+  - crop-disease
+  - computer-vision
+  score: 82
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'LaaGee Nigeria Crop Disease Dataset (v2 — Cleaned & Deduplicated) Cleaned, perceptual-hash
+    deduplicated, leakage-free (80/10/10) dataset across top Nigerian crops. Per-disease cap: 700 unique
+    raw images (no pre-split…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f8a3ed289c40
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: InriaXagriscienceFM/20k_multi_class_crop_disease_kaggle_classification
+  url: https://huggingface.co/datasets/InriaXagriscienceFM/20k_multi_class_crop_disease_kaggle_classification
+  description: '20k Multi Class Crop Disease Kaggle Classification RGB images of Bread Wheat, Maize /
+    Corn, Sugarcane, Rice, Upland Cotton, labelled with one class per image. The dataset contains 18,136
+    images across 45 classes: American Bollworm on Cotton, Anthracnose on Cotton, Army worm, Bacterial'
+  licence: cc0-1.0
+  date_maj: '2026-12-06'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agml
+  - agriculture
+  - observation-level-leaf
+  score: 82
+  raisons:
+  - licence cc0-1.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 20k Multi Class Crop Disease Kaggle Classification RGB images of Bread Wheat, Maize / Corn,
+    Sugarcane, Rice, Upland Cotton, labelled with one class per image. The dataset contains 18,136 images
+    across 45 classes:…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f5d3ef2a2439
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Data and analysis scripts for: Cavitation-plasma-activated water lowers nitrate content in lettuce
+    and basil grown in hydroponic, aquaponic and soil cultivation'
+  url: https://doi.org/10.5281/zenodo.23985092
+  description: Per-plant and per-sample data, analysis scripts and their complete output for the article
+    "Cavitation-plasma-activated water lowers nitrate content in lettuce and basil grown in hydroponic,
+    aquaponic and soil cultivations" (submitted to Food Research International). Lettuce (Lactuca sativa)
+    and basil (Ocimum basilicum) were grown with water or nutrient solution treated by CaviPlasma, a cavitation-
+  licence: cc-by-4.0
+  date_maj: '2026-12-10'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - plasma-activated water
+  - nitrate
+  - lettuce
+  - basil
+  - hydroponics
+  - aquaponics
+  - reactive oxygen species
+  - food quality
+  score: 79
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : soil, food, water'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: Per-plant and per-sample data, analysis scripts and their complete output for the article "Cavitation-plasma-activated
+    water lowers nitrate content in lettuce and basil grown in hydroponic, aquaponic and soil…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 0cbfb8673b2c
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Soil data included in article "Bogunovic et al. 2026. Land-use contrasts in soil structure, carbon
+    storage and hydrological functioning in peri-urban Zagreb. Ge
+  url: https://doi.org/10.5281/zenodo.24876786
+  description: Soil dataset with the values of soil harness measured with a penetrometer included in the
+    publication Bogunovic et al. 2026. Land-use contrasts in soil structure, carbon storage and hydrological
+    functioning in peri-urban Zagreb. Geoderma. 476, 118156. https://doi.org/10.1016/j.geoderma.2026.118156
+    This dataset are related to Lighthouse 4 from InBestSoil project. We include files in three different
+  licence: cc-by-4.0
+  date_maj: '2026-12-10'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - soil carbon
+  - soil science
+  - water holding capacity
+  - bulk density
+  - Water-stable aggregates
+  - flood risk
+  - infiltration rate
+  score: 79
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : soil, carbon, water'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: Soil dataset with the values of soil harness measured with a penetrometer included in the publication
+    Bogunovic et al. 2026. Land-use contrasts in soil structure, carbon storage and hydrological functioning
+    in…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 480fa26d99ca
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: Sainath001/CropDriveSD
+  url: https://huggingface.co/datasets/Sainath001/CropDriveSD
+  description: CropDriveSD A small tracked robot driven by a person under the canopy of harvest-stage
+    corn in South Dakota, October 2026. Two colour and depth (RGB-D) cameras, a 360° light detection and
+    ranging (LiDAR) sensor with its inertial measurement unit (IMU), real-time kinematic (RTK) satell
+  licence: cc-by-4.0
+  date_maj: '2026-12-04'
+  techno: ''
+  popularite: 13
+  mots_cles:
+  - agriculture
+  - under-canopy
+  - corn
+  - rgb-d
+  - lidar
+  - imu
+  - gnss
+  - odometry
+  score: 79
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: CropDriveSD A small tracked robot driven by a person under the canopy of harvest-stage corn
+    in South Dakota, October 2026. Two colour and depth (RGB-D) cameras, a 360° light detection and ranging
+    (LiDAR) sensor with…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 03a05590e418
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: origin-data-lab/hand-position-head-mounted-frame-16x9-crop-egocentric
+  url: https://huggingface.co/datasets/origin-data-lab/hand-position-head-mounted-frame-16x9-crop-egocentric
+  description: 'Origin Data Lab · Technical Field Note #35 ODL Hand Position And 16x9 Crop Loss English
+    technical note | Korean technical note ODL Hand position in a head-mounted 4x3 frame and 16x9 crop
+    loss (Field Note 35) Where 3,692 detected hands sit in a head-mounted 4:3 work'
+  licence: cc-by-4.0
+  date_maj: '2026-12-07'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - egocentric
+  - hand-position
+  - cropping
+  - data-qa
+  - robotics
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'Origin Data Lab · Technical Field Note #35 ODL Hand Position And 16x9 Crop Loss English technical
+    note | Korean technical note ODL Hand position in a head-mounted 4x3 frame and 16x9 crop loss (Field
+    Note 35) Where…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 6d2fee334726
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: rtx12/UTKFace-Cropped
+  url: https://huggingface.co/datasets/rtx12/UTKFace-Cropped
+  description: 'UTKFace Aligned & Cropped Faces Dataset Disclaimer: I do not own or manage this dataset.
+    It is sourced from the paper Age Progression/Regression by Conditional Adversarial Autoencoder by
+    Zhang et al., published in the IEEE Conference on Computer Vision and Pattern Recognition (CVPR 20'
+  licence: mit
+  date_maj: '2026-12-03'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 73
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-10'
+  publier: true
+  resume: 'UTKFace Aligned & Cropped Faces Dataset Disclaimer: I do not own or manage this dataset. It
+    is sourced from the paper Age Progression/Regression by Conditional Adversarial Autoencoder by Zhang
+    et al., published in…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 088a763e5ae5
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: Shubham12864/plant-leaf-disease-detection-using-cnn
+  url: https://huggingface.co/Shubham12864/plant-leaf-disease-detection-using-cnn
+  description: onnx image-classification agricultural-ai plant-leaf-disease pure-2d-cnn convnext-v2 conformal-prediction
+    edge-ai model-index
+  licence: mit
+  date_maj: '2026-12-06'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - onnx
+  - image-classification
+  - agricultural-ai
+  - plant-leaf-disease
+  - pure-2d-cnn
+  - convnext-v2
+  - conformal-prediction
+  - edge-ai
+  score: 67
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-10'
+  publier: true
+  resume: onnx image-classification agricultural-ai plant-leaf-disease pure-2d-cnn convnext-v2 conformal-prediction
+    edge-ai model-index
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+resume_genere_le: 2026-12-10 20:40
