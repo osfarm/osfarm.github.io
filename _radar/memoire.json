@@ -151,6 +151,12 @@
   "statut": "propose",
   "url": "https://www.data.gouv.fr/datasets/groupes-daction-locale-peche-et-aquaculture-2023-2027-normandie-1"
  },
+ "088a763e5ae5": {
+  "examine_le": "2026-12-16",
+  "score": 67,
+  "statut": "propose",
+  "url": "https://huggingface.co/Shubham12864/plant-leaf-disease-detection-using-cnn"
+ },
  "08d14149ae35": {
   "examine_le": "2026-12-01",
   "score": 77,
@@ -211,6 +217,12 @@
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
   "url": "https://www.kaggle.com/code/girgismicheal/plant-s-leaf-counting-using-vgg16"
+ },
+ "0bf2234ad09d": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11384"
  },
  "0ce570823952": {
   "examine_le": "2026-10-13",
@@ -398,6 +410,12 @@
   "score": 67,
   "statut": "propose",
   "url": "https://huggingface.co/LishaV01/agriculture-crop-disease-detection"
+ },
+ "148743ebf534": {
+  "examine_le": "2026-12-16",
+  "score": 74,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.22957213"
  },
  "14967332dc31": {
   "examine_le": "2026-09-17",
@@ -846,6 +864,12 @@
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.24717011"
  },
+ "299c89b25909": {
+  "examine_le": "2026-12-16",
+  "score": 91,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25287004"
+ },
  "29b467527615": {
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
@@ -971,6 +995,12 @@
   "score": 92,
   "statut": "propose",
   "url": "https://github.com/Joaquin-Gajardo/nigeria-crop-mask"
+ },
+ "30d55e543824": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11351"
  },
  "30fd807fe8fb": {
   "examine_le": "2026-09-17",
@@ -1398,6 +1428,12 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/datasets/MrOvkill/green-thumb-crops"
  },
+ "42973f4c33b1": {
+  "examine_le": "2026-12-16",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25209928"
+ },
  "42acfdb799ca": {
   "examine_le": "2026-09-26",
   "score": 56,
@@ -1425,6 +1461,12 @@
   "examine_le": "2026-11-13",
   "statut": "sans_licence",
   "url": "https://huggingface.co/datasets/Saint-lsy/endoscopy-outer-crop-v2"
+ },
+ "43dc7b742201": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11097"
  },
  "4441d1d5c451": {
   "examine_le": "2026-11-30",
@@ -1729,6 +1771,12 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/tiganihatim/plant-disease-detector"
  },
+ "540d67efea2b": {
+  "examine_le": "2026-12-16",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25298012"
+ },
  "542e3b7210e7": {
   "examine_le": "2026-09-21",
   "score": 79,
@@ -1822,7 +1870,7 @@
   "url": "https://doi.org/10.5281/zenodo.24541577"
  },
  "59956ff8194b": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/Sibajx/davis-sdr-greenhouse"
  },
@@ -1830,6 +1878,18 @@
   "examine_le": "2026-11-13",
   "statut": "sans_licence",
   "url": "https://huggingface.co/gauravkumar8923/plant-disease-model"
+ },
+ "59c9ad9f8ded": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11204"
+ },
+ "5a36fc52a6de": {
+  "examine_le": "2026-12-16",
+  "score": 71,
+  "statut": "propose",
+  "url": "https://www.data.gouv.fr/datasets/carte-des-unite-agronomique-de-la-base-de-donnees-agro-pedologiques-de-la-guyane-2017"
  },
  "5a719f01a287": {
   "examine_le": "2026-11-23",
@@ -1863,6 +1923,11 @@
   "score": 93,
   "statut": "propose",
   "url": "https://github.com/waldoj/frostline"
+ },
+ "5ba7360be7c7": {
+  "examine_le": "2026-12-16",
+  "statut": "sans_licence",
+  "url": "https://doi.org/10.5281/zenodo.25270850"
  },
  "5bcae5f18eb5": {
   "examine_le": "2026-09-26",
@@ -2180,6 +2245,12 @@
   "statut": "propose",
   "url": "https://github.com/MacNite/HiveInside"
  },
+ "6ceba7c3ad5b": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11210"
+ },
  "6d7b1c54668b": {
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
@@ -2253,6 +2324,12 @@
   "statut": "propose",
   "url": "https://huggingface.co/buildxsomnath/CustomCNN-5Blocks-PlantDiseaseDetection"
  },
+ "70ee4562d97c": {
+  "examine_le": "2026-12-16",
+  "score": 63,
+  "statut": "propose",
+  "url": "https://github.com/vetrns/AquaSmart"
+ },
  "713e478bf2a1": {
   "examine_le": "2026-09-21",
   "score": 77,
@@ -2281,6 +2358,12 @@
   "score": 85,
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.24715501"
+ },
+ "72325d2bf89e": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.10899"
  },
  "72a1fcfccb06": {
   "examine_le": "2026-09-26",
@@ -2377,6 +2460,12 @@
   "statut": "sans_licence",
   "url": "https://github.com/Abe404/root_painter"
  },
+ "74deaee42acc": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://huggingface.co/HuggFaceDk/plant-disease-resnet18"
+ },
  "7502092a85dd": {
   "examine_le": "2026-09-26",
   "score": 79,
@@ -2409,6 +2498,12 @@
   "score": 92,
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.24185426"
+ },
+ "76df3fe00679": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11196"
  },
  "77047ce2a3eb": {
   "examine_le": "2026-10-05",
@@ -2682,10 +2777,21 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/datasets/geonmin-kim/rollout_groot_so101_mfm_crop256__step9500_move_the_red_cube_from_t_rtc_1106_1425_20261106_142623"
  },
+ "8279b0a280a2": {
+  "examine_le": "2026-12-16",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/sathviktantry/Plant_disease_detection"
+ },
  "82c0a1534c14": {
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
   "url": "https://openhydroponics.com/"
+ },
+ "838facb6e948": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://huggingface.co/Ashiiiiii/plant_disease"
  },
  "83ba70850ae2": {
   "examine_le": "2026-12-14",
@@ -2884,6 +2990,12 @@
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
   "url": "https://huggingface.co/KAHIYE/Plant-Disease-Predictor"
+ },
+ "8c080c91a1e4": {
+  "examine_le": "2026-12-16",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25211263"
  },
  "8c2bda86e9e7": {
   "examine_le": "2026-10-05",
@@ -3135,6 +3247,12 @@
   "examine_le": "2026-09-21",
   "statut": "sans_licence",
   "url": "https://github.com/ankit-sengupta05/Smart-Agriculture-Assistant"
+ },
+ "9bab24c90427": {
+  "examine_le": "2026-12-16",
+  "score": 64,
+  "statut": "propose",
+  "url": "https://huggingface.co/Giftmutie/agriculture-crop-disease-detection"
  },
  "9bab5b1d1d09": {
   "examine_le": "2026-12-16",
@@ -4680,6 +4798,12 @@
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.23696274"
  },
+ "e16c78584d61": {
+  "examine_le": "2026-12-16",
+  "score": 64,
+  "statut": "propose",
+  "url": "https://huggingface.co/RajanMishra/agriculture-crop-disease-detection"
+ },
  "e1e3f8070f68": {
   "examine_le": "2026-12-01",
   "score": 85,
@@ -4723,6 +4847,12 @@
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
   "url": "https://github.com/farmbot-ros/"
+ },
+ "e50b1eb10537": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://huggingface.co/hunterplant/plant-disease-detection"
  },
  "e527f1d5052e": {
   "examine_le": "2026-10-26",
@@ -4829,6 +4959,12 @@
   "statut": "propose",
   "url": "https://github.com/WriteW/TapLog"
  },
+ "eb5e74cd04c2": {
+  "examine_le": "2026-12-16",
+  "score": 58,
+  "statut": "propose",
+  "url": "https://huggingface.co/15juneee/agriculture-advisor"
+ },
  "ec10ca910ba2": {
   "examine_le": "2026-12-16",
   "statut": "sans_licence",
@@ -4917,6 +5053,12 @@
   "score": 85,
   "statut": "propose",
   "url": "https://github.com/nkz-os/nkz"
+ },
+ "f13be81ec2e0": {
+  "examine_le": "2026-12-16",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25286452"
  },
  "f1425776485a": {
   "examine_le": "2026-12-16",
@@ -5102,6 +5244,12 @@
   "statut": "propose",
   "url": "https://huggingface.co/datasets/InriaXagriscienceFM/20k_multi_class_crop_disease_kaggle_classification"
  },
+ "f8ac0643f245": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.08636"
+ },
  "f8f01018d0ac": {
   "examine_le": "2026-12-01",
   "score": 76,
@@ -5272,6 +5420,12 @@
   "score": 82,
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.22943998"
+ },
+ "feb0b4af1ee3": {
+  "examine_le": "2026-12-16",
+  "score": 76,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25264828"
  },
  "feb38c890e7e": {
   "examine_le": "2026-09-26",
