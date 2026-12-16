@@ -1,12 +1,12 @@
 # Lot du radar OSFarm. Passer « publier » à false pour écarter une fiche,
 # corriger « resume » au besoin. La fusion de la pull request publie le reste.
 date: '2026-12-16'
-examines: 354
-retenus: 25
+examines: 353
+retenus: 49
 rejets:
-  deja_vu: 229
+  deja_vu: 294
   deja_sur_le_site: 6
-  licence: 54
+  licence: 3
   score: 0
 pannes: []
 candidats:
@@ -767,4 +767,670 @@ candidats:
   interet: ''
   pertinence: inconnu
   redige_par: aucun
-resume_genere_le: 2026-12-16 00:59
+- id: 0bf2234ad09d
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'tobler: Spatial interpolation and areal analysis for Python'
+  url: https://joss.theoj.org/papers/10.21105/joss.11384
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-16'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - geographic information science
+  - interpolation
+  - spatial analysis
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 72325d2bf89e
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'Pyxations: organizing, parsing, and analyzing eye-movement data using Python'
+  url: https://joss.theoj.org/papers/10.21105/joss.10899
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-10'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - eye tracking
+  - data analysis
+  - gaze
+  - neuroscience
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 30d55e543824
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'GHOST: A C++ framework to model and solve combinatorial optimization problems'
+  url: https://joss.theoj.org/papers/10.21105/joss.11351
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-09'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - combinatorial optimization
+  - constraint programming
+  - meta-heuristics
+  - local search
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 59c9ad9f8ded
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'torchTT: A PyTorch-based Tensor-Train Toolbox'
+  url: https://joss.theoj.org/papers/10.21105/joss.11204
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-09'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - PyTorch
+  - tensor decomposition
+  - tensor train
+  - high-dimensional data
+  - scientific computing
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 76df3fe00679
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'PySlyde: A Lightweight, Open-Source Toolkit for Pathology Preprocessing'
+  url: https://joss.theoj.org/papers/10.21105/joss.11196
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-09'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - computational pathology
+  - whole-slide images
+  - digital pathology
+  - image preprocessing
+  - foundation models
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 43dc7b742201
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'Numpydantic: Static and dynamic array constraint validation for data standards and working programmers'
+  url: https://joss.theoj.org/papers/10.21105/joss.11097
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-09'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f8ac0643f245
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'Kleinkram: Open Robotic Data Management'
+  url: https://joss.theoj.org/papers/10.21105/joss.08636
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-09'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - robotics
+  - data management
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 6ceba7c3ad5b
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'biometryassist: an R package to aid the design and analysis of agronomic experiments'
+  url: https://joss.theoj.org/papers/10.21105/joss.11210
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-05'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - experimental design
+  - linear mixed models
+  - reproducible research
+  - professional development
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 70ee4562d97c
+  famille: logiciel
+  relecteur: ionosphere
+  source: github-elevage
+  titre: vetrns/AquaSmart
+  url: https://github.com/vetrns/AquaSmart
+  description: Platform Cloud Aquaculture berbasis AI untuk investor & manajer tambak — prediksi pertumbuhan
+    ikan, optimasi pakan, dan analisis risiko mortalitas dengan XGBoost & LLM. React + TypeScript, PWA-ready.
+    (BETA)
+  licence: mit
+  date_maj: '2026-08-08'
+  techno: TypeScript
+  popularite: 6
+  mots_cles:
+  - aquaculture
+  - pwa
+  - react
+  - tyypescript
+  - xgboost
+  score: 63
+  raisons:
+  - licence mit
+  - actif (moins d'un an)
+  propose_le: '2026-12-16'
+  publier: true
+  resume: Platform Cloud Aquaculture berbasis AI untuk investor & manajer tambak — prediksi pertumbuhan
+    ikan, optimasi pakan, dan analisis risiko mortalitas dengan XGBoost & LLM. React + TypeScript, PWA-ready.
+    (BETA)
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 299c89b25909
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: DESIGN AND TECHNOLOGICAL FOUNDATIONS AND PARAMETER OPTIMIZATION OF WORKING BODIES OF A UNIVERSAL
+    HYDRAULIC-DRIVEN COTTON STALK SHREDDER
+  url: https://doi.org/10.5281/zenodo.25287004
+  description: '&nbsp; Clearing fields of cotton stalks after harvesting, followed by shredding and incorporating
+    plant residues into the soil, is a crucial agrotechnical practice for preserving soil fertility and
+    increasing crop yields. Existing mechanical-driven cotton stalk shredders mounted on the rear tractor
+    hitch and powered by the power take-off shaft face design limitations when adapting to different row'
+  licence: cc-by-4.0
+  date_maj: '2026-12-16'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - cotton stalk shredder, hydraulic motor, gear pump, vertical rotor, row spacing, belt drive, front
+    hitch, shredding quality, energy efficiency.
+  score: 91
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop, soil, tractor, yield'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: '&nbsp; Clearing fields of cotton stalks after harvesting, followed by shredding and incorporating
+    plant residues into the soil, is a crucial agrotechnical practice for preserving soil fertility and
+    increasing crop…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: feb0b4af1ee3
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Data and code for: Destination Income, Export Unit-Value Premiums and Smallholder Organizations:
+    Firm-Level Evidence from Peruvian Green Coffee Exports'
+  url: https://doi.org/10.5281/zenodo.25264828
+  description: 'Version 2.0 accompanies the revised manuscript (first round of peer review, Agriculture,
+    MDPI). It adds the scripts and processed data of the revision: destination coffee demand excluding
+    imports from Peru, world coffee imports (UN Comtrade and ITC Trade Map, 2015&ndash;2025), the extended
+    sample of potential destinations, shipment-level product attributes, price transmission robustness
+    and diagno'
+  licence: cc-by-4.0
+  date_maj: '2026-12-16'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - green coffee; export performance; gravity model; PPML; cooperatives; farm-gate prices; Peru.
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: 'Version 2.0 accompanies the revised manuscript (first round of peer review, Agriculture, MDPI).
+    It adds the scripts and processed data of the revision: destination coffee demand excluding imports
+    from Peru, world…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 148743ebf534
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: GRAPE-Bag | Dataset of ROS 2 bags recording bunch of grapes in vineyard during different seasons
+  url: https://doi.org/10.5281/zenodo.22957213
+  description: ''
+  licence: cc-by-4.0
+  date_maj: '2026-12-16'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 74
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : vineyard'
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 540d67efea2b
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Future Forests Forecast Challenge, Netherlands pilot: NBI6–NBI7 inventory, terrain and soil,
+    and monthly climate tables'
+  url: https://doi.org/10.5281/zenodo.25298012
+  description: 'Input tables of the Netherlands pilot of the Future Forests Forecast Challenge, based
+    on National Forest Inventory (NFI) data. Modelling groups initialise forest growth models with the
+    Dutch National Forest Inventory (Nederlandse Bosinventarisatie: NBI6, 2012–2013, and NBI7, 2017–2021)
+    and predict the forest state at NBI8, expected by end of April 2027. The tables are updated when new
+    data become '
+  licence: cc-by-4.0
+  date_maj: '2026-12-16'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - national forest inventory
+  - forest dynamics
+  - forecasting challenge
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : soil'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: Input tables of the Netherlands pilot of the Future Forests Forecast Challenge, based on National
+    Forest Inventory (NFI) data. Modelling groups initialise forest growth models with the Dutch National
+    Forest Inventory…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f13be81ec2e0
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: PRELIMINARY ASSESSMENT OF THE MASS FRACTION COMPOSITION AND STORABILITY OF MICROTUBERS OF THE
+    HAMKOR 1150 POTATO VARIETY
+  url: https://doi.org/10.5281/zenodo.25286452
+  description: 'This article presents the results of fractionating in vitro-produced microtubers of the
+    Hamkor 1150 potato variety following greening, determining their number and mass, and assessing preliminary
+    changes during storage. The study was conducted in two replicates, and the microtubers were classified
+    into Very Small (VS), Small-Small (SS), Small (S), and Medium (M) fractions. In the first replicate, '
+  licence: cc-by-4.0
+  date_maj: '2026-12-16'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - potato, Hamkor 1150, in vitro, microtuber, greening, fraction, storability, mass loss, seed material.
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : seed'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: This article presents the results of fractionating in vitro-produced microtubers of the Hamkor
+    1150 potato variety following greening, determining their number and mass, and assessing preliminary
+    changes during…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 8c080c91a1e4
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Greater than the sum of its maps: cumulative knowledge and soil gradients for regional policy'
+  url: https://doi.org/10.5281/zenodo.25211263
+  description: 'Code and rasters accompanying "Greater than the sum of its maps: cumulative knowledge
+    and soil gradients for regional policy" (Flynn, Merzoug, Swafo and Mesele, submitted to Journal of
+    Environmental Management). The framework updates soil information cumulatively rather than replacing
+    it. A continental prior (iSDAsoil) and a regional, depth-consistent soil state (S4A, modelled with
+    Integrated Soil'
+  licence: cc-by-4.0
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - decision-support
+  - ecological exergy
+  - environmental management
+  - soil condition
+  - soil security
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : soil'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: 'Code and rasters accompanying "Greater than the sum of its maps: cumulative knowledge and soil
+    gradients for regional policy" (Flynn, Merzoug, Swafo and Mesele, submitted to Journal of Environmental
+    Management). The…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 42973f4c33b1
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: UAV Image Dataset of Common Bean, Cassava, and Banana for Agricultural Plot Quality Assessment
+  url: https://doi.org/10.5281/zenodo.25209928
+  description: 'This dataset contains Unmanned Aerial Vehicle (UAV)-acquired images of three major agricultural
+    crops: common bean ( Phaseolus vulgaris ), cassava ( Manihot esculenta ), and banana ( Musa spp.).
+    The images were collected to support research on agricultural image analysis and the development of
+    automated approaches for assessing plot-level image quality in crop monitoring applications. The dataset '
+  licence: cc-by-4.0
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - UAV imagery
+  - Drone imagery
+  - Unmanned Aerial Vehicles
+  - Agricultural remote sensing
+  - Crop monitoring
+  - Agricultural phenotyping
+  - Plot quality assessment
+  - Deep learning
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: 'This dataset contains Unmanned Aerial Vehicle (UAV)-acquired images of three major agricultural
+    crops: common bean ( Phaseolus vulgaris ), cassava ( Manihot esculenta ), and banana ( Musa spp.).
+    The images were…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 5a36fc52a6de
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: Carte des unités agronomiques de la base de données agro-pédologiques de la Guyane (2017)
+  url: https://www.data.gouv.fr/datasets/carte-des-unite-agronomique-de-la-base-de-donnees-agro-pedologiques-de-la-guyane-2017
+  description: Couche d'information des données agro-pédologiques de la Guyane de 2001 (EPAG-IRD) corrigée
+    en 2017 (CTG / GUYANE SIG) pour permettre son exploitation. Cette carte illustre les unités agronomiques
+    de la base de données agro-pédologiques de la Guyane (2017).
+  licence: etalab-2.0
+  date_maj: '2025-01-24'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - agriculture-1
+  - agronomie
+  - guyane-1
+  - informations-geoscientifiques
+  - pedologie
+  - planificationcadastre
+  - sols
+  score: 71
+  raisons:
+  - licence etalab-2.0
+  - activité ancienne
+  - 'vocabulaire : agriculture, agronomie, sig'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: Couche d'information des données agro-pédologiques de la Guyane de 2001 (EPAG-IRD) corrigée
+    en 2017 (CTG / GUYANE SIG) pour permettre son exploitation. Cette carte illustre les unités agronomiques
+    de la base de…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 088a763e5ae5
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: Shubham12864/plant-leaf-disease-detection-using-cnn
+  url: https://huggingface.co/Shubham12864/plant-leaf-disease-detection-using-cnn
+  description: onnx image-classification agricultural-ai plant-leaf-disease pure-2d-cnn convnext-v2 conformal-prediction
+    edge-ai model-index
+  licence: mit
+  date_maj: '2026-12-06'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - onnx
+  - image-classification
+  - agricultural-ai
+  - plant-leaf-disease
+  - pure-2d-cnn
+  - convnext-v2
+  - conformal-prediction
+  - edge-ai
+  score: 67
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: true
+  resume: onnx image-classification agricultural-ai plant-leaf-disease pure-2d-cnn convnext-v2 conformal-prediction
+    edge-ai model-index
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 838facb6e948
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: Ashiiiiii/plant_disease
+  url: https://huggingface.co/Ashiiiiii/plant_disease
+  description: ''
+  licence: mit
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 65
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: e50b1eb10537
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: hunterplant/plant-disease-detection
+  url: https://huggingface.co/hunterplant/plant-disease-detection
+  description: ''
+  licence: mit
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 1
+  mots_cles: []
+  score: 65
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 74deaee42acc
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-plantes
+  titre: HuggFaceDk/plant-disease-resnet18
+  url: https://huggingface.co/HuggFaceDk/plant-disease-resnet18
+  description: onnx
+  licence: mit
+  date_maj: '2026-12-12'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - onnx
+  score: 65
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: true
+  resume: onnx
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 9bab24c90427
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: Giftmutie/agriculture-crop-disease-detection
+  url: https://huggingface.co/Giftmutie/agriculture-crop-disease-detection
+  description: safetensors vit image-classification
+  licence: apache-2.0
+  date_maj: '2026-04-18'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - safetensors
+  - vit
+  - image-classification
+  score: 64
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: safetensors vit image-classification
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: e16c78584d61
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: RajanMishra/agriculture-crop-disease-detection
+  url: https://huggingface.co/RajanMishra/agriculture-crop-disease-detection
+  description: safetensors vit image-classification
+  licence: apache-2.0
+  date_maj: '2026-04-03'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - safetensors
+  - vit
+  - image-classification
+  score: 64
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: safetensors vit image-classification
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: eb5e74cd04c2
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: 15juneee/agriculture-advisor
+  url: https://huggingface.co/15juneee/agriculture-advisor
+  description: safetensors llama agri adaption-autoscientist lora en
+  licence: apache-2.0
+  date_maj: '2026-08-11'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - safetensors
+  - llama
+  - agri
+  - adaption-autoscientist
+  - lora
+  - en
+  score: 58
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  propose_le: '2026-12-16'
+  publier: true
+  resume: safetensors llama agri adaption-autoscientist lora en
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+resume_genere_le: 2026-12-16 15:52
