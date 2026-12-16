@@ -6,7 +6,7 @@
   "url": "https://github.com/AgrDataSci/maniva"
  },
  "00757f4fefd9": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/URJCMakerGroup/TFG-Cristina-Fernandez"
  },
@@ -59,8 +59,14 @@
   "statut": "propose",
   "url": "https://github.com/FuTseYi/CropLens"
  },
+ "03a05590e418": {
+  "examine_le": "2026-12-16",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://huggingface.co/datasets/origin-data-lab/hand-position-head-mounted-frame-16x9-crop-egocentric"
+ },
  "04449cd23c54": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/Realistic-Farming/FS25_SoilFertilizer"
  },
@@ -167,6 +173,12 @@
   "statut": "propose",
   "url": "https://huggingface.co/datasets/Project-AgML/image_safari_unknown_crop_cip_nairobi"
  },
+ "09adbaa1d4b5": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11157"
+ },
  "0a2fb0e9327a": {
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
@@ -188,6 +200,12 @@
   "score": 82,
   "statut": "propose",
   "url": "https://huggingface.co/datasets/InriaXagriscienceFM/multi_crop_incl_vege_agriunion_uav_tiny_object_detection"
+ },
+ "0b2860fe3a89": {
+  "examine_le": "2026-12-16",
+  "score": 77,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25218364"
  },
  "0be0fd89cdde": {
   "examine_le": "2026-09-26",
@@ -284,12 +302,12 @@
   "url": "https://openet.gitbook.io/docs/additional-resources/farms"
  },
  "0fd3b956b47f": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/beepnl/beep-base-firmware"
  },
  "0fec5b0ba5ad": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://www.adafruit.com/product/5206"
  },
@@ -353,6 +371,12 @@
   "examine_le": "2026-10-09",
   "statut": "sans_licence",
   "url": "https://www.data.gouv.fr/datasets/jardins-familiaux-jardins-partages"
+ },
+ "13b5193813f2": {
+  "examine_le": "2026-12-16",
+  "score": 82,
+  "statut": "propose",
+  "url": "https://github.com/agstack/OpenAgri-PestAndDiseaseManagement"
  },
  "13ec7e126594": {
   "examine_le": "2026-11-30",
@@ -454,7 +478,7 @@
   "url": "https://www.data.gouv.fr/datasets/agreste-enquete-sur-les-signes-officiels-de-la-qualite-et-de-l-origine"
  },
  "18751a594f47": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/Ebo1996/green-guardian-ml"
  },
@@ -585,7 +609,7 @@
   "url": "https://huggingface.co/datasets/Rahul5505/Crop_Disease_Images"
  },
  "1ea36d771aaa": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/dhvanit2026/agriculture"
  },
@@ -750,6 +774,11 @@
   "statut": "sans_licence",
   "url": "https://github.com/cropsteering/OS-SDI12"
  },
+ "2782fc678767": {
+  "examine_le": "2026-12-16",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/elmghari/plant-disease-efficientnetb2-plantvillage"
+ },
  "2785893865c8": {
   "examine_le": "2026-10-09",
   "statut": "sans_licence",
@@ -876,6 +905,12 @@
   "statut": "quarantaine",
   "url": "https://makersasylum.com/project/3rd-eye/"
  },
+ "2e43b66a1972": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.10557"
+ },
  "2e6f45e3d64e": {
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
@@ -924,6 +959,12 @@
   "score": 71,
   "statut": "propose",
   "url": "https://huggingface.co/Media1234/plant-disease-cnn"
+ },
+ "303bb92b8f03": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11304"
  },
  "307b6bb4267c": {
   "examine_le": "2026-10-26",
@@ -1057,6 +1098,12 @@
   "statut": "propose",
   "url": "https://www.data.gouv.fr/datasets/zones-agricoles-defavorisees-de-montagne-en-bfc-1"
  },
+ "3657c51f0e9c": {
+  "examine_le": "2026-12-16",
+  "score": 77,
+  "statut": "propose",
+  "url": "https://github.com/koraytuncer/animaIOT"
+ },
  "368132e60316": {
   "examine_le": "2026-11-27",
   "score": 88,
@@ -1080,7 +1127,7 @@
   "url": "https://github.com/jangjunwon-dev/smart_apple_apc"
  },
  "377e17ce834c": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/ScriptedBro/adtc-agriculture-hausa"
  },
@@ -1097,7 +1144,7 @@
   "url": "https://github.com/aspinozaxxx-lab/growerhub"
  },
  "37d7337e7b08": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://www.pcbway.com/project/shareproject/Build_your_own_Optically_Isolated_8_DI_Arduino_Shield.html"
  },
@@ -1140,6 +1187,12 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/samlowkey/plant-disease-detect"
  },
+ "3a8e3cf0be47": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11038"
+ },
  "3a9656ecaf79": {
   "examine_le": "2026-10-13",
   "score": 78,
@@ -1158,7 +1211,7 @@
   "url": "https://huggingface.co/DebasishDhal99/Llama-3.2-3B-Instruct-synthetic-agriculture-lora"
  },
  "3ad8594b7174": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/Neural-1Nomad/vakyansh-telugu-respin-agriculture"
  },
@@ -1174,7 +1227,7 @@
   "url": "https://doi.org/10.5281/zenodo.19486144"
  },
  "3b3bb762383c": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/SolenePety/RITHMS"
  },
@@ -1185,7 +1238,7 @@
   "url": "https://doi.org/10.5281/zenodo.14921975"
  },
  "3b7a51cbc71a": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/Nazeerpasha123/AgricultureSupportAssistant"
  },
@@ -1407,6 +1460,12 @@
   "statut": "propose",
   "url": "https://github.com/michaelmfoley/stablebound"
  },
+ "458354237f13": {
+  "examine_le": "2026-12-16",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11397"
+ },
  "45b6a0100160": {
   "examine_le": "2026-11-13",
   "statut": "sans_licence",
@@ -1551,6 +1610,11 @@
   "statut": "sans_licence",
   "url": "https://m5stack.com/"
  },
+ "4d781fe5ffe3": {
+  "examine_le": "2026-12-16",
+  "statut": "sans_licence",
+  "url": "https://github.com/juksentang/agri-jax"
+ },
  "4d7f720c8d65": {
   "examine_le": "2026-12-01",
   "score": 79,
@@ -1569,7 +1633,7 @@
   "url": "https://joss.theoj.org/papers/10.21105/joss.11173"
  },
  "4df5badd8410": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/nikhilhubballi04/AGRICURE"
  },
@@ -1651,7 +1715,7 @@
   "url": "https://github.com/inkyusa/weedNet"
  },
  "53971cceec79": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://adafruit.com/product/3787"
  },
@@ -1704,7 +1768,7 @@
   "url": "https://github.com/saeedkhaki92/CNN-RNN-Yield-Prediction?tab=readme-ov-file"
  },
  "554a554f2e2f": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/DigiBanks99/livestock-tracker"
  },
@@ -1720,7 +1784,7 @@
   "url": "https://www.data.gouv.fr/datasets/zones-dobservation-du-captage-naturel-de-lhuitre-creuse-des-centres-techniques-regionaux"
  },
  "57308f7a7322": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/MadhawaDG/agriculture-1d-cnn"
  },
@@ -1827,6 +1891,12 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/PranayS909/plant-diseases-models"
  },
+ "5ca7deeeeff9": {
+  "examine_le": "2026-12-16",
+  "score": 82,
+  "statut": "propose",
+  "url": "https://huggingface.co/datasets/InriaXagriscienceFM/maize_corn_helmets_kenya_crop_type_unlabeled"
+ },
  "5cb00023ef49": {
   "examine_le": "2026-11-30",
   "statut": "sans_licence",
@@ -1862,7 +1932,7 @@
   "url": "https://github.com/FarmBot-Docs/farmbot-genesis"
  },
  "5f0f6343af80": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/yeziR4/field-evidence-llama-4-scout-agriculture"
  },
@@ -1924,7 +1994,7 @@
   "url": "https://huggingface.co/datasets/SamuelWu318/ts-satfire-6-1-NIFC-CROP"
  },
  "6192e75e6b23": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://www.data.gouv.fr/datasets/seminaire-de-l-observation-territoriale-systemes-agricoles-et-alimentaires-territoriaux"
  },
@@ -2036,7 +2106,7 @@
   "url": "https://github.com/semanticsugarbeets/rootdown"
  },
  "6953bcea9fd5": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/conor-burns/0xcb-1337"
  },
@@ -2084,7 +2154,7 @@
   "url": "https://github.com/40rbidd3n/Hydro0x01"
  },
  "6b9640e29f7f": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/rmkenv/quantag"
  },
@@ -2103,6 +2173,12 @@
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
   "url": "https://huggingface.co/datasets/Lanxingxuan/LVBench_4000_Video_Crop_v8_Training_Archive"
+ },
+ "6c254772d292": {
+  "examine_le": "2026-12-16",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://github.com/MacNite/HiveInside"
  },
  "6d7b1c54668b": {
   "examine_le": "2026-09-26",
@@ -2228,6 +2304,12 @@
   "score": 95,
   "statut": "propose",
   "url": "https://github.com/agstack/OpenAgri-ReportingService"
+ },
+ "72e452bb41e0": {
+  "examine_le": "2026-12-16",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://huggingface.co/datasets/svntax-dev/halo-gui-grounding-14k-crops"
  },
  "72f11bdddd98": {
   "examine_le": "2026-09-17",
@@ -2491,7 +2573,7 @@
   "url": "https://github.com/openalea/plantgl"
  },
  "7cbe569a4a26": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://www.adafruit.com/product/6476"
  },
@@ -2617,7 +2699,7 @@
   "url": "https://github.com/myduino/Industrial-Soil-Sensor-RS485"
  },
  "84b5d43845aa": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/amirivojdan/ChickenVerse"
  },
@@ -2710,7 +2792,7 @@
   "url": "https://huggingface.co/datasets/yashdatasets/crop-line-sinhala"
  },
  "88897eb1ba48": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/balaraj74/AgriSence"
  },
@@ -2759,7 +2841,7 @@
   "url": "https://www.data.gouv.fr/datasets/dnsb-test-releves-haies-2021-fr"
  },
  "8abfd2ee0ac3": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/SAMBIT-318/AI-BASED-FERTILIZER-AND-INPUT-USAGE-OPTIMIZATION"
  },
@@ -2874,6 +2956,12 @@
   "statut": "propose",
   "url": "https://github.com/openfoodfoundation/openfoodnetwork"
  },
+ "916d5d647ed2": {
+  "examine_le": "2026-12-16",
+  "score": 82,
+  "statut": "propose",
+  "url": "https://github.com/abdelghanibelgaid/algorithmic-monoculture-fertilizer"
+ },
  "91eee93b9119": {
   "examine_le": "2026-11-13",
   "score": 88,
@@ -2890,6 +2978,12 @@
   "examine_le": "2026-11-23",
   "statut": "sans_licence",
   "url": "https://huggingface.co/datasets/youssefhazem/tt100k-vit-crops"
+ },
+ "92bf3d5d24e1": {
+  "examine_le": "2026-12-16",
+  "score": 76,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25154376"
  },
  "92d0a6be249b": {
   "examine_le": "2026-09-26",
@@ -2967,7 +3061,7 @@
   "url": "https://doi.org/10.5281/zenodo.23102316"
  },
  "97b8c5a7fca8": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/varagopal/agriculture-model"
  },
@@ -3016,7 +3110,7 @@
   "url": "https://doi.org/10.5281/zenodo.24510329"
  },
  "99d70ec5db2f": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/Priikshit/gemma3-1b-indian-agriculture"
  },
@@ -3043,7 +3137,7 @@
   "url": "https://github.com/ankit-sengupta05/Smart-Agriculture-Assistant"
  },
  "9bab5b1d1d09": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/Rishidar/autoscientist-agriculture-qlora"
  },
@@ -3132,7 +3226,7 @@
   "url": "https://doi.org/10.5281/zenodo.23467736"
  },
  "9fa95ed83934": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/Neural-1Nomad/vakyansh-respin-agriculture"
  },
@@ -3152,16 +3246,38 @@
   "statut": "sans_licence",
   "url": "https://github.com/saeedkhaki92/CNN-RNN-Yield-Prediction"
  },
+ "a10a9f74c9bd": {
+  "examine_le": "2026-12-16",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25222042"
+ },
+ "a11e93e78ec9": {
+  "examine_le": "2026-12-16",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/datasets/rainstardev001/stv2_new_crop"
+ },
  "a17e52405d69": {
   "examine_le": "2026-12-14",
   "score": 82,
   "statut": "propose",
   "url": "https://huggingface.co/datasets/InriaXagriscienceFM/multiple_plants_and_crops_139_popul_classification"
  },
+ "a1ec432c7ec0": {
+  "examine_le": "2026-12-16",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://huggingface.co/datasets/wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d-gtdepth"
+ },
  "a1f8fc7d0dca": {
   "examine_le": "2026-10-05",
   "statut": "sans_licence",
   "url": "https://huggingface.co/hirdesh04/smart_agricultureAI"
+ },
+ "a257524a5aae": {
+  "examine_le": "2026-12-16",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/poorvii3/plant-disease-cnn"
  },
  "a2bb869d155f": {
   "examine_le": "2026-10-19",
@@ -3274,7 +3390,7 @@
   "url": "https://github.com/nasaharvest/cropharvest"
  },
  "a8ab0813ec7c": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/dungnotnull/wine-analysis-sommelier-advisor-agent-skill"
  },
@@ -3418,6 +3534,12 @@
   "statut": "sans_licence",
   "url": "https://data.mendeley.com/datasets/3fmjm7ncc6/2"
  },
+ "afbe1f227b9f": {
+  "examine_le": "2026-12-16",
+  "score": 85,
+  "statut": "propose",
+  "url": "https://github.com/COMPUMAX-EC/VacAppEC"
+ },
  "afd7ccb480cd": {
   "examine_le": "2026-11-23",
   "score": 91,
@@ -3439,6 +3561,12 @@
   "examine_le": "2026-11-23",
   "statut": "sans_licence",
   "url": "https://huggingface.co/datasets/thinhdang86047/crop"
+ },
+ "b0e9cddaa94c": {
+  "examine_le": "2026-12-16",
+  "score": 77,
+  "statut": "propose",
+  "url": "https://github.com/sebas2036/lagarlab-wine-calculators"
  },
  "b181e78cf746": {
   "examine_le": "2026-12-14",
@@ -3553,7 +3681,7 @@
   "url": "https://github.com/jdavidm/wxsum"
  },
  "b739e5146c9e": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/Polinireddy/smart-agriculture-yield-model"
  },
@@ -3580,7 +3708,7 @@
   "url": "https://huggingface.co/datasets/nuasense/kenya-county-crop-mix-pilot"
  },
  "b7f5d2523cef": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/bandaruganesh/AI-Powered-Smart-Agriculture-Decision"
  },
@@ -3605,6 +3733,12 @@
   "score": 82,
   "statut": "propose",
   "url": "https://huggingface.co/Ananthakrishnanmzen/PlantDiseaseDetection"
+ },
+ "b9e178980b6a": {
+  "examine_le": "2026-12-16",
+  "score": 76,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25194141"
  },
  "ba1005b5d90a": {
   "examine_le": "2026-12-14",
@@ -3697,13 +3831,19 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/dishagokhale/plant-disease-classifier"
  },
+ "bde1fe93a9b3": {
+  "examine_le": "2026-12-16",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://huggingface.co/datasets/ebsco/groundcua-crop-game"
+ },
  "be2cc1e6d06d": {
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
   "url": "https://github.com/Open-Ag-Tools/font.ag"
  },
  "be4e67bb7f26": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/MadhawaDG/agriculture-lstm-zynq"
  },
@@ -3749,6 +3889,12 @@
   "score": 76,
   "statut": "propose",
   "url": "https://huggingface.co/adaniele/Agriculture-DelAny-v2-Sentinel"
+ },
+ "bfe1eb950558": {
+  "examine_le": "2026-12-16",
+  "score": 80,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25225850"
  },
  "c0189824757b": {
   "examine_le": "2026-10-26",
@@ -3801,6 +3947,11 @@
   "statut": "propose",
   "url": "https://joss.theoj.org/papers/10.21105/joss.10365"
  },
+ "c1ef25ff96f2": {
+  "examine_le": "2026-12-16",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/datasets/spydermac/helmet-web-crops"
+ },
  "c20630899b6d": {
   "examine_le": "2026-11-27",
   "score": 76,
@@ -3850,7 +4001,7 @@
   "url": "https://huggingface.co/datasets/FrankFeng1223/tessera-crop-bench"
  },
  "c43931413072": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/GMS64260/gleba"
  },
@@ -3860,7 +4011,7 @@
   "url": "https://doi.org/10.5281/zenodo.25154168"
  },
  "c4acbb54fba0": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/ai-agriculture-circuits-and-systems/embrapa_wgisd_grape_detection"
  },
@@ -3961,7 +4112,7 @@
   "url": "https://github.com/Adilmunawar/ZD-claude-plugin"
  },
  "c8d66abac7ea": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/parvejnawaj9/fassalkart-ai-llama3-8b-agriculture"
  },
@@ -3983,7 +4134,7 @@
   "url": "https://doi.org/10.5281/zenodo.22835120"
  },
  "ca71bbff4b71": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/lcenriquez/agroforestry-hub"
  },
@@ -4033,6 +4184,12 @@
   "statut": "sans_licence",
   "url": "https://github.com/sumithshridhar/gh01-twin"
  },
+ "cc982e9b11d2": {
+  "examine_le": "2026-12-16",
+  "score": 76,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25153639"
+ },
  "cc9e00b9dd1d": {
   "examine_le": "2026-09-25",
   "score": 82,
@@ -4046,7 +4203,7 @@
   "url": "https://github.com/momoqiqi-qwq/penji"
  },
  "cd56b50a0f3c": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/RoyaSalek/Precision-Agriculture_IHV"
  },
@@ -4061,7 +4218,7 @@
   "url": "https://doi.org/10.5281/zenodo.23128874"
  },
  "cd82bbd94247": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/martinhrvn/hive-pal"
  },
@@ -4255,7 +4412,7 @@
   "url": "https://maxsitt.github.io/insect-detect-docs/"
  },
  "d602a6cfebf0": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/AstroBesat-SoftW/Smart-Plant-IoT"
  },
@@ -4529,13 +4686,18 @@
   "statut": "propose",
   "url": "https://github.com/WebODM/WebODM"
  },
+ "e2eaf2ca38a2": {
+  "examine_le": "2026-12-16",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/datasets/davebayo/dedamdam-showroom-crops"
+ },
  "e2f1913718c3": {
   "examine_le": "2026-11-23",
   "statut": "sans_licence",
   "url": "https://github.com/demi-valerith/yard-material-coverage-data"
  },
  "e35b98026709": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/acidcanyonllc-byte/apisnode"
  },
@@ -4595,6 +4757,11 @@
   "statut": "propose",
   "url": "https://github.com/ledgardener/gardenAutomation"
  },
+ "e6cd4b68b0c9": {
+  "examine_le": "2026-12-16",
+  "statut": "sans_licence",
+  "url": "https://github.com/growingdatafoundation/awesome-agriculture"
+ },
  "e6d98f8bb1b8": {
   "examine_le": "2026-09-26",
   "score": 81,
@@ -4625,7 +4792,7 @@
   "url": "https://huggingface.co/Asad981/plant-disease-model"
  },
  "e801865e94cb": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/kamal3501/gemma-4-agriculture-qa"
  },
@@ -4663,7 +4830,7 @@
   "url": "https://github.com/WriteW/TapLog"
  },
  "ec10ca910ba2": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/ispstiima/ECSDVineyardDataset"
  },
@@ -4750,6 +4917,11 @@
   "score": 85,
   "statut": "propose",
   "url": "https://github.com/nkz-os/nkz"
+ },
+ "f1425776485a": {
+  "examine_le": "2026-12-16",
+  "statut": "sans_licence",
+  "url": "https://doi.org/10.5281/zenodo.24117839"
  },
  "f14bdcc45cd1": {
   "examine_le": "2026-11-13",
@@ -4884,11 +5056,23 @@
   "statut": "propose",
   "url": "https://huggingface.co/datasets/ixrbhii/crop-disease-qa"
  },
+ "f7868894e7af": {
+  "examine_le": "2026-12-16",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://huggingface.co/datasets/wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d-gripper-xyz"
+ },
  "f7e488e78bba": {
   "examine_le": "2026-09-17",
   "score": 85,
   "statut": "propose",
   "url": "https://github.com/epicpast/nsip-example"
+ },
+ "f7ee8f0618d1": {
+  "examine_le": "2026-12-16",
+  "score": 76,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25232222"
  },
  "f7f106be31c5": {
   "examine_le": "2026-09-21",
@@ -5048,7 +5232,7 @@
   "url": "https://doi.org/10.5281/zenodo.23696623"
  },
  "fdde8b33e2ef": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/AIFARMS/AVAT"
  },
@@ -5058,7 +5242,7 @@
   "url": "https://huggingface.co/datasets/Shanmuk4622/kd-crop-budget-4w-2026"
  },
  "fe1cd09f70a7": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/Mumphone/agriculture-qwen3-lora"
  },
@@ -5111,17 +5295,23 @@
   "url": "https://github.com/hmd83/tanen"
  },
  "ff4975e7feb5": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/dee431/-Wine-Quality---EDA"
  },
  "ff8934ca6466": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/zohebzma2-cmyk/autonomous-mower"
  },
+ "ffb8699b60b7": {
+  "examine_le": "2026-12-16",
+  "score": 76,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25204462"
+ },
  "ffbcb0cc091d": {
-  "examine_le": "2026-09-17",
+  "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://github.com/dotkom/vengeful-vineyard"
  },

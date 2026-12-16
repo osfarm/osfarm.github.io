@@ -1,0 +1,770 @@
+# Lot du radar OSFarm. Passer « publier » à false pour écarter une fiche,
+# corriger « resume » au besoin. La fusion de la pull request publie le reste.
+date: '2026-12-16'
+examines: 354
+retenus: 25
+rejets:
+  deja_vu: 229
+  deja_sur_le_site: 6
+  licence: 54
+  score: 0
+pannes: []
+candidats:
+- id: afbe1f227b9f
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: COMPUMAX-EC/VacAppEC
+  url: https://github.com/COMPUMAX-EC/VacAppEC
+  description: 'App Flutter de control ganadero: identificación QR, salud, vacunas y peso, con sincronización
+    offline'
+  licence: mit
+  date_maj: '2026-11-19'
+  techno: Dart
+  popularite: 3
+  mots_cles:
+  - agritech
+  - dart
+  - ecuador
+  - firebase
+  - firestore
+  - flutter
+  - ganaderia
+  - livestock
+  score: 85
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agritech, livestock'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: 'App Flutter de control ganadero: identificación QR, salud, vacunas y peso, con sincronización
+    offline'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 13b5193813f2
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: agstack/OpenAgri-PestAndDiseaseManagement
+  url: https://github.com/agstack/OpenAgri-PestAndDiseaseManagement
+  description: 'Pest and disease risk for OpenAgri: daily risk forecasts from weather data, crop-specific
+    risk models and degree days for pest development.'
+  licence: apache-2.0
+  date_maj: '2026-12-15'
+  techno: Python
+  popularite: 13
+  mots_cles:
+  - agriculture
+  - agstack
+  - crop-protection
+  - degree-days
+  - digital-agriculture
+  - fastapi
+  - fuzzy-logic
+  - horizon-europe
+  score: 82
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, weather'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: 'Pest and disease risk for OpenAgri: daily risk forecasts from weather data, crop-specific risk
+    models and degree days for pest development.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 916d5d647ed2
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: abdelghanibelgaid/algorithmic-monoculture-fertilizer
+  url: https://github.com/abdelghanibelgaid/algorithmic-monoculture-fertilizer
+  description: Economic analysis of algorithmic monoculture in machine learning-based site-specific fertilizer
+    recommendation using Fertimap data and Turba Open Lab models.
+  licence: mit
+  date_maj: '2026-10-29'
+  techno: Jupyter Notebook
+  popularite: 3
+  mots_cles:
+  - algorithmic-monoculture
+  - econml
+  - fertilizer-recommendations
+  - machine-learning
+  - precision-agriculture
+  score: 82
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, fertilizer'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: Economic analysis of algorithmic monoculture in machine learning-based site-specific fertilizer
+    recommendation using Fertimap data and Turba Open Lab models.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 3657c51f0e9c
+  famille: logiciel
+  relecteur: ionosphere
+  source: github-elevage
+  titre: koraytuncer/animaIOT
+  url: https://github.com/koraytuncer/animaIOT
+  description: ''
+  licence: agpl-3.0
+  date_maj: '2026-12-09'
+  techno: TypeScript
+  popularite: 5
+  mots_cles:
+  - expo
+  - iot
+  - livestock
+  - livestock-management
+  - livestock-monitoring
+  - mongodb
+  - mongodb-database
+  - mongoose
+  score: 77
+  raisons:
+  - licence agpl-3.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : livestock'
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b0e9cddaa94c
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: lagarlab-wine-calculators
+  url: https://github.com/sebas2036/lagarlab-wine-calculators
+  description: 'MIT-licensed, zero-dependency JavaScript library for winemaking calculations: molecular
+    SO₂ and metabisulfite dose from pH, Brix to specific gravity conversion, and wine alcohol (ABV).'
+  licence: mit
+  date_maj: '2026-12-14'
+  techno: JavaScript
+  popularite: 0
+  mots_cles:
+  - Calculators
+  - abv
+  - brix
+  - calculator
+  - enology
+  - homebrewing
+  - javascript
+  - oenology
+  score: 77
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-16'
+  publier: true
+  resume: 'MIT-licensed, zero-dependency JavaScript library for winemaking calculations: molecular SO₂
+    and metabisulfite dose from pH, Brix to specific gravity conversion, and wine alcohol (ABV).'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 6c254772d292
+  famille: logiciel
+  relecteur: ionosphere
+  source: github-elevage
+  titre: MacNite/HiveInside
+  url: https://github.com/MacNite/HiveInside
+  description: Battery-powered in-hive sensor for climate, vibration and acoustic monitoring. Built on
+    XIAO nRF54LM20A Sense with Zephyr, BLE beaconing, FFT analysis and MCUboot OTA, designed to integrate
+    wirelessly with HiveHub.
+  licence: mit
+  date_maj: '2026-12-01'
+  techno: C
+  popularite: 3
+  mots_cles:
+  - acoustic-monitoring
+  - beehive
+  - beehive-monitoring
+  - beekeeping
+  - ble-beacon
+  - bluetooth-low-energy
+  - fft
+  - hivehub
+  score: 73
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : beehive'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: Battery-powered in-hive sensor for climate, vibration and acoustic monitoring. Built on XIAO
+    nRF54LM20A Sense with Zephyr, BLE beaconing, FFT analysis and MCUboot OTA, designed to integrate wirelessly
+    with HiveHub.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 3a8e3cf0be47
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'WattAMeter: A Python Toolkit for Time-Series CPU and GPU Power Monitoring in HPC'
+  url: https://joss.theoj.org/papers/10.21105/joss.11038
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - energy monitoring
+  - power measurement
+  - HPC
+  - GPU
+  - CPU
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 2e43b66a1972
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'NPAP: Network Partitioning and Aggregation Package for Python'
+  url: https://joss.theoj.org/papers/10.21105/joss.10557
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - network partitioning
+  - spatial aggregation
+  - power systems
+  - clustering
+  - energy system modeling
+  - NetworkX
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 09adbaa1d4b5
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'yabplot: yet another brain plot for unified neuroimaging visualization in Python'
+  url: https://joss.theoj.org/papers/10.21105/joss.11157
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-11'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - neuroimaging
+  - visualization
+  - neuroscience
+  - 3D
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 458354237f13
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'BroadLineRegions.jl: A fast and flexible toolkit for modeling the broad-line region (BLR) in
+    Julia.'
+  url: https://joss.theoj.org/papers/10.21105/joss.11397
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-10'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - astronomy
+  - BLR
+  - active galactic nuclei
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 303bb92b8f03
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'SOM-Seq: A Python Toolbox for Single-Cell Sequencing Simulation and Self-Organizing Map Analysis'
+  url: https://joss.theoj.org/papers/10.21105/joss.11304
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-10'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - bioinformatics
+  - single-cell sequencing
+  - self-organizing maps
+  - dimensionality reduction
+  - clustering
+  - simulation
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 5ca7deeeeff9
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: InriaXagriscienceFM/maize_corn_helmets_kenya_crop_type_unlabeled
+  url: https://huggingface.co/datasets/InriaXagriscienceFM/maize_corn_helmets_kenya_crop_type_unlabeled
+  description: 'Maize Corn Helmets Kenya Crop Type Unlabeled RGB images of Maize / Corn, Common Bean,
+    labelled with one class per image. From the dataset page: Georeferenced crop-type dataset (Helmets_Kenya_v1.csv)
+    with associated roadside imagery (KENYA_v2.zip) from 16 counties in Kenya in 2021 and'
+  licence: cc-by-sa-4.0
+  date_maj: '2026-12-15'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agml
+  - agriculture
+  - observation-level-field
+  score: 82
+  raisons:
+  - licence cc-by-sa-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: 'Maize Corn Helmets Kenya Crop Type Unlabeled RGB images of Maize / Corn, Common Bean, labelled
+    with one class per image. From the dataset page: Georeferenced crop-type dataset (Helmets_Kenya_v1.csv)
+    with associated…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: bfe1eb950558
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Estimating crop area where crop maps are unreliable: design-based inference, reference reproducibility
+    and spatial support in fragmented mountain agriculture'
+  url: https://doi.org/10.5281/zenodo.25225850
+  description: ''
+  licence: cc-by-4.0
+  date_maj: '2026-12-15'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 80
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 0b2860fe3a89
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Artificial Intelligence and the Sustainability of Green Agriculture in China: Conditional Associations
+    and Threshold Regimes--replication_package'
+  url: https://doi.org/10.5281/zenodo.25218364
+  description: ''
+  licence: cc-by-4.0
+  date_maj: '2026-12-15'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 77
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, sustainability'
+  propose_le: '2026-12-16'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f7ee8f0618d1
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Datasets and code scripts generated for Seppelt et al. (2027) "Interconnections and Inequities
+    Across the Biodiversity–Water–Food–Health–Climate Nexus"
+  url: https://doi.org/10.5281/zenodo.25232222
+  description: 'REPOSITORY INFORMATION Title: "Datasets and code scripts generated for Seppelt et al.
+    (2027) "Mapping Interconnections and Inequities Across the Biodiversity&ndash;Water&ndash;Food&ndash;Health&ndash;Climate
+    Nexus" version: "2.0.0" Release_date: "2026-10-21" doi: "10.5281/zenodo.25232222" url: https://zenodo.org/records/25232222
+    licenses &nbsp; &nbsp; code: "MIT" &nbsp; &nbsp; data: "CC-BY-4.0" Ci'
+  licence: cc-by-4.0
+  date_maj: '2026-12-15'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : biodiversity, food, water'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: 'REPOSITORY INFORMATION Title: "Datasets and code scripts generated for Seppelt et al. (2027)
+    "Mapping Interconnections and Inequities Across the Biodiversity&ndash;Water&ndash;Food&ndash;Health&ndash;Climate
+    Nexus"…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: ffb8699b60b7
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: GIS-Based Assessment of the Spatial Differentiation of Soil pH in the 0–5 cm Layer of Irrigated
+    Soils in the Syrdarya Region.
+  url: https://doi.org/10.5281/zenodo.25204462
+  description: '&nbsp;This study is devoted to assessing the spatial differentiation of soil pH in the
+    0&ndash;5 cm layer of irrigated soils in the Syrdarya Region based on geographic information systems
+    (GIS). The main objective of the study is to determine the territorial distribution of soil pH in
+    the upper layer of irrigated soils, spatially classify pH values, and assess their differentiation
+    by area. The st'
+  licence: cc-by-4.0
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - pH, soil reaction, irrigated soils, GIS, spatial differentiation, soil monitoring, 0–5 cm layer, Syrdarya
+    Region.
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : soil, gis'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: '&nbsp;This study is devoted to assessing the spatial differentiation of soil pH in the 0&ndash;5
+    cm layer of irrigated soils in the Syrdarya Region based on geographic information systems (GIS).
+    The main objective of…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: cc982e9b11d2
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Household Survey Data and Reproducible R Scripts on Ecosystem-Based Adaptation Practices in Kirehe
+    and Nyamasheke Districts, Rwanda
+  url: https://doi.org/10.5281/zenodo.25153639
+  description: This repository contains household-level survey datasets and reproducible R analysis scripts
+    developed to investigate the adoption, diversity, and co-adoption patterns of ecosystem-based adaptation
+    (EbA) practices among smallholder farming households in Kirehe and Nyamasheke districts, Rwanda. The
+    datasets comprise observations from 418 farming households, including 199 households in Kirehe Distri
+  licence: cc-by-4.0
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : farming'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: This repository contains household-level survey datasets and reproducible R analysis scripts
+    developed to investigate the adoption, diversity, and co-adoption patterns of ecosystem-based adaptation
+    (EbA) practices…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b9e178980b6a
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Research Data and Simulation Code for Combining Adaptive Irrigation and Index Insurance for Wheat
+    under Compound Heat and Drought
+  url: https://doi.org/10.5281/zenodo.25194141
+  description: This dataset accompanies the research manuscript entitled &ldquo;Combining Adaptive Irrigation
+    and Index Insurance for Wheat under Compound Heat and Drought.&rdquo; The study investigates the combined
+    effects of adaptive irrigation and index-based insurance on wheat productivity, water management,
+    and farm-economic risks under compound heat and drought conditions in Bahawalpur, southern Punjab,
+    Pa
+  licence: cc-by-4.0
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Adaptive irrigation
+  - Compound heat and drought
+  - Index insurance
+  - Wheat
+  - Monte Carlo simulation
+  - Crop–soil modelling
+  - Climate risk
+  - Agricultural economics
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : irrigation, water'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: This dataset accompanies the research manuscript entitled &ldquo;Combining Adaptive Irrigation
+    and Index Insurance for Wheat under Compound Heat and Drought.&rdquo; The study investigates the combined
+    effects of…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 92bf3d5d24e1
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Dataset: Chemical composition, fermentation dynamics and in vitro rumen fermentation of cull
+    tomatoes ensiled with almond hulls, wheat bran or dehydrated beet p'
+  url: https://doi.org/10.5281/zenodo.25154376
+  description: 'Dataset for the paper: Alcam&iacute;-Aguado, A., Arroyo, J.M., de Evan, T., Lema-Hurtado,
+    J.L., Bacha, F., Carro, M.D. (2026). Chemical Composition, Fermentation Dynamics and In Vitro Rumen
+    Fermentation of Cull Tomatoes Ensiled with Almond Hulls, Wheat Bran or Dehydrated Beet Pulp. Agriculture
+    , 16, 2678. https://doi.org/10.3390/agriculture16232678'
+  licence: cc-by-4.0
+  date_maj: '2026-12-13'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - cull tomatoes; silage quality; agro-industrial by-products; almond hulls; wheat bran; dehydrated beet
+    pulp; silage microbiology; in vitro rumen fermentation; gas production; volatile fatty acids; lactic
+    acid; ruminants
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: 'Dataset for the paper: Alcam&iacute;-Aguado, A., Arroyo, J.M., de Evan, T., Lema-Hurtado, J.L.,
+    Bacha, F., Carro, M.D. (2026). Chemical Composition, Fermentation Dynamics and In Vitro Rumen Fermentation
+    of Cull…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: a10a9f74c9bd
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'THE ROLE OF LARGE FAMILY BUSINESSES IN ENSURING ENVIRONMENTAL SUSTAINABILITY: CARBON FOOTPRINT
+    REDUCTION STRATEGIES AND GLOBAL PRACTICES'
+  url: https://doi.org/10.5281/zenodo.25222042
+  description: This article analyzes the role of large family businesses, which hold a leading position
+    in the global economy, in ensuring environmental sustainability, their strategies for minimizing negative
+    environmental impact, and the promising measures being implemented in this area.
+  licence: cc-by-4.0
+  date_maj: '2026-12-15'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - family business, ecology, carbon footprint, strategy, climate change, carbon emissions, eco-branding,
+    Project Gigaton.
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : carbon, sustainability'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: This article analyzes the role of large family businesses, which hold a leading position in
+    the global economy, in ensuring environmental sustainability, their strategies for minimizing negative
+    environmental impact,…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 03a05590e418
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: origin-data-lab/hand-position-head-mounted-frame-16x9-crop-egocentric
+  url: https://huggingface.co/datasets/origin-data-lab/hand-position-head-mounted-frame-16x9-crop-egocentric
+  description: 'Origin Data Lab · Technical Field Note #35 ODL Hand Position And 16x9 Crop Loss English
+    technical note | Korean technical note ODL Hand position in a head-mounted 4x3 frame and 16x9 crop
+    loss (Field Note 35) Where 3,692 detected hands sit in a head-mounted 4:3 work'
+  licence: cc-by-4.0
+  date_maj: '2026-12-15'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - egocentric
+  - hand-position
+  - cropping
+  - data-qa
+  - robotics
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: 'Origin Data Lab · Technical Field Note #35 ODL Hand Position And 16x9 Crop Loss English technical
+    note | Korean technical note ODL Hand position in a head-mounted 4x3 frame and 16x9 crop loss (Field
+    Note 35) Where…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f7868894e7af
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d-gripper-xyz
+  url: https://huggingface.co/datasets/wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d-gripper-xyz
+  description: RoboTwin 2.0 clean-50 (LeRobot v3.0) — Crop-Gripper-XYZ (crop2d_gripper_xyz) 5-slot geometry-augmented
+    companion of wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d (Crop-RGB). Built on top of the exact
+    same 2,500 episodes (50 tasks × 50 demo_clean demonstrations, 548,916 frames, 1
+  licence: mit
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - LeRobot
+  - RoboTwin
+  - aloha-agilex
+  - wrist-camera
+  - crop2d
+  - xyz
+  score: 73
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: RoboTwin 2.0 clean-50 (LeRobot v3.0) — Crop-Gripper-XYZ (crop2d_gripper_xyz) 5-slot geometry-augmented
+    companion of wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d (Crop-RGB). Built on top of the exact
+    same 2,500…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: a1ec432c7ec0
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d-gtdepth
+  url: https://huggingface.co/datasets/wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d-gtdepth
+  description: RoboTwin 2.0 clean-50 (LeRobot v3.0) — Crop-Depth (crop2d_gtdepth) 5-slot geometry-augmented
+    companion of wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d (Crop-RGB). Built on top of the exact
+    same 2,500 episodes (50 tasks × 50 demo_clean demonstrations, 548,916 frames, 15 fps, alo
+  licence: mit
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - LeRobot
+  - RoboTwin
+  - aloha-agilex
+  - wrist-camera
+  - crop2d
+  - depth
+  score: 73
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: RoboTwin 2.0 clean-50 (LeRobot v3.0) — Crop-Depth (crop2d_gtdepth) 5-slot geometry-augmented
+    companion of wenboluu/robotwin2-clean50-lerobot-v30-wrist-crop2d (Crop-RGB). Built on top of the exact
+    same 2,500 episodes…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 72e452bb41e0
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: svntax-dev/halo-gui-grounding-14k-crops
+  url: https://huggingface.co/datasets/svntax-dev/halo-gui-grounding-14k-crops
+  description: GUI grounding rows with target-preserving crops - White Circle Halo Competition Training
+    rows for a Gemma 4 12B GUI-grounding fine-tune, trained with Halo. One row is one screenshot, one
+    request naming a single UI element, and that element's target point on a 0–1000 grid, answered as
+  licence: apache-2.0
+  date_maj: '2026-12-14'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - computer-use
+  - gui-grounding
+  - white-circle-halo-competition
+  score: 73
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: GUI grounding rows with target-preserving crops - White Circle Halo Competition Training rows
+    for a Gemma 4 12B GUI-grounding fine-tune, trained with Halo. One row is one screenshot, one request
+    naming a single UI…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: bde1fe93a9b3
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: ebsco/groundcua-crop-game
+  url: https://huggingface.co/datasets/ebsco/groundcua-crop-game
+  description: 'GroundCUA crop game I made this dataset for the White Circle Halo Competition, track ft-inkling.
+    The model learns where to zoom before it clicks. The screenshots come from ServiceNow/GroundCUA, MIT,
+    commit 5d6845b0. The base model is thinkingmachines/TML-d24-varloop-research. Writeup:'
+  licence: mit
+  date_maj: '2026-12-13'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - gui-grounding
+  - computer-use
+  - halo-competition
+  score: 73
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-16'
+  publier: true
+  resume: GroundCUA crop game I made this dataset for the White Circle Halo Competition, track ft-inkling.
+    The model learns where to zoom before it clicks. The screenshots come from ServiceNow/GroundCUA, MIT,
+    commit 5d6845b0.…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+resume_genere_le: 2026-12-16 00:59
