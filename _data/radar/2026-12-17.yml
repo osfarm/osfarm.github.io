@@ -1,0 +1,492 @@
+# Lot du radar OSFarm. Passer « publier » à false pour écarter une fiche,
+# corriger « resume » au besoin. La fusion de la pull request publie le reste.
+date: '2026-12-17'
+examines: 328
+retenus: 16
+rejets:
+  deja_vu: 305
+  deja_sur_le_site: 6
+  licence: 1
+  score: 0
+pannes:
+- 'zenodo-agri : HTTPSConnectionPool(host=''zenodo.org'', port=443): Read timed out. (read timeout=20)'
+candidats:
+- id: 1d408c17b875
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'ABCdeZ.jl: Simulation-based Bayesian inference and model evidence estimation in Julia'
+  url: https://joss.theoj.org/papers/10.21105/joss.11223
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-04'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Bayesian inference
+  - Approximate Bayesian Computation
+  - simulation-based inference
+  - likelihood-free methods
+  - model comparison
+  - model evidence
+  - model selection
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-17'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 79a7607fb2a6
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'DisSModel: A Python Framework for Spatially Explicit Dynamic Modeling'
+  url: https://joss.theoj.org/papers/10.21105/joss.10827
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-04'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Geographic Information Systems
+  - Dynamic Spatial Modeling
+  - Cellular Automata
+  - Land Use and Cover Change (LUCC)
+  - Time-Stepped Simulation
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-17'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 2e6a2d00e1bd
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'NN-Lite: Automated Benchmarking of PyTorch Models on Android Devices'
+  url: https://joss.theoj.org/papers/10.21105/joss.11419
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-04'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Android
+  - deep learning
+  - edge AI
+  - on-device inference
+  - quantization
+  - benchmarking
+  - LiteRT
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-17'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 8d149257e41c
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'formHTR: Template-Guided OCR Extraction of Handwritten Content from Scanned Forms'
+  url: https://joss.theoj.org/papers/10.21105/joss.11272
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-04'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - OCR
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-17'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 30716e69e19d
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'VAtools: a Python package for customizable annotation of VCF files'
+  url: https://joss.theoj.org/papers/10.21105/joss.11303
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - genomics
+  - annotation
+  - immunotherapy
+  - vcf
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-17'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: c8b29b72ef29
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'mcpy: Canonical & Grand Canonical Monte Carlo for atomistic systems with machine-learning potentials'
+  url: https://joss.theoj.org/papers/10.21105/joss.11110
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - computational chemistry
+  - materials science
+  - Monte Carlo
+  - grand canonical ensemble
+  - machine-learning interatomic potentials
+  - nanoparticles
+  - heterogeneous catalysis
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-17'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: a445ea8c5184
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'TraitHorizon: Scalable Exploration of Large Image-Feature Paired Datasets'
+  url: https://joss.theoj.org/papers/10.21105/joss.10793
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-02'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - biomedical imaging
+  - visualization
+  - quality control
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-17'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 1de9e3455234
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: Consommation et thermosensibilité d'électricité à la maille IRIS de 2011 à 2025 (par secteur
+    d'activité)
+  url: https://www.data.gouv.fr/datasets/consommation-et-thermosensibilite-delectricite-a-la-maille-iris-de-2011-a-2025-par-secteur-dactivite-1
+  description: 'Le jeu de données présente les données locales de consommation et thermosensibilité électriques
+    annuelles des compteurs raccordés au réseau Enedis, ventilées par secteur d’activité. Par thermosensibilité,
+    on entend part thermosensible (pourcentage de la consommation lié aux usages thermosensibles) et gradient
+    de thermosensibilité (surcroît de consommation lié à la baisse d’1 degré en dessous d’un '
+  licence: etalab-2.0
+  date_maj: '2026-01-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - article-179
+  - consommation
+  - consommation-electrique
+  - donnees-locales-de-lenergie
+  - gradient
+  - industrie
+  - iris
+  score: 69
+  raisons:
+  - licence etalab-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-17'
+  publier: true
+  resume: Le jeu de données présente les données locales de consommation et thermosensibilité électriques
+    annuelles des compteurs raccordés au réseau Enedis, ventilées par secteur d’activité. Par thermosensibilité,
+    on entend…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 68b75939c8a5
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: Consommation et thermosensibilité d'électricité à la maille commune de 2011 à 2025 (par secteur
+    d'activité)
+  url: https://www.data.gouv.fr/datasets/consommation-et-thermosensibilite-delectricite-a-la-maille-commune-de-2011-a-2025-par-secteur-dactivite-1
+  description: 'Le jeu de données présente les données locales de consommation et thermosensibilité électriques
+    annuelles des compteurs raccordés au réseau Enedis, ventilées par secteur d’activité. Par thermosensibilité,
+    on entend part thermosensible (pourcentage de la consommation lié aux usages thermosensibles) et gradient
+    de thermosensibilité (surcroît de consommation lié à la baisse d’1 degré en dessous d’un '
+  licence: etalab-2.0
+  date_maj: '2026-01-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - article-179
+  - commune
+  - consommation
+  - consommation-electrique
+  - donnees-locales-de-lenergie
+  - gradient
+  - industrie
+  score: 69
+  raisons:
+  - licence etalab-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-17'
+  publier: true
+  resume: Le jeu de données présente les données locales de consommation et thermosensibilité électriques
+    annuelles des compteurs raccordés au réseau Enedis, ventilées par secteur d’activité. Par thermosensibilité,
+    on entend…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: fec3b7d6490e
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: Consommation et thermosensibilité d'électricité à la maille EPCI de 2011 à 2025 (par secteur
+    d'activité)
+  url: https://www.data.gouv.fr/datasets/consommation-et-thermosensibilite-delectricite-a-la-maille-epci-de-2011-a-2025-par-secteur-dactivite-1
+  description: 'Le jeu de données présente les données locales de consommation et thermosensibilité électriques
+    annuelles des compteurs raccordés au réseau Enedis, ventilées par secteur d’activité. Par thermosensibilité,
+    on entend part thermosensible (pourcentage de la consommation lié aux usages thermosensibles) et gradient
+    de thermosensibilité (surcroît de consommation lié à la baisse d’1 degré en dessous d’un '
+  licence: etalab-2.0
+  date_maj: '2026-01-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - article-179
+  - consommation
+  - consommation-electrique
+  - donnees-locales-de-lenergie
+  - enedis
+  - epci
+  - gradient
+  score: 69
+  raisons:
+  - licence etalab-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-17'
+  publier: true
+  resume: Le jeu de données présente les données locales de consommation et thermosensibilité électriques
+    annuelles des compteurs raccordés au réseau Enedis, ventilées par secteur d’activité. Par thermosensibilité,
+    on entend…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 218c70b88972
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: Consommation et thermosensibilité d'électricité à la maille région de 2011 à 2025 (par secteur
+    d'activité)
+  url: https://www.data.gouv.fr/datasets/consommation-et-thermosensibilite-delectricite-a-la-maille-region-de-2011-a-2025-par-secteur-dactivite-1
+  description: 'Le jeu de données présente les données locales de consommation et thermosensibilité électriques
+    annuelles des compteurs raccordés au réseau Enedis, ventilées par secteur d’activité. Par thermosensibilité,
+    on entend part thermosensible (pourcentage de la consommation lié aux usages thermosensibles) et gradient
+    de thermosensibilité (surcroît de consommation lié à la baisse d’1 degré en dessous d’un '
+  licence: etalab-2.0
+  date_maj: '2026-01-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - article-179
+  - consommation
+  - consommation-electrique
+  - donnees-locales-de-lenergie
+  - industrie
+  - naf
+  - part-thermosensible
+  score: 69
+  raisons:
+  - licence etalab-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-17'
+  publier: true
+  resume: Le jeu de données présente les données locales de consommation et thermosensibilité électriques
+    annuelles des compteurs raccordés au réseau Enedis, ventilées par secteur d’activité. Par thermosensibilité,
+    on entend…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 8a49faff9bac
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: Consommation et thermosensibilité d'électricité à la maille département de 2011 à 2025 (par secteur
+    d'activité)
+  url: https://www.data.gouv.fr/datasets/consommation-et-thermosensibilite-delectricite-a-la-maille-departement-de-2011-a-2025-par-secteur-dactivite-1
+  description: 'Le jeu de données présente les données locales de consommation et thermosensibilité électriques
+    annuelles des compteurs raccordés au réseau Enedis, ventilées par secteur d’activité. Par thermosensibilité,
+    on entend part thermosensible (pourcentage de la consommation lié aux usages thermosensibles) et gradient
+    de thermosensibilité (surcroît de consommation lié à la baisse d’1 degré en dessous d’un '
+  licence: etalab-2.0
+  date_maj: '2026-01-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - article-179
+  - consommation
+  - consommation-electrique
+  - departement
+  - donnees-locales-de-lenergie
+  - gradient
+  - industrie
+  score: 69
+  raisons:
+  - licence etalab-2.0
+  - actif (moins d'un an)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-17'
+  publier: true
+  resume: Le jeu de données présente les données locales de consommation et thermosensibilité électriques
+    annuelles des compteurs raccordés au réseau Enedis, ventilées par secteur d’activité. Par thermosensibilité,
+    on entend…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 1fb00f0e7ab2
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: Périmètres de protection des zones agricoles en Provence-Alpes-Côte d'Azur
+  url: https://www.data.gouv.fr/datasets/perimetres-de-protection-des-zones-agricoles-en-provence-alpes-cote-d-azur
+  description: Etat des lieux complet et analyses des ZAP (Zones agricoles protégées) et PAEN (Périmètre
+    de protection des espaces agricoles et naturels) en Provence-Alpes-Côte d'Azur. Cette étude s’inscrit
+    dans le cadre du programme partenarial intitulé “Les fabriques de la Connaissance”. Il résulte d’une
+    collaboration entre le Service Planification Régionale et Territoriale de la Région et le Laboratoire
+    de gé
+  licence: cc-by-sa-4.0
+  date_maj: '2022-10-20'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - fabco
+  - paen
+  - zap
+  score: 60
+  raisons:
+  - licence cc-by-sa-4.0
+  - aucune activité récente
+  - 'vocabulaire : agricole, agriculture'
+  propose_le: '2026-12-17'
+  publier: true
+  resume: Etat des lieux complet et analyses des ZAP (Zones agricoles protégées) et PAEN (Périmètre de
+    protection des espaces agricoles et naturels) en Provence-Alpes-Côte d'Azur. Cette étude s’inscrit
+    dans le cadre du…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 39f0b5a1268e
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: 15juneee/agriculture-advisor-multilingual
+  url: https://huggingface.co/15juneee/agriculture-advisor-multilingual
+  description: safetensors llama agri_ml adaption-autoscientist lora en
+  licence: apache-2.0
+  date_maj: '2026-08-11'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - safetensors
+  - llama
+  - agri_ml
+  - adaption-autoscientist
+  - lora
+  - en
+  score: 58
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  propose_le: '2026-12-17'
+  publier: true
+  resume: safetensors llama agri_ml adaption-autoscientist lora en
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b832c2a85128
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: akshat5rawat/agriculture-ai-service
+  url: https://huggingface.co/akshat5rawat/agriculture-ai-service
+  description: ''
+  licence: apache-2.0
+  date_maj: '2026-06-11'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 58
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  propose_le: '2026-12-17'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 5c251603a14e
+  famille: modele
+  relecteur: ionosphere
+  source: hf-modeles-agri
+  titre: agriculture-llm/A
+  url: https://huggingface.co/agriculture-llm/A
+  description: ''
+  licence: apache-2.0
+  date_maj: '2026-04-22'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 58
+  raisons:
+  - licence apache-2.0
+  - actif (moins d'un an)
+  propose_le: '2026-12-17'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+resume_genere_le: 2026-12-17 11:32
