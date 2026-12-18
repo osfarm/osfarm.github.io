@@ -614,6 +614,12 @@
   "statut": "sans_licence",
   "url": "https://juantorresmi.github.io/usda-market-prices/"
  },
+ "1d408c17b875": {
+  "examine_le": "2026-12-17",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11223"
+ },
  "1d4dc6133fd6": {
   "examine_le": "2026-10-09",
   "score": 85,
@@ -625,6 +631,12 @@
   "score": 91,
   "statut": "propose",
   "url": "https://huggingface.co/datasets/Rahul5505/Crop_Disease_Images"
+ },
+ "1de9e3455234": {
+  "examine_le": "2026-12-17",
+  "score": 69,
+  "statut": "propose",
+  "url": "https://www.data.gouv.fr/datasets/consommation-et-thermosensibilite-delectricite-a-la-maille-iris-de-2011-a-2025-par-secteur-dactivite-1"
  },
  "1ea36d771aaa": {
   "examine_le": "2026-12-16",
@@ -641,6 +653,12 @@
   "examine_le": "2026-10-19",
   "statut": "sans_licence",
   "url": "https://www.data.gouv.fr/datasets/ilots-culturaux-du-registre-parcellaire-graphique-non-anonymise-dans-le-departement-de-lorne-en-2026"
+ },
+ "1fb00f0e7ab2": {
+  "examine_le": "2026-12-17",
+  "score": 60,
+  "statut": "propose",
+  "url": "https://www.data.gouv.fr/datasets/perimetres-de-protection-des-zones-agricoles-en-provence-alpes-cote-d-azur"
  },
  "1ff0b2a24101": {
   "examine_le": "2026-09-26",
@@ -682,6 +700,12 @@
   "score": 92,
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.23697174"
+ },
+ "218c70b88972": {
+  "examine_le": "2026-12-17",
+  "score": 69,
+  "statut": "propose",
+  "url": "https://www.data.gouv.fr/datasets/consommation-et-thermosensibilite-delectricite-a-la-maille-region-de-2011-a-2025-par-secteur-dactivite-1"
  },
  "219fe5f17ba9": {
   "examine_le": "2026-09-26",
@@ -935,6 +959,12 @@
   "statut": "propose",
   "url": "https://joss.theoj.org/papers/10.21105/joss.10557"
  },
+ "2e6a2d00e1bd": {
+  "examine_le": "2026-12-17",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11419"
+ },
  "2e6f45e3d64e": {
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
@@ -989,6 +1019,12 @@
   "score": 65,
   "statut": "propose",
   "url": "https://joss.theoj.org/papers/10.21105/joss.11304"
+ },
+ "30716e69e19d": {
+  "examine_le": "2026-12-17",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11303"
  },
  "307b6bb4267c": {
   "examine_le": "2026-10-26",
@@ -1211,6 +1247,12 @@
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
   "url": "https://www.data.gouv.fr/datasets/exploitations-delevage-en-guadeloupe-1"
+ },
+ "39f0b5a1268e": {
+  "examine_le": "2026-12-17",
+  "score": 58,
+  "statut": "propose",
+  "url": "https://huggingface.co/15juneee/agriculture-advisor-multilingual"
  },
  "3a8cf2883f88": {
   "examine_le": "2026-09-17",
@@ -1939,6 +1981,12 @@
   "statut": "sans_licence",
   "url": "https://github.com/max-niuniu/farm_world"
  },
+ "5c251603a14e": {
+  "examine_le": "2026-12-17",
+  "score": 58,
+  "statut": "propose",
+  "url": "https://huggingface.co/agriculture-llm/A"
+ },
  "5c6bcfb72855": {
   "examine_le": "2026-11-27",
   "score": 93,
@@ -2169,6 +2217,12 @@
   "examine_le": "2026-11-13",
   "statut": "sans_licence",
   "url": "https://github.com/semanticsugarbeets/rootdown"
+ },
+ "68b75939c8a5": {
+  "examine_le": "2026-12-17",
+  "score": 69,
+  "statut": "propose",
+  "url": "https://www.data.gouv.fr/datasets/consommation-et-thermosensibilite-delectricite-a-la-maille-commune-de-2011-a-2025-par-secteur-dactivite-1"
  },
  "6953bcea9fd5": {
   "examine_le": "2026-12-16",
@@ -2575,6 +2629,12 @@
   "statut": "sans_licence",
   "url": "https://rosagriculture.org/"
  },
+ "79a7607fb2a6": {
+  "examine_le": "2026-12-17",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.10827"
+ },
  "79ba5d012719": {
   "examine_le": "2026-09-21",
   "score": 88,
@@ -2946,6 +3006,12 @@
   "statut": "sans_licence",
   "url": "https://www.data.gouv.fr/datasets/dnsb-test-releves-haies-2021-fr"
  },
+ "8a49faff9bac": {
+  "examine_le": "2026-12-17",
+  "score": 69,
+  "statut": "propose",
+  "url": "https://www.data.gouv.fr/datasets/consommation-et-thermosensibilite-delectricite-a-la-maille-departement-de-2011-a-2025-par-secteur-dactivite-1"
+ },
  "8abfd2ee0ac3": {
   "examine_le": "2026-12-16",
   "statut": "sans_licence",
@@ -3019,6 +3085,12 @@
   "score": 88,
   "statut": "propose",
   "url": "https://github.com/Abhash-Chakraborty/AgroHealth"
+ },
+ "8d149257e41c": {
+  "examine_le": "2026-12-17",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11272"
  },
  "8d8925b369e1": {
   "examine_le": "2026-11-23",
@@ -3096,6 +3168,11 @@
   "score": 76,
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.25154376"
+ },
+ "92cc94395d3d": {
+  "examine_le": "2026-12-17",
+  "statut": "sans_licence",
+  "url": "https://github.com/nicedreamzapp/CemaniHomesteadRobot"
  },
  "92d0a6be249b": {
   "examine_le": "2026-09-26",
@@ -3451,6 +3528,12 @@
   "score": 98,
   "statut": "propose",
   "url": "https://github.com/viridisconservation/contour-alley-designer"
+ },
+ "a445ea8c5184": {
+  "examine_le": "2026-12-17",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.10793"
  },
  "a4e94592b946": {
   "examine_le": "2026-11-23",
@@ -3829,6 +3912,12 @@
   "examine_le": "2026-12-16",
   "statut": "sans_licence",
   "url": "https://huggingface.co/bandaruganesh/AI-Powered-Smart-Agriculture-Decision"
+ },
+ "b832c2a85128": {
+  "examine_le": "2026-12-17",
+  "score": 58,
+  "statut": "propose",
+  "url": "https://huggingface.co/akshat5rawat/agriculture-ai-service"
  },
  "b83dc0ff4f6f": {
   "examine_le": "2026-09-26",
@@ -4228,6 +4317,12 @@
   "score": 91,
   "statut": "propose",
   "url": "https://github.com/Adilmunawar/ZD-claude-plugin"
+ },
+ "c8b29b72ef29": {
+  "examine_le": "2026-12-17",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11110"
  },
  "c8d66abac7ea": {
   "examine_le": "2026-12-16",
@@ -5431,6 +5526,12 @@
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
   "url": "https://github.com/OpenAgricultureFoundation"
+ },
+ "fec3b7d6490e": {
+  "examine_le": "2026-12-17",
+  "score": 69,
+  "statut": "propose",
+  "url": "https://www.data.gouv.fr/datasets/consommation-et-thermosensibilite-delectricite-a-la-maille-epci-de-2011-a-2025-par-secteur-dactivite-1"
  },
  "fec70a20e78b": {
   "examine_le": "2026-10-09",
