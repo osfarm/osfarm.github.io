@@ -1,0 +1,543 @@
+# Lot du radar OSFarm. Passer « publier » à false pour écarter une fiche,
+# corriger « resume » au besoin. La fusion de la pull request publie le reste.
+date: '2026-12-21'
+examines: 354
+retenus: 17
+rejets:
+  deja_vu: 306
+  deja_sur_le_site: 7
+  licence: 10
+  score: 0
+pannes: []
+candidats:
+- id: baa211d203e6
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: krishnakrsingh/dr-farm
+  url: https://github.com/krishnakrsingh/dr-farm
+  description: Hackathon smart farming platform with PHP API, web dashboard, IoT nodes & real-time AI
+    module
+  licence: mit
+  date_maj: '2026-12-19'
+  techno: PHP
+  popularite: 5
+  mots_cles:
+  - agriculture
+  - ai
+  - dashboard
+  - hackathon
+  - iot
+  - nextjs
+  - php
+  score: 95
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, farming'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: Hackathon smart farming platform with PHP API, web dashboard, IoT nodes & real-time AI module
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f42ea1fee854
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: farmOS/farmOS-community-blog
+  url: https://github.com/farmOS/farmOS-community-blog
+  description: Community blog posts hosted on the farmOS.org website
+  licence: gpl-3.0
+  date_maj: '2026-12-17'
+  techno: JavaScript
+  popularite: 5
+  mots_cles:
+  - agriculture
+  - blog
+  - farm
+  - farmos
+  score: 86
+  raisons:
+  - licence gpl-3.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: Community blog posts hosted on the farmOS.org website
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 521408f8f256
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: vantbhp/agricultureatlas
+  url: https://github.com/vantbhp/agricultureatlas
+  description: Agriculture Atlas (agricultureatlas.org) — Open-Science Zero-IoT Virtual Agro-Sensor Twin
+    powered by Microsoft Aurora, TerraMind/THOR, Qwen3.8/VieNeu-TTS, MobileNetV4/Gemma-4-E2B, and FAO-56
+    physics on Azure NVIDIA GPUs & NVIDIA Brev.
+  licence: apache-2.0
+  date_maj: '2026-12-20'
+  techno: Python
+  popularite: 7
+  mots_cles:
+  - agriculture
+  - azure-nvidia
+  - climate-ai
+  - earth-observation
+  - fao-56
+  - microsoft-aurora
+  - open-science
+  - sdg2
+  score: 79
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: Agriculture Atlas (agricultureatlas.org) — Open-Science Zero-IoT Virtual Agro-Sensor Twin powered
+    by Microsoft Aurora, TerraMind/THOR, Qwen3.8/VieNeu-TTS, MobileNetV4/Gemma-4-E2B, and FAO-56 physics
+    on Azure NVIDIA…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4061d9d30466
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: StellarieX/Fasal-Pramaan
+  url: https://github.com/StellarieX/Fasal-Pramaan
+  description: Introducing Fasal Saathi - our agentic voice co-pilot that files crop-loss claims in 15
+    Indian languages. It navigates, shoots, and submits. On-device anti-spoof vision + satellite ground-truth.
+    A human still decides. Nothing auto-pays.
+  licence: mit
+  date_maj: '2026-12-17'
+  techno: TypeScript
+  popularite: 7
+  mots_cles:
+  - agentic-ai
+  - agriculture
+  - computer-vision
+  - crop-insurance
+  - gemini
+  - gemini-live
+  - india
+  - multilingual
+  score: 79
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: Introducing Fasal Saathi - our agentic voice co-pilot that files crop-loss claims in 15 Indian
+    languages. It navigates, shoots, and submits. On-device anti-spoof vision + satellite ground-truth.
+    A human still…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 1a649520e74b
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: krishnakrsingh/agrovia
+  url: https://github.com/krishnakrsingh/agrovia
+  description: Smart agriculture ESP32 sensor hardware & Next.js web dashboard (KhetSetu)
+  licence: mit
+  date_maj: '2026-12-19'
+  techno: TypeScript
+  popularite: 4
+  mots_cles:
+  - agriculture
+  - esp32
+  - hardware
+  - iot
+  - nextjs
+  - typescript
+  score: 74
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: Smart agriculture ESP32 sensor hardware & Next.js web dashboard (KhetSetu)
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 0bf8b1ae58b7
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: nikitapn/nscalc
+  url: https://github.com/nikitapn/nscalc
+  description: Hydroponic nutrient calculator
+  licence: gpl-3.0
+  date_maj: '2026-12-19'
+  techno: Swift
+  popularite: 4
+  mots_cles:
+  - agriculture
+  - art
+  - gardening
+  - hydroponic-software-solution
+  - hydroponics
+  - nutrient-calculator
+  - ollama
+  - rag
+  score: 74
+  raisons:
+  - licence gpl-3.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: Hydroponic nutrient calculator
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 93c18cb6b9f4
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'GrowBikeNet: A Python package to grow urban bicycle networks'
+  url: https://joss.theoj.org/papers/10.21105/joss.11446
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-21'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - cycling
+  - urban planning
+  - geospatial analysis
+  - network analysis
+  - urban mobility
+  - urban data
+  - data science
+  score: 68
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  - 'vocabulaire : geospatial'
+  propose_le: '2026-12-21'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: d6a58d049652
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: joss
+  titre: 'Sen2Chain: An Open-Source Toolbox for Processing Sentinel-2 Satellite Images and Producing Time-Series
+    of Spectral Indices'
+  url: https://joss.theoj.org/papers/10.21105/joss.10999
+  description: ''
+  licence: osi-approuvee
+  date_maj: '2026-12-18'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Earth Observation
+  - Remote sensing
+  - Sentinel-2
+  - data science
+  - parallel algorithms
+  score: 65
+  raisons:
+  - licence osi-approuvee
+  - actif (moins de 3 mois)
+  propose_le: '2026-12-21'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 3980f423780a
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Dataset to: Cereal yield, yield stability, and nitrous oxide release in European conservation
+    agriculture: A meta-analysis'
+  url: https://doi.org/10.5281/zenodo.25476993
+  description: 'Dataset 1: Cereal yield and yield stability Dataset 1 compiles 58 field experiments reported
+    in 48 peer‑reviewed articles published between 1986 and 2024. The studies span 19 countries and 10
+    European environmental zones, with annual precipitation ranging from approximately 300 to 1,800 mm
+    and mean annual temperatures from 2.6 to 20 &deg;C. Each record includes geo‑referencing information,
+    soil ch'
+  licence: cc-by-4.0
+  date_maj: '2026-12-21'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - EJPSOIL
+  - field experiments
+  - crop production
+  - conservation agriculture
+  - effect size
+  - sustainable practices
+  - N2O emissions
+  - Europe
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop, soil, yield'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: 'Dataset 1: Cereal yield and yield stability Dataset 1 compiles 58 field experiments reported
+    in 48 peer‑reviewed articles published between 1986 and 2024. The studies span 19 countries and 10
+    European environmental…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 554451cc2057
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: EFFECT OF SOWING DATES AND SEEDING RATES ON THE YIELD OF CHICKPEA (CICER ARIETINUM L.) VARIETIES
+    «KHALIMA» AND "MALHOTRA"
+  url: https://doi.org/10.5281/zenodo.25459680
+  description: This article presents findings on the germination rate of seedlings, plant survival until
+    harvest, growth and development, duration of interphase periods and the overall growing season of
+    the &laquo;KHALIMA&raquo; and &laquo;MALHOTRA&rdquo; varieties of chickpea (Cicer arietinum L.) under
+    rainfed soil conditions with limited moisture availability. It also examines the effects of sowing
+    dates and s
+  licence: cc-by-4.0
+  date_maj: '2026-12-20'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture, leguminous crops, Cicer arietinum L., Khalima, Malhotra, germination, yield, growing
+    season, soil fertility, cereal crops, nodule bacteria, crop rotation, organic matter, nutrients.
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop, harvest, soil, yield'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: This article presents findings on the germination rate of seedlings, plant survival until harvest,
+    growth and development, duration of interphase periods and the overall growing season of the &laquo;KHALIMA&raquo;…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 522ae226b0bc
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: 'Chartes riverains : situation de la charte pesticides de chaque département (Mitoyens)'
+  url: https://www.data.gouv.fr/datasets/chartes-riverains-situation-de-la-charte-pesticides-de-chaque-departement-mitoyens
+  description: '[Mitoyens](https://mitoyens.fr/?utm_source=datagouv&utm_medium=jeu&utm_campaign=chartes)
+    recense les chartes d’engagements des utilisateurs agricoles de produits phytopharmaceutiques (dites
+    « chartes riverains ») dans les 101 départements français. Le registre distingue la dernière charte
+    documentée de sa situation juridique actuelle. Une situation « à vérifier » ne signifie pas qu’aucune
+    charte n'
+  licence: etalab-2.0
+  date_maj: '2026-12-20'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - agriculture
+  - charte-riverains
+  - epandage
+  - justice-administrative
+  - pesticides
+  - prefecture
+  - produits-phytopharmaceutiques
+  - riverains
+  score: 91
+  raisons:
+  - licence etalab-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agricole, agriculture, pesticide'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: '[Mitoyens](https://mitoyens.fr/?utm_source=datagouv&utm_medium=jeu&utm_campaign=chartes) recense
+    les chartes d’engagements des utilisateurs agricoles de produits phytopharmaceutiques (dites « chartes
+    riverains »)…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 0282fa11eb5e
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: ASSESSMENT OF THE ECOLOGICAL CONDITION OF SOIL AND WATER RESOURCES UNDER ANTHROPOGENIC PRESSURES
+    AND MODERN APPROACHES TO THEIR PROTECTION
+  url: https://doi.org/10.5281/zenodo.25477826
+  description: Anthropogenic activities affect soil and water through linked processes involving contaminant
+    transport, erosion, nutrient enrichment, salinization and excessive water abstraction. This article
+    assesses the principal pressures on these resources, with particular attention to irrigated landscapes
+    and river basins in Uzbekistan, and develops an integrated framework for monitoring and protection.
+    A s
+  licence: cc-by-4.0
+  date_maj: '2026-12-21'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - anthropogenic pressure, soil degradation, water pollution, secondary salinization, irrigation, environmental
+    monitoring, GIS, sustainable resource management, Uzbekistan.
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : irrigation, soil, gis, water'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: Anthropogenic activities affect soil and water through linked processes involving contaminant
+    transport, erosion, nutrient enrichment, salinization and excessive water abstraction. This article
+    assesses the principal…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 93dc7f521973
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Citrus leaf nitrogen and VNIR hyperspectral reflectance: analytical dataset and analysis code'
+  url: https://doi.org/10.5281/zenodo.25459933
+  description: Analytical dataset and analysis code supporting the article &ldquo;Leaf maturity and production
+    context shape hyperspectral estimation of leaf nitrogen in citrus&rdquo; (Scientia Horticulturae,
+    under revision; submitted as &ldquo;Leaf maturity and orchard-to-orchard variability shape nondestructive
+    hyperspectral estimation of nitrogen in citrus&rdquo;). &nbsp; The dataset contains 684 composite
+    le
+  licence: cc-by-4.0
+  date_maj: '2026-12-20'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - citrus, leaf nitrogen, hyperspectral imaging, VNIR, partial least squares regression, red edge, NDRE,
+    foliar diagnosis, leaf maturity, model transfer, precision agriculture
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, orchard'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: Analytical dataset and analysis code supporting the article &ldquo;Leaf maturity and production
+    context shape hyperspectral estimation of leaf nitrogen in citrus&rdquo; (Scientia Horticulturae,
+    under revision;…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 1572872c0344
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Participatory Livelihood Upgrading in Southern Participatory Livelihood Upgrading in Southern
+    Thailand: Context-Specific Pathways, Uneven Outcomes, and Sustaina'
+  url: https://doi.org/10.5281/zenodo.25441758
+  description: 'This dataset supports the article "Participatory Livelihood Upgrading in Southern Thailand:
+    Context-Specific Pathways, Uneven Outcomes, and Sustainability Challenges" (Cogent Food &amp; Agriculture).
+    It contains four files: (1) 01_Livelihood_Capital.xlsx, with mean scores for the five livelihood capitals
+    by study area (Tamot, Pa Phayom and Mueang Phatthalung) and monitoring round, 2023&ndash;2026;'
+  licence: cc-by-4.0
+  date_maj: '2026-12-20'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - sustainable livelihoods
+  - participatory action research
+  - rural poverty reduction
+  - pro-poor value chains
+  - vulnerability context
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, food, rural, sustainability'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: 'This dataset supports the article "Participatory Livelihood Upgrading in Southern Thailand:
+    Context-Specific Pathways, Uneven Outcomes, and Sustainability Challenges" (Cogent Food &amp; Agriculture).
+    It contains four…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4ff20707f5fb
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Linked collectors and determiners for: CDA - California Department of Food and Agriculture.'
+  url: https://doi.org/10.5281/zenodo.25434931
+  description: Natural history specimen data linked to collectors and determiners held within, "CDA -
+    California Department of Food and Agriculture". Claims or attributions were made on Bionomia by volunteer
+    Scribes, https://bionomia.net/dataset/b0515413-6d32-490a-83a0-f8c08f002c70 using specimen data from
+    the dataset aggregated by the Global Biodiversity Information Facility, https://gbif.org/dataset/b0515413-6
+  licence: cc0-1.0
+  date_maj: '2026-12-20'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - specimen
+  - natural history
+  - taxonomy
+  score: 82
+  raisons:
+  - licence cc0-1.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, biodiversity, food'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: Natural history specimen data linked to collectors and determiners held within, "CDA - California
+    Department of Food and Agriculture". Claims or attributions were made on Bionomia by volunteer Scribes,…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 72a240896e11
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Cover Cropping Shortens Indaziflam Soil Persistence in Almond Orchard through Enhanced Biological
+    Activity
+  url: https://doi.org/10.5281/zenodo.25482753
+  description: ''
+  licence: cc-by-4.0
+  date_maj: '2026-12-21'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 80
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : orchard, soil'
+  propose_le: '2026-12-21'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f4e17c3672d4
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: divagark18/crop-rotation-changes-data
+  url: https://huggingface.co/datasets/divagark18/crop-rotation-changes-data
+  description: crop-rotation-changes-data Input archive for the Terminal-Bench Science task crop-rotation-changes.
+    crop-rotation-changes/input/crop-rotation-changes.tar unpacks to data/parcels.csv (75 agricultural
+    parcels with an opaque 12-character identifier, the declared main-crop group of relati
+  licence: cc-by-4.0
+  date_maj: '2026-12-18'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-21'
+  publier: true
+  resume: crop-rotation-changes-data Input archive for the Terminal-Bench Science task crop-rotation-changes.
+    crop-rotation-changes/input/crop-rotation-changes.tar unpacks to data/parcels.csv (75 agricultural
+    parcels with an…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+resume_genere_le: 2026-12-21 12:41

@@ -37,6 +37,12 @@
   "statut": "sans_licence",
   "url": "https://figshare.com/articles/dataset/Segmentation_of_sandplain_lupin_weeds_from_morphologically_similar_narrow-leafed_lupins_in_the_field/21746669"
  },
+ "0282fa11eb5e": {
+  "examine_le": "2026-12-21",
+  "score": 85,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25477826"
+ },
  "02995410e747": {
   "examine_le": "2026-11-13",
   "statut": "sans_licence",
@@ -213,6 +219,11 @@
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.25218364"
  },
+ "0b89671be100": {
+  "examine_le": "2026-12-21",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/datasets/hauerism/tmp-bed-crops"
+ },
  "0be0fd89cdde": {
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
@@ -223,6 +234,12 @@
   "score": 65,
   "statut": "propose",
   "url": "https://joss.theoj.org/papers/10.21105/joss.11384"
+ },
+ "0bf8b1ae58b7": {
+  "examine_le": "2026-12-21",
+  "score": 74,
+  "statut": "propose",
+  "url": "https://github.com/nikitapn/nscalc"
  },
  "0ce570823952": {
   "examine_le": "2026-10-13",
@@ -438,6 +455,12 @@
   "statut": "propose",
   "url": "https://www.data.gouv.fr/datasets/delais-et-distances-reglementaires-des-produits-phytosanitaires-autorises-en-vigne-extraction-e-phy"
  },
+ "1572872c0344": {
+  "examine_le": "2026-12-21",
+  "score": 85,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25441758"
+ },
  "15812fd6c009": {
   "examine_le": "2026-11-23",
   "score": 100,
@@ -517,17 +540,33 @@
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.23219432"
  },
+ "19363e868d98": {
+  "examine_le": "2026-12-21",
+  "statut": "sans_licence",
+  "url": "https://doi.org/10.5281/zenodo.25392724"
+ },
  "1967f8e3561d": {
   "examine_le": "2026-11-13",
   "score": 76,
   "statut": "propose",
   "url": "https://huggingface.co/datasets/LibreYOLO/weed-crop-aerial"
  },
+ "1a13573d5c60": {
+  "examine_le": "2026-12-21",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/himanshu-57/plant-disease-model"
+ },
  "1a4ed52f3226": {
   "examine_le": "2026-10-05",
   "score": 88,
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.23099767"
+ },
+ "1a649520e74b": {
+  "examine_le": "2026-12-21",
+  "score": 74,
+  "statut": "propose",
+  "url": "https://github.com/krishnakrsingh/agrovia"
  },
  "1ad820e073b3": {
   "examine_le": "2026-11-13",
@@ -930,6 +969,11 @@
   "statut": "sans_licence",
   "url": "https://github.com/Theodoscus/drone-crop-disease-detection"
  },
+ "2c6b1c0c0fc0": {
+  "examine_le": "2026-12-21",
+  "statut": "sans_licence",
+  "url": "https://github.com/lake-dev-client864/rebus-farm-service"
+ },
  "2cb7bccd97e4": {
   "examine_le": "2026-09-26",
   "score": 65,
@@ -986,6 +1030,11 @@
   "examine_le": "2026-10-05",
   "statut": "sans_licence",
   "url": "https://huggingface.co/jitu25/plant-disease-mobilenetv2"
+ },
+ "2ec8200e302d": {
+  "examine_le": "2026-12-21",
+  "statut": "sans_licence",
+  "url": "https://doi.org/10.5281/zenodo.25433487"
  },
  "2ede20a33935": {
   "examine_le": "2026-09-26",
@@ -1243,6 +1292,12 @@
   "statut": "propose",
   "url": "https://github.com/Fields2Cover/Fields2Cover"
  },
+ "3980f423780a": {
+  "examine_le": "2026-12-21",
+  "score": 92,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25476993"
+ },
  "39c0fbd4c344": {
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
@@ -1417,6 +1472,12 @@
   "statut": "sans_licence",
   "url": "https://trym.io/vpd-calculator/"
  },
+ "4061d9d30466": {
+  "examine_le": "2026-12-21",
+  "score": 79,
+  "statut": "propose",
+  "url": "https://github.com/StellarieX/Fasal-Pramaan"
+ },
  "4094cc030e06": {
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
@@ -1475,6 +1536,11 @@
   "score": 73,
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.25209928"
+ },
+ "42a0b58045a5": {
+  "examine_le": "2026-12-21",
+  "statut": "sans_licence",
+  "url": "https://doi.org/10.5281/zenodo.25392728"
  },
  "42acfdb799ca": {
   "examine_le": "2026-09-26",
@@ -1737,6 +1803,12 @@
   "statut": "propose",
   "url": "https://doi.org/10.5281/zenodo.23350788"
  },
+ "4ff20707f5fb": {
+  "examine_le": "2026-12-21",
+  "score": 82,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25434931"
+ },
  "50069a9ea2da": {
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
@@ -1786,6 +1858,18 @@
   "examine_le": "2026-09-17",
   "statut": "sans_licence",
   "url": "https://github.com/ccarbajal16/Delineation_MZ"
+ },
+ "521408f8f256": {
+  "examine_le": "2026-12-21",
+  "score": 79,
+  "statut": "propose",
+  "url": "https://github.com/vantbhp/agricultureatlas"
+ },
+ "522ae226b0bc": {
+  "examine_le": "2026-12-21",
+  "score": 91,
+  "statut": "propose",
+  "url": "https://www.data.gouv.fr/datasets/chartes-riverains-situation-de-la-charte-pesticides-de-chaque-departement-mitoyens"
  },
  "52903da36134": {
   "examine_le": "2026-09-26",
@@ -1851,6 +1935,12 @@
   "examine_le": "2026-09-25",
   "statut": "sans_licence",
   "url": "https://github.com/CarbonScribe/carbon-scribe"
+ },
+ "554451cc2057": {
+  "examine_le": "2026-12-21",
+  "score": 92,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25459680"
  },
  "5545e35dc9e3": {
   "examine_le": "2026-09-26",
@@ -2423,6 +2513,12 @@
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
   "url": "https://cwd-30.github.io/cwd-30/index.html"
+ },
+ "72a240896e11": {
+  "examine_le": "2026-12-21",
+  "score": 80,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25482753"
  },
  "72ac95134704": {
   "examine_le": "2026-11-13",
@@ -3191,6 +3287,18 @@
   "statut": "sans_licence",
   "url": "https://github.com/DTNClearAg/clearag_api_examples"
  },
+ "93c18cb6b9f4": {
+  "examine_le": "2026-12-21",
+  "score": 68,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.11446"
+ },
+ "93dc7f521973": {
+  "examine_le": "2026-12-21",
+  "score": 85,
+  "statut": "propose",
+  "url": "https://doi.org/10.5281/zenodo.25459933"
+ },
  "93f390f2e87b": {
   "examine_le": "2026-11-23",
   "statut": "sans_licence",
@@ -3313,6 +3421,11 @@
   "score": 64,
   "statut": "propose",
   "url": "https://github.com/viariasv/weedMap"
+ },
+ "9a894dcd704d": {
+  "examine_le": "2026-12-21",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/datasets/saadalizahid/tmp-shoulder-crops"
  },
  "9ad78ecaefe8": {
   "examine_le": "2026-11-23",
@@ -3452,6 +3565,11 @@
   "statut": "sans_licence",
   "url": "https://huggingface.co/datasets/rainstardev001/stv2_new_crop"
  },
+ "a139143971c4": {
+  "examine_le": "2026-12-21",
+  "statut": "sans_licence",
+  "url": "https://doi.org/10.5281/zenodo.25392721"
+ },
  "a17e52405d69": {
   "examine_le": "2026-12-14",
   "score": 82,
@@ -3560,6 +3678,11 @@
   "examine_le": "2026-10-05",
   "statut": "sans_licence",
   "url": "https://huggingface.co/HaridossB/plant-disease-classifier"
+ },
+ "a5e3edf0e438": {
+  "examine_le": "2026-12-21",
+  "statut": "sans_licence",
+  "url": "https://doi.org/10.5281/zenodo.25392726"
  },
  "a6e26b50aa3c": {
   "examine_le": "2026-09-17",
@@ -3804,6 +3927,11 @@
   "statut": "propose",
   "url": "https://github.com/muend/agri-dss"
  },
+ "b35c61992692": {
+  "examine_le": "2026-12-21",
+  "statut": "sans_licence",
+  "url": "https://huggingface.co/rajatulll/plant-disease-detection"
+ },
  "b3d5683097c3": {
   "examine_le": "2026-09-17",
   "score": 95,
@@ -3951,6 +4079,12 @@
   "examine_le": "2026-12-14",
   "statut": "sans_licence",
   "url": "https://www.data.gouv.fr/datasets/suivi-des-deforestations-par-imagerie-radar-donnees-masquees-guyane-2017"
+ },
+ "baa211d203e6": {
+  "examine_le": "2026-12-21",
+  "score": 95,
+  "statut": "propose",
+  "url": "https://github.com/krishnakrsingh/dr-farm"
  },
  "baed3948ea2a": {
   "examine_le": "2026-11-13",
@@ -4635,6 +4769,12 @@
   "statut": "propose",
   "url": "https://github.com/meltoner/agrofelis"
  },
+ "d6a58d049652": {
+  "examine_le": "2026-12-21",
+  "score": 65,
+  "statut": "propose",
+  "url": "https://joss.theoj.org/papers/10.21105/joss.10999"
+ },
  "d71b62efe890": {
   "examine_le": "2026-09-26",
   "statut": "sans_licence",
@@ -5220,11 +5360,23 @@
   "statut": "sans_licence",
   "url": "https://github.com/drolsen/DRO-Matic"
  },
+ "f42ea1fee854": {
+  "examine_le": "2026-12-21",
+  "score": 86,
+  "statut": "propose",
+  "url": "https://github.com/farmOS/farmOS-community-blog"
+ },
  "f46227891744": {
   "examine_le": "2026-09-26",
   "score": 71,
   "statut": "propose",
   "url": "https://github.com/maxsitt/insect-detect-docs"
+ },
+ "f4e17c3672d4": {
+  "examine_le": "2026-12-21",
+  "score": 73,
+  "statut": "propose",
+  "url": "https://huggingface.co/datasets/divagark18/crop-rotation-changes-data"
  },
  "f4f3083c6bc3": {
   "examine_le": "2026-09-21",
