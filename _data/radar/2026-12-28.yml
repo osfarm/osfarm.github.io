@@ -1,0 +1,821 @@
+# Lot du radar OSFarm. Passer « publier » à false pour écarter une fiche,
+# corriger « resume » au besoin. La fusion de la pull request publie le reste.
+date: '2026-12-28'
+examines: 456
+retenus: 25
+rejets:
+  deja_vu: 276
+  deja_sur_le_site: 6
+  licence: 126
+  score: 0
+pannes:
+- 'oshwa : 401 Client Error: Unauthorized for url: https://certificationapi.oshwa.org/api/projects?limit=200'
+candidats:
+- id: b5825030d6b0
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: rasidi3112/AgriVision-NTB
+  url: https://github.com/rasidi3112/AgriVision-NTB
+  description: 🌾 Plant disease detection, BMKG weather and farm records for farmers in West Nusa Tenggara,
+    Indonesia. Flutter + FastAPI. Formerly a Microsoft Imagine Cup 2026 project.
+  licence: mit
+  date_maj: '2026-12-28'
+  techno: Dart
+  popularite: 14
+  mots_cles:
+  - agriculture
+  - ai
+  - azure
+  - azure-ai
+  - custom-vision
+  - dart
+  - farmers
+  - flutter
+  score: 95
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, farmer, weather'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: 🌾 Plant disease detection, BMKG weather and farm records for farmers in West Nusa Tenggara,
+    Indonesia. Flutter + FastAPI. Formerly a Microsoft Imagine Cup 2026 project.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: eaace100c4d3
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: i-adnanali/dairy-360
+  url: https://github.com/i-adnanali/dairy-360
+  description: Dairy farm management with animal records, veterinary care, vaccination tracking, lifetime
+    reports, milk production and sales, feed, and payroll. AI assistants provide insights and propose
+    actions for human approval, alongside camera-event monitoring.
+  licence: mit
+  date_maj: '2026-12-28'
+  techno: TypeScript
+  popularite: 3
+  mots_cles:
+  - ag-ui
+  - agentic-ai
+  - agriculture
+  - ai-agents
+  - angular
+  - dairy-farm
+  - frigate
+  - human-in-the-loop
+  score: 91
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, dairy'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: Dairy farm management with animal records, veterinary care, vaccination tracking, lifetime reports,
+    milk production and sales, feed, and payroll. AI assistants provide insights and propose actions for
+    human approval,…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 092ee9fe717c
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: Field Book
+  url: https://github.com/PhenoApps/Field-Book
+  description: Open-source Android app for collecting phenotypic data in field research plots.
+  licence: gpl-2.0
+  date_maj: '2026-12-28'
+  techno: Kotlin
+  popularite: 88
+  mots_cles:
+  - Crop Modeling, Phenotyping, and Pathology
+  score: 87
+  raisons:
+  - licence gpl-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-28'
+  publier: true
+  resume: Open-source Android app for collecting phenotypic data in field research plots.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 65f984dafe15
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: rspatial/geodata
+  url: https://github.com/rspatial/geodata
+  description: download geographic data
+  licence: gpl-3.0
+  date_maj: '2026-12-27'
+  techno: R
+  popularite: 203
+  mots_cles:
+  - agriculture
+  - climate
+  - data
+  - ecology
+  - r
+  - soil
+  - spatial
+  score: 86
+  raisons:
+  - licence gpl-3.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, soil'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: download geographic data
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 77acd828a035
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: MHKhan50/harvestguard-pk
+  url: https://github.com/MHKhan50/harvestguard-pk
+  description: 'HarvestGuard-PK: leakage-safe district crop-yield shock forecasting and uncertainty benchmark
+    for Pakistan, built on PBS data.'
+  licence: mit
+  date_maj: '2026-12-25'
+  techno: Python
+  popularite: 9
+  mots_cles:
+  - agriculture
+  - crop-yield
+  - forecasting
+  - python
+  score: 85
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, yield'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: 'HarvestGuard-PK: leakage-safe district crop-yield shock forecasting and uncertainty benchmark
+    for Pakistan, built on PBS data.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: c320e5d2fa34
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: songgaozzz/econ-calendar
+  url: https://github.com/songgaozzz/econ-calendar
+  description: 全球财经日历：每日更新的美/巴/阿/中宏观日报、指标图表、汇率地图与进口国政策宽表 | Daily global macro & agri econ calendar
+  licence: mit
+  date_maj: '2026-12-28'
+  techno: HTML
+  popularite: 11
+  mots_cles:
+  - agriculture
+  - argentina
+  - brazil
+  - china
+  - commodities
+  - econ-calendar
+  - economic-calendar
+  - forex
+  score: 79
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: 全球财经日历：每日更新的美/巴/阿/中宏观日报、指标图表、汇率地图与进口国政策宽表 | Daily global macro & agri econ calendar
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b97912d9c9bc
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: rajshekharbind/SupplyShield-AI
+  url: https://github.com/rajshekharbind/SupplyShield-AI
+  description: Open-source, local-first Agentic AI platform for perishable food supply-chain monitoring,
+    spoilage-risk prediction, warehouse/buyer matching, and human-approved food rescue.
+  licence: apache-2.0
+  date_maj: '2026-12-27'
+  techno: Python
+  popularite: 3
+  mots_cles:
+  - agentic-ai
+  - agriculture
+  - cold-chain
+  - fastapi
+  - food-waste
+  - good-first-issues
+  - langgraph
+  - mcp
+  score: 79
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, food'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: Open-source, local-first Agentic AI platform for perishable food supply-chain monitoring, spoilage-risk
+    prediction, warehouse/buyer matching, and human-approved food rescue.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 82e48f8a369c
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: yogeshhk/FrugalAI
+  url: https://github.com/yogeshhk/FrugalAI
+  description: 'Small Indian-language AI models on your own CPU laptop: offline RAG, LoRA fine-tuning,
+    voice forms and a farmer-query reader.'
+  licence: mit
+  date_maj: '2026-12-26'
+  techno: Python
+  popularite: 14
+  mots_cles:
+  - agriculture
+  - cpu-inference
+  - edge-ai
+  - fine-tuning
+  - frugal-ai
+  - gguf
+  - hindi
+  - india
+  score: 79
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: 'Small Indian-language AI models on your own CPU laptop: offline RAG, LoRA fine-tuning, voice
+    forms and a farmer-query reader.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 384e26ec383d
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: Wassimply/project-alma
+  url: https://github.com/Wassimply/project-alma
+  description: Open research for water security in MENA. Exploring how satellite imagery, geology, affordable
+    ground sensors and AI can help communities find new sources of groundwater.
+  licence: mit
+  date_maj: '2026-12-26'
+  techno: Jupyter Notebook
+  popularite: 3
+  mots_cles:
+  - llm-evaluation
+  - multimodal-ai
+  - precision-agriculture
+  - tunisia
+  - water-security
+  score: 79
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, water'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: Open research for water security in MENA. Exploring how satellite imagery, geology, affordable
+    ground sensors and AI can help communities find new sources of groundwater.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b6911b06e3ea
+  famille: materiel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: insect-monitor
+  url: https://github.com/Duron204/insect-monitor
+  description: Early-stage pest monitoring system for Raspberry Pi 5 with local YOLO11 detection, alerts,
+    statistics and reports. The web interface is in Chinese only; the model weights are AGPL-3.0.
+  licence: mit
+  date_maj: '2026-12-24'
+  techno: Python
+  popularite: 2
+  mots_cles:
+  - IoT, Hardware
+  - agriculture
+  - edge-ai
+  - fastapi
+  - object-detection
+  - onnx
+  - onnxruntime
+  - pest-detection
+  score: 86
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2026-12-28'
+  publier: true
+  resume: Early-stage pest monitoring system for Raspberry Pi 5 with local YOLO11 detection, alerts, statistics
+    and reports. The web interface is in Chinese only; the model weights are AGPL-3.0.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 550eb3ed4525
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: xoople/analemma-croptype-ss
+  url: https://huggingface.co/datasets/xoople/analemma-croptype-ss
+  description: 'ANALEMMA: Crop Type Mapping, South Sudan A mirror of the Sentinel-1 and Sentinel-2 part
+    of the South Sudan crop type segmentation dataset of Rustowicz et al., restricted to the 687 chips
+    of the official train, validation and test partition. It is one of the datasets of ANALEMMA, a tem'
+  licence: cc-by-sa-4.0
+  date_maj: '2026-12-22'
+  techno: ''
+  popularite: 2
+  mots_cles:
+  - earth-observation
+  - remote-sensing
+  - satellite-image-time-series
+  - sentinel-1
+  - sentinel-2
+  - crop-type-mapping
+  - agriculture
+  - smallholder-farms
+  score: 92
+  raisons:
+  - licence cc-by-sa-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, crop, remote-sensing'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: 'ANALEMMA: Crop Type Mapping, South Sudan A mirror of the Sentinel-1 and Sentinel-2 part of
+    the South Sudan crop type segmentation dataset of Rustowicz et al., restricted to the 687 chips of
+    the official train,…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 522ae226b0bc
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: 'Chartes riverains : situation de la charte pesticides de chaque département (Mitoyens)'
+  url: https://www.data.gouv.fr/datasets/chartes-riverains-situation-de-la-charte-pesticides-de-chaque-departement-mitoyens
+  description: '[Mitoyens](https://mitoyens.fr/?utm_source=datagouv&utm_medium=jeu&utm_campaign=chartes)
+    recense les chartes d’engagements des utilisateurs agricoles de produits phytopharmaceutiques (dites
+    « chartes riverains ») dans les 101 départements français. Le registre distingue la dernière charte
+    documentée de sa situation juridique actuelle. Une situation « à vérifier » ne signifie pas qu’aucune
+    charte n'
+  licence: etalab-2.0
+  date_maj: '2026-12-23'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - agriculture
+  - charte-riverains
+  - epandage
+  - justice-administrative
+  - pesticides
+  - prefecture
+  - produits-phytopharmaceutiques
+  - riverains
+  score: 91
+  raisons:
+  - licence etalab-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agricole, agriculture, pesticide'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: '[Mitoyens](https://mitoyens.fr/?utm_source=datagouv&utm_medium=jeu&utm_campaign=chartes) recense
+    les chartes d’engagements des utilisateurs agricoles de produits phytopharmaceutiques (dites « chartes
+    riverains »)…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: eea4016e3a1c
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'RATIONAL USE OF NATURAL RESOURCES IN YANGIYO''L DISTRICT: ECOLOGICAL AND ECONOMIC FOUNDATIONS
+    FOR SUSTAINABLE DEVELOPMENT'
+  url: https://doi.org/10.5281/zenodo.25666251
+  description: '&nbsp; The rational use of natural resources has become one of the most important priorities
+    for ensuring environmental sustainability and socio-economic development at the regional level. This
+    article examines the natural resource potential of Yangiyo&lsquo;l District, located in Tashkent Region,
+    Uzbekistan, with particular attention to land, water, soil, biological and agricultural resources.
+    Th'
+  licence: cc-by-4.0
+  date_maj: '2026-12-26'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Yangiyo'l District, natural resources, rational resource utilization, land resources, water resources,
+    soil fertility, sustainable agriculture, environmental protection, ecological sustainability, regional
+    development, green economy, natural resource management.
+  score: 88
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, soil, sustainability, water'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: '&nbsp; The rational use of natural resources has become one of the most important priorities
+    for ensuring environmental sustainability and socio-economic development at the regional level. This
+    article examines the…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4d3f8f22690c
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: fidhjiro/CropNet
+  url: https://huggingface.co/datasets/fidhjiro/CropNet
+  description: An Open and Large-Scale Dataset for Multi-Modal Climate Change-aware Crop Yield Predictions
+    The CropNet dataset is an open, large-scale, and deep learning-ready dataset, specifically targeting
+    climate change-aware crop yield predictions for the contiguous United States (U.S.) contine
+  licence: cc-by-4.0
+  date_maj: '2026-12-22'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - climate
+  score: 88
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop, yield'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: An Open and Large-Scale Dataset for Multi-Modal Climate Change-aware Crop Yield Predictions
+    The CropNet dataset is an open, large-scale, and deep learning-ready dataset, specifically targeting
+    climate change-aware…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 1af8ee2fefa1
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'IMPACT OF CLIMATE CHANGE ON AGRICULTURAL LANDS OF DEHKAN FARMS IN THE BUKHARA REGION: A GIS
+    AND REMOTE SENSING-BASED ANALYSIS'
+  url: https://doi.org/10.5281/zenodo.25664550
+  description: Arid agricultural regions of Central Asia, particularly the Bukhara region of Uzbekistan,
+    are experiencing heightened vulnerability to rising temperatures, persistent low precipitation, and
+    water scarcity.
+  licence: cc-by-4.0
+  date_maj: '2026-12-26'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - climate change, GIS, remote sensing, NDVI, LST, NDWI, Sentinel-2, Landsat 8, dehkan farms, Bukhara
+    region, land monitoring.
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : farm, gis, ndvi, water'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: Arid agricultural regions of Central Asia, particularly the Bukhara region of Uzbekistan, are
+    experiencing heightened vulnerability to rising temperatures, persistent low precipitation, and water
+    scarcity.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 1f30f17f4ff5
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Vegetation cover and richness from the farm El Médano, La Pampa, Argentina, 2023-2024
+  url: https://doi.org/10.5281/zenodo.25663952
+  description: 'Vegetation cover and richness at the farm El M&eacute;dano, Chapaleuf&uacute;, La Pampa,
+    Argentina. Habitats: implanted vegetated borders ("CB" in the data) and cropped plots with and without
+    vegetated borders ("LC" and "LS", respectively). Record date: January 2023, January 2024, October
+    2024. Method: point intercept, complemented with 1m2 quadrats for richness. Taxonomic identification
+    to specie'
+  licence: cc-by-4.0
+  date_maj: '2026-12-26'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - vegetated borders
+  - multifunctional landscapes
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: 'Vegetation cover and richness at the farm El M&eacute;dano, Chapaleuf&uacute;, La Pampa, Argentina.
+    Habitats: implanted vegetated borders ("CB" in the data) and cropped plots with and without vegetated
+    borders ("LC"…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: dbbf07a98088
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Predators and parasitoids from the farm El Médano, La Pampa, Argentina, 2023-2024
+  url: https://doi.org/10.5281/zenodo.25660753
+  description: 'Predators and parasitoids collected at the farm El M&eacute;dano, Chapaleuf&uacute;, La
+    Pampa, Argentina. Habitats: implanted vegetated borders ("CB" in the data) and cropped plots with
+    and without vegetated borders ("LC" and "LS", respectively). Collection date: January 2023, January
+    2024, October 2024. Collection method: Malaise trap. Taxonomic identification to morphospecies.'
+  licence: cc-by-4.0
+  date_maj: '2026-12-26'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - agriculture
+  - vegetated borders
+  - multifunctional landscapes
+  - insect predators
+  - parasitoids
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: 'Predators and parasitoids collected at the farm El M&eacute;dano, Chapaleuf&uacute;, La Pampa,
+    Argentina. Habitats: implanted vegetated borders ("CB" in the data) and cropped plots with and without
+    vegetated borders…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 709d20f81cba
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: berkimren/onion-foliage-uav-crop-plots-yoloseg
+  url: https://huggingface.co/datasets/berkimren/onion-foliage-uav-crop-plots-yoloseg
+  description: 'Green onion and foliage flower plot segmentation in UAV images (Colombia, 3 classes) Repackaged
+    copy of an open dataset in YOLO segmentation (polygons) format, ready for training (for example with
+    Ultralytics). Prepared on the EVREN platform. Images: 245 (test: 30, train: 173, val: 4'
+  licence: cc-by-4.0
+  date_maj: '2026-12-28'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - yolo
+  - computer-vision
+  - agriculture
+  - uav
+  - crop-mapping
+  - instance-segmentation
+  score: 82
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: Green onion and foliage flower plot segmentation in UAV images (Colombia, 3 classes) Repackaged
+    copy of an open dataset in YOLO segmentation (polygons) format, ready for training (for example with
+    Ultralytics).…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 9c901f814851
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: japan-opendata/japan-agriculture-crops-and-fisheries-maff
+  url: https://huggingface.co/datasets/japan-opendata/japan-agriculture-crops-and-fisheries-maff
+  description: 'Japan Agriculture Crops & Fisheries Statistics — MAFF (japan-agriculture-crops-and-fisheries-maff)
+    農林水産省「作物統計調査」都道府県別・市町村別長期パネル（1878〜2024年産）＆「漁業・養殖業生産統計」「漁業産出額」魚種別・漁業種類別・都道府県別・市町村別長期パネル（1926〜2023年・2構成）
+    Web Overview & Free Explorer: Dataset notes and interactive Japanese open-data t'
+  licence: cc-by-4.0
+  date_maj: '2026-12-27'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - japan
+  - agriculture
+  - crop-production
+  - rice
+  - fisheries
+  - aquaculture
+  - maff
+  - e-stat
+  score: 82
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: Japan Agriculture Crops & Fisheries Statistics — MAFF (japan-agriculture-crops-and-fisheries-maff)
+    農林水産省「作物統計調査」都道府県別・市町村別長期パネル（1878〜2024年産）＆「漁業・養殖業生産統計」「漁業産出額」魚種別・漁業種類別・都道府県別・市町村別長期パネル（1926〜2023年・2構成）
+    Web Overview &…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 1182e1ae7bab
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Multi-Sensor Fusion for Robust Localization and Navigation of Autonomous Ground Vehicles in
+    Agriculture: SLR Data, Code & Supplementary Materials (SLR-AGV-MSF-2'
+  url: https://doi.org/10.5281/zenodo.25697496
+  description: 'Complete open-science dataset, PRISMA 2020 package, QA1&ndash;QA6 and RQ1&ndash;RQ4 extracted
+    tables, codebooks, vector SVG figures, and deterministic verification code (slr_guard.py + SHA-256
+    stage_locks.json) supporting the pre-registered systematic literature review "Multi-Sensor Fusion
+    for Robust Localization and Navigation of Autonomous Ground Vehicles in Agriculture: A Systematic
+    Literature '
+  licence: cc-by-4.0
+  date_maj: '2026-12-27'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Agricultural robotics
+  - Autonomous ground vehicles
+  - Multi-sensor fusion
+  - Localization and SLAM
+  - Fault detection and isolation
+  - Ground-truth validation
+  - PRISMA 2020
+  - Systematic literature review
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: Complete open-science dataset, PRISMA 2020 package, QA1&ndash;QA6 and RQ1&ndash;RQ4 extracted
+    tables, codebooks, vector SVG figures, and deterministic verification code (slr_guard.py + SHA-256
+    stage_locks.json)…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 14dd7d727d72
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Integrated soil profile mapping reveals regional patterns of soil condition across Southern African
+    agricultural lands (dataset)
+  url: https://doi.org/10.5281/zenodo.25695638
+  description: Maps of ten soil properties at 0&ndash;20 and 20&ndash;50 cm, with their standard deviations,
+    for agricultural land in Eswatini, Lesotho, Namibia and South Africa at 90 m resolution. The properties
+    are sand, silt, clay, soil organic carbon, total nitrogen, phosphorus, potassium, pH, effective cation
+    exchange capacity and exchangeable acidity. The maps were made with Integrated Soil Profile Mapping
+  licence: cc-by-4.0
+  date_maj: '2026-12-27'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - digital soil mapping
+  - ISPM
+  - soil properties
+  - Soils4Africa
+  - Southern Africa
+  - Soil system
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : soil, carbon'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: Maps of ten soil properties at 0&ndash;20 and 20&ndash;50 cm, with their standard deviations,
+    for agricultural land in Eswatini, Lesotho, Namibia and South Africa at 90 m resolution. The properties
+    are sand, silt,…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4187502c7a76
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'FineTree-CD: A Sub-Meter Aerial Image Benchmark for Fine-Grained Tree Cover Change Detection'
+  url: https://doi.org/10.5281/zenodo.25673455
+  description: FineTree-CD is a benchmark for detecting tree cover loss and gain and identifying the land
+    cover visible after tree cover loss. It contains 4,000 pairs of 512 &times; 512 aerial image patches
+    from 214 sites across 24 U.S. states. The imagery was acquired between 2018 and 2025 by the U.S. Department
+    of Agriculture&rsquo;s National Agriculture Imagery Program (NAIP) and accessed through Microsoft
+    Pl
+  licence: cc-by-4.0
+  date_maj: '2026-12-27'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Tree cover change
+  - Semantic change detection
+  - Remote sensing
+  - Aerial imagery
+  - Forest monitoring
+  - NAIP
+  - FineTree-CD
+  score: 76
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: FineTree-CD is a benchmark for detecting tree cover loss and gain and identifying the land cover
+    visible after tree cover loss. It contains 4,000 pairs of 512 &times; 512 aerial image patches from
+    214 sites across 24…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 617db61744d3
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: SharpMeow/scrollsim4-ink3d-crops
+  url: https://huggingface.co/datasets/SharpMeow/scrollsim4-ink3d-crops
+  description: 'ScrollSim 4.0: 3D ink crops 792 synthetic scroll CT crops of 256 x 256 x 256 voxels, about
+    21 GB, with the exact answer at every voxel. A program made every array, and no array holds scan data.
+    A score on these crops says how a model does on simulated scrolls. It is not evidence about'
+  licence: cc-by-4.0
+  date_maj: '2026-12-26'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - synthetic
+  - vesuvius-challenge
+  - scrollsim
+  - 3d-ink
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: 'ScrollSim 4.0: 3D ink crops 792 synthetic scroll CT crops of 256 x 256 x 256 voxels, about
+    21 GB, with the exact answer at every voxel. A program made every array, and no array holds scan data.
+    A score on these crops…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: ab9d41ecfe5a
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: hongcoding/crop-commons
+  url: https://huggingface.co/datasets/hongcoding/crop-commons
+  description: Crop Commons v1.0.0 This repository mirrors the MIT-licensed Crop Commons software release.
+    The tool runs offline in a browser and shows what remains visible when an image is cropped to multiple
+    aspect ratios. Download and extract the ZIP. Open index.html in a browser with JavaScript
+  licence: mit
+  date_maj: '2026-12-22'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - software
+  score: 73
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: Crop Commons v1.0.0 This repository mirrors the MIT-licensed Crop Commons software release.
+    The tool runs offline in a browser and shows what remains visible when an image is cropped to multiple
+    aspect ratios.…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f4e17c3672d4
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: divagark18/crop-rotation-changes-data
+  url: https://huggingface.co/datasets/divagark18/crop-rotation-changes-data
+  description: crop-rotation-changes-data Input archive for the Terminal-Bench Science task crop-rotation-changes.
+    crop-rotation-changes/input/crop-rotation-changes.tar unpacks to data/parcels.csv (75 agricultural
+    parcels with an opaque 12-character identifier, the declared main-crop group of relati
+  licence: cc-by-4.0
+  date_maj: '2026-12-18'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 73
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  propose_le: '2026-12-28'
+  publier: true
+  resume: crop-rotation-changes-data Input archive for the Terminal-Bench Science task crop-rotation-changes.
+    crop-rotation-changes/input/crop-rotation-changes.tar unpacks to data/parcels.csv (75 agricultural
+    parcels with an…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+resume_genere_le: 2026-12-28 14:01
