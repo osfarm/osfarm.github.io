@@ -1,0 +1,841 @@
+# Lot du radar OSFarm. Passer « publier » à false pour écarter une fiche,
+# corriger « resume » au besoin. La fusion de la pull request publie le reste.
+date: '2027-01-01'
+examines: 457
+retenus: 26
+rejets:
+  deja_vu: 249
+  deja_sur_le_site: 6
+  licence: 142
+  score: 0
+pannes:
+- 'oshwa : 401 Client Error: Unauthorized for url: https://certificationapi.oshwa.org/api/projects?limit=200'
+candidats:
+- id: b5825030d6b0
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: rasidi3112/AgriVision-NTB
+  url: https://github.com/rasidi3112/AgriVision-NTB
+  description: 🌾 Plant disease detection, BMKG weather and farm records for farmers in West Nusa Tenggara,
+    Indonesia. Flutter + FastAPI. Formerly a Microsoft Imagine Cup 2026 project.
+  licence: mit
+  date_maj: '2027-01-01'
+  techno: Dart
+  popularite: 14
+  mots_cles:
+  - agriculture
+  - ai
+  - azure
+  - azure-ai
+  - custom-vision
+  - dart
+  - farmers
+  - flutter
+  score: 95
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, farmer, weather'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 🌾 Plant disease detection, BMKG weather and farm records for farmers in West Nusa Tenggara,
+    Indonesia. Flutter + FastAPI. Formerly a Microsoft Imagine Cup 2026 project.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 72f8084b9018
+  famille: logiciel
+  relecteur: ionosphere
+  source: github-elevage
+  titre: Siddhartha39/SwasthFarm
+  url: https://github.com/Siddhartha39/SwasthFarm
+  description: A livestock management dashboard for tracking animal health, scheduling vaccinations, and
+    spotting unusual changes in farm data.
+  licence: mit
+  date_maj: '2026-12-17'
+  techno: TypeScript
+  popularite: 6
+  mots_cles:
+  - agriculture
+  - livestock
+  - typescript
+  score: 95
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, livestock'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: A livestock management dashboard for tracking animal health, scheduling vaccinations, and spotting
+    unusual changes in farm data.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: eaace100c4d3
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: i-adnanali/dairy-360
+  url: https://github.com/i-adnanali/dairy-360
+  description: Dairy farm management with animal records, veterinary care, vaccination tracking, lifetime
+    reports, milk production and sales, feed, and payroll. AI assistants provide insights and propose
+    actions for human approval, alongside camera-event monitoring.
+  licence: mit
+  date_maj: '2027-01-01'
+  techno: TypeScript
+  popularite: 3
+  mots_cles:
+  - ag-ui
+  - agentic-ai
+  - agriculture
+  - ai-agents
+  - angular
+  - dairy-farm
+  - frigate
+  - human-in-the-loop
+  score: 91
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, dairy'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: Dairy farm management with animal records, veterinary care, vaccination tracking, lifetime reports,
+    milk production and sales, feed, and payroll. AI assistants provide insights and propose actions for
+    human approval,…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: dd0ae2c6c2fc
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: Larryzpl123/ADP
+  url: https://github.com/Larryzpl123/ADP
+  description: AgroDrone Patrol - Autonomous Farm Patrol System
+  licence: mit
+  date_maj: '2027-01-01'
+  techno: Python
+  popularite: 4
+  mots_cles:
+  - agriculture
+  - ai
+  - crop
+  - detection
+  - drone
+  - opencv
+  - python3
+  - yolo
+  score: 89
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, crop'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: AgroDrone Patrol - Autonomous Farm Patrol System
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 092ee9fe717c
+  famille: logiciel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: Field Book
+  url: https://github.com/PhenoApps/Field-Book
+  description: Open-source Android app for collecting phenotypic data in field research plots.
+  licence: gpl-2.0
+  date_maj: '2026-12-28'
+  techno: Kotlin
+  popularite: 89
+  mots_cles:
+  - Crop Modeling, Phenotyping, and Pathology
+  score: 87
+  raisons:
+  - licence gpl-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : crop'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2027-01-01'
+  publier: true
+  resume: Open-source Android app for collecting phenotypic data in field research plots.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 77764c731486
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: Zul-Qarnain/field-shift
+  url: https://github.com/Zul-Qarnain/field-shift
+  description: 'Field Shift: crop-rotation plans for Bangladeshi farmers from NASA Earth data (NASA Space
+    Apps 2026, Team Orion)'
+  licence: apache-2.0
+  date_maj: '2026-12-31'
+  techno: TypeScript
+  popularite: 3
+  mots_cles:
+  - agriculture
+  - bangla
+  - bangladesh
+  - climate-adaptation
+  - crop-rotation
+  - decision-support
+  - earth-observation
+  - food-security
+  score: 85
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farmer'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 'Field Shift: crop-rotation plans for Bangladeshi farmers from NASA Earth data (NASA Space Apps
+    2026, Team Orion)'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 09df834ed8e3
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: chuck00lin/LCR-GS-Plant-Extraction
+  url: https://github.com/chuck00lin/LCR-GS-Plant-Extraction
+  description: Extract individual plants from 3D Gaussian splatting scenes with a few image masks. CPU
+    extraction, an offline mask editor and two greenhouse examples.
+  licence: apache-2.0
+  date_maj: '2026-12-26'
+  techno: Python
+  popularite: 4
+  mots_cles:
+  - 3d-gaussian-splatting
+  - 3dgs
+  - colmap
+  - computer-vision
+  - plant-phenotyping
+  - plant-segmentation
+  - point-cloud
+  - precision-agriculture
+  score: 82
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, greenhouse'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: Extract individual plants from 3D Gaussian splatting scenes with a few image masks. CPU extraction,
+    an offline mask editor and two greenhouse examples.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b97912d9c9bc
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: rajshekharbind/SupplyShield-AI
+  url: https://github.com/rajshekharbind/SupplyShield-AI
+  description: Open-source, local-first Agentic AI platform for perishable food supply-chain monitoring,
+    spoilage-risk prediction, warehouse/buyer matching, and human-approved food rescue.
+  licence: apache-2.0
+  date_maj: '2027-01-01'
+  techno: Python
+  popularite: 3
+  mots_cles:
+  - agentic-ai
+  - agriculture
+  - cold-chain
+  - fastapi
+  - food-waste
+  - good-first-issues
+  - langgraph
+  - mcp
+  score: 79
+  raisons:
+  - licence apache-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, food'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: Open-source, local-first Agentic AI platform for perishable food supply-chain monitoring, spoilage-risk
+    prediction, warehouse/buyer matching, and human-approved food rescue.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 82e48f8a369c
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: yogeshhk/FrugalAI
+  url: https://github.com/yogeshhk/FrugalAI
+  description: 'Small Indian-language AI models on your own CPU laptop: offline RAG, LoRA fine-tuning,
+    voice forms and a farmer-query reader.'
+  licence: mit
+  date_maj: '2026-12-31'
+  techno: Python
+  popularite: 14
+  mots_cles:
+  - agriculture
+  - cpu-inference
+  - edge-ai
+  - fine-tuning
+  - frugal-ai
+  - gguf
+  - hindi
+  - india
+  score: 79
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 'Small Indian-language AI models on your own CPU laptop: offline RAG, LoRA fine-tuning, voice
+    forms and a farmer-query reader.'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: c320e5d2fa34
+  famille: logiciel
+  relecteur: alaabenfatma
+  source: github-agri
+  titre: songgaozzz/econ-calendar
+  url: https://github.com/songgaozzz/econ-calendar
+  description: 全球财经日历：每日更新的美/巴/阿/中宏观日报、指标图表、汇率地图与进口国政策宽表 | Daily global macro & agri econ calendar
+  licence: mit
+  date_maj: '2026-12-31'
+  techno: HTML
+  popularite: 11
+  mots_cles:
+  - agriculture
+  - argentina
+  - brazil
+  - china
+  - commodities
+  - econ-calendar
+  - economic-calendar
+  - forex
+  score: 79
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 全球财经日历：每日更新的美/巴/阿/中宏观日报、指标图表、汇率地图与进口国政策宽表 | Daily global macro & agri econ calendar
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: b6911b06e3ea
+  famille: materiel
+  relecteur: ionosphere bertrandgorge
+  source: liste-awesome-agriculture
+  curation: awesome-agriculture
+  titre: insect-monitor
+  url: https://github.com/Duron204/insect-monitor
+  description: Early-stage pest monitoring system for Raspberry Pi 5 with local YOLO11 detection, alerts,
+    statistics and reports. The web interface is in Chinese only; the model weights are AGPL-3.0.
+  licence: mit
+  date_maj: '2026-12-28'
+  techno: Python
+  popularite: 3
+  mots_cles:
+  - IoT, Hardware
+  - agriculture
+  - edge-ai
+  - fastapi
+  - object-detection
+  - onnx
+  - onnxruntime
+  - pest-detection
+  score: 86
+  raisons:
+  - licence mit
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture'
+  - retenu par la liste awesome-agriculture
+  propose_le: '2027-01-01'
+  publier: true
+  resume: Early-stage pest monitoring system for Raspberry Pi 5 with local YOLO11 detection, alerts, statistics
+    and reports. The web interface is in Chinese only; the model weights are AGPL-3.0.
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 9157a0206dd0
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: NUTS 2-Level Data for Organic and Conventional Agricultural Activities in the European Union
+    (2010-2020)
+  url: https://doi.org/10.5281/zenodo.25762322
+  description: 'What the dataset contains Area (ha) and livestock numbers (heads) for 49 crop and livestock
+    activities. Disaggregation by farming system (organic, conventional, total). Available for 214 NUTS
+    2 regions of the EU-27 for the years 2010 and 2020. Provided in long-format CSV and GAMS-compatible
+    GDX files. Data sources Primary source: Integrated Farm Statistics (IFS) from Eurostat (ad-hoc request
+    withi'
+  licence: cc-by-4.0
+  date_maj: '2026-12-30'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : farm, farming, livestock, crop'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: What the dataset contains Area (ha) and livestock numbers (heads) for 49 crop and livestock
+    activities. Disaggregation by farming system (organic, conventional, total). Available for 214 NUTS
+    2 regions of the EU-27…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4bd4d2a47d5d
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Multi-Sensor High-Throughput Phenotyping Dataset of Hydroponic Lettuce under Variable Fertigation
+    Conditions
+  url: https://doi.org/10.5281/zenodo.25757685
+  description: A multimodal high-throughput phenotyping dataset of hydroponically grown looseleaf lettuce
+    (Lactuca sativa L.) acquired in a semi-controlled glasshouse under variable fertigation conditions.
+    The dataset provides repeated measurements from transplanting to harvest over a 42-day crop cycle,
+    enabling analysis of temporal changes in lettuce growth and development. The experiment included 45
+    plants fro
+  licence: cc-by-4.0
+  date_maj: '2026-12-29'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - lettuce
+  - hydroponics
+  - controlled environment agriculture
+  - precision horticulture
+  - crop growth modeling
+  - stics
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, horticulture, crop, harvest'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: A multimodal high-throughput phenotyping dataset of hydroponically grown looseleaf lettuce (Lactuca
+    sativa L.) acquired in a semi-controlled glasshouse under variable fertigation conditions. The dataset
+    provides…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: ce4754bdbc54
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: pinxetiss/bf-I01-crop-farming-v2
+  url: https://huggingface.co/datasets/pinxetiss/bf-I01-crop-farming-v2
+  description: 'Backpropagation-Free Challenge: I01 — Crop farming (English, Standard) Modern open-access
+    passages from 2015-2026 on crop farming: agronomy, crop production, cereals, horticulture, soil fertility,
+    irrigation, fertilisation, plant breeding, and farm management. File: submission.jsonl'
+  licence: cc-by-4.0
+  date_maj: '2026-12-29'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - backpropagation-free-challenge
+  - I01
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agronomy, farm, farming, horticulture, crop, fertilisation'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 'Backpropagation-Free Challenge: I01 — Crop farming (English, Standard) Modern open-access passages
+    from 2015-2026 on crop farming: agronomy, crop production, cereals, horticulture, soil fertility,
+    irrigation,…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 77a8be83515c
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: pinxetiss/bf-I01-crop-farming
+  url: https://huggingface.co/datasets/pinxetiss/bf-I01-crop-farming
+  description: 'Backpropagation-Free Challenge: I01 — Crop farming (English, Standard) Peer-reviewed open-access
+    agronomy and crop farming review passages covering cereal, legume, oilseed, root, horticultural and
+    industrial crops, soil fertility, irrigation, pest and disease management, breeding, and'
+  licence: cc-by-4.0
+  date_maj: '2026-12-28'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - backpropagation-free-challenge
+  - I01
+  score: 92
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agronomy, farm, farming, crop, irrigation, soil'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 'Backpropagation-Free Challenge: I01 — Crop farming (English, Standard) Peer-reviewed open-access
+    agronomy and crop farming review passages covering cereal, legume, oilseed, root, horticultural and
+    industrial crops,…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 550eb3ed4525
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: xoople/analemma-croptype-ss
+  url: https://huggingface.co/datasets/xoople/analemma-croptype-ss
+  description: 'ANALEMMA: Crop Type Mapping, South Sudan A mirror of the Sentinel-1 and Sentinel-2 part
+    of the South Sudan crop type segmentation dataset of Rustowicz et al., restricted to the 687 chips
+    of the official train, validation and test partition. It is one of the datasets of ANALEMMA, a tem'
+  licence: cc-by-sa-4.0
+  date_maj: '2026-12-22'
+  techno: ''
+  popularite: 4
+  mots_cles:
+  - earth-observation
+  - remote-sensing
+  - satellite-image-time-series
+  - sentinel-1
+  - sentinel-2
+  - crop-type-mapping
+  - agriculture
+  - smallholder-farms
+  score: 92
+  raisons:
+  - licence cc-by-sa-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farm, crop, remote-sensing'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 'ANALEMMA: Crop Type Mapping, South Sudan A mirror of the Sentinel-1 and Sentinel-2 part of
+    the South Sudan crop type segmentation dataset of Rustowicz et al., restricted to the 687 chips of
+    the official train,…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 522ae226b0bc
+  famille: donnees
+  relecteur: bertrandgorge
+  source: datagouv-agriculture
+  titre: 'Chartes riverains : situation de la charte pesticides de chaque département (Mitoyens)'
+  url: https://www.data.gouv.fr/datasets/chartes-riverains-situation-de-la-charte-pesticides-de-chaque-departement-mitoyens
+  description: '[Mitoyens](https://mitoyens.fr/?utm_source=datagouv&utm_medium=jeu&utm_campaign=chartes)
+    recense les chartes d’engagements des utilisateurs agricoles de produits phytopharmaceutiques (dites
+    « chartes riverains ») dans les 101 départements français. Le registre distingue la dernière charte
+    documentée de sa situation juridique actuelle. Une situation « à vérifier » ne signifie pas qu’aucune
+    charte n'
+  licence: etalab-2.0
+  date_maj: '2026-12-23'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - agriculture
+  - charte-riverains
+  - epandage
+  - justice-administrative
+  - pesticides
+  - prefecture
+  - produits-phytopharmaceutiques
+  - riverains
+  score: 91
+  raisons:
+  - licence etalab-2.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agricole, agriculture, pesticide'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: '[Mitoyens](https://mitoyens.fr/?utm_source=datagouv&utm_medium=jeu&utm_campaign=chartes) recense
+    les chartes d’engagements des utilisateurs agricoles de produits phytopharmaceutiques (dites « chartes
+    riverains »)…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 74434881eb24
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: JunhoKang/bpf-i01-crop-farming-en-small-v1
+  url: https://huggingface.co/datasets/JunhoKang/bpf-i01-crop-farming-en-small-v1
+  description: 'Backpropagation-Free Challenge submission: I01 Crop farming (en) Slot: I01 (Crop farming)
+    Language: en Division: small Origin: open (every row) Rows: 1,951; file size: 2,885,445 bytes Licenses
+    used: CC-BY (1,866 rows), CC0 (85 rows) Sources Paragraph-level prose excer'
+  licence: cc-by-4.0
+  date_maj: '2026-12-30'
+  techno: ''
+  popularite: 1
+  mots_cles: []
+  score: 91
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : farm, farming, crop'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 'Backpropagation-Free Challenge submission: I01 Crop farming (en) Slot: I01 (Crop farming) Language:
+    en Division: small Origin: open (every row) Rows: 1,951; file size: 2,885,445 bytes Licenses used:
+    CC-BY (1,866…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 9a85676d74e1
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: kwn00/bpf-i01-crop-farming-en-standard-v6
+  url: https://huggingface.co/datasets/kwn00/bpf-i01-crop-farming-en-standard-v6
+  description: 'Crop farming Mixed Open Corpus v6 An English pretraining corpus for the VIDraft Backpropagation-Free
+    Challenge, slot I01 Crop farming, Standard (30 MB) division. It mixes two kinds of openly licensed
+    text: Cleaned excerpts from open-access research articles in Europe PMC / PubMed Cen'
+  licence: cc-by-4.0
+  date_maj: '2026-12-30'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - backpropagation-free-challenge
+  - egnium
+  score: 91
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : farm, farming, crop'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 'Crop farming Mixed Open Corpus v6 An English pretraining corpus for the VIDraft Backpropagation-Free
+    Challenge, slot I01 Crop farming, Standard (30 MB) division. It mixes two kinds of openly licensed
+    text: Cleaned…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 1efe467d9e1e
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: kwn00/bpf-i01-crop-farming-en-standard-v5
+  url: https://huggingface.co/datasets/kwn00/bpf-i01-crop-farming-en-standard-v5
+  description: 'Crop farming Mixed Open Corpus v5 An English pretraining corpus for the VIDraft Backpropagation-Free
+    Challenge, slot I01 Crop farming, Standard (30 MB) division. It mixes two kinds of openly licensed
+    text: Cleaned excerpts from open-access research articles in Europe PMC / PubMed Cen'
+  licence: cc-by-4.0
+  date_maj: '2026-12-30'
+  techno: ''
+  popularite: 1
+  mots_cles:
+  - backpropagation-free-challenge
+  - egnium
+  score: 91
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : farm, farming, crop'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 'Crop farming Mixed Open Corpus v5 An English pretraining corpus for the VIDraft Backpropagation-Free
+    Challenge, slot I01 Crop farming, Standard (30 MB) division. It mixes two kinds of openly licensed
+    text: Cleaned…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: 4b04bb7ff006
+  famille: donnees
+  relecteur: ionosphere
+  source: hf-datasets-agri
+  titre: kwn00/bpf-i01-crop-farming-en-standard-v2
+  url: https://huggingface.co/datasets/kwn00/bpf-i01-crop-farming-en-standard-v2
+  description: Crop farming Open Literature v2 An English pretraining corpus for the VIDraft Backpropagation-Free
+    Challenge, slot I01 Crop farming, Standard (30 MB) division. The text consists of cleaned excerpts
+    (abstracts and body sections) from 6423 open-access articles indexed in Europe PMC / Pu
+  licence: cc-by-4.0
+  date_maj: '2026-12-29'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - backpropagation-free-challenge
+  - egnium
+  score: 91
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : farm, farming, crop'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: Crop farming Open Literature v2 An English pretraining corpus for the VIDraft Backpropagation-Free
+    Challenge, slot I01 Crop farming, Standard (30 MB) division. The text consists of cleaned excerpts
+    (abstracts and…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: a974dea29f61
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'EO evidence for field decisions: data, scripts and review forms'
+  url: https://doi.org/10.5281/zenodo.25863054
+  description: 'Data, scripts and blank review forms that accompany the paper "Observe, Interpret, Decide,
+    Verify: A Low-Connectivity Earth Observation Framework for Precision Agriculture Education in Nigerian
+    Secondary Schools" (K. I. Nwazue, G. G. Festa, Ch M. Awais, M. Reggiannini, D. Moroni; submitted to
+    IEEE IGARSS 2027). The paper derives from the project work of Kelechi I. Nwazue, Master AGRITECH EU
+    II "Di'
+  licence: cc-by-4.0
+  date_maj: '2027-01-01'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, agritech'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 'Data, scripts and blank review forms that accompany the paper "Observe, Interpret, Decide,
+    Verify: A Low-Connectivity Earth Observation Framework for Precision Agriculture Education in Nigerian
+    Secondary Schools" (K.…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: f2b1cec36686
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'SEEDTRACE field sensing station: soil and weather measurements from an organic farm in Cyprus,
+    28 September - 7 December 2026'
+  url: https://doi.org/10.5281/zenodo.25824963
+  description: 70 days (28 September - 7 December 2026) of measurements from one solar-powered SEEDTRACE
+    sensing station in an open field of an organic farm in the Limassol district, Cyprus. Every 20 minutes
+    the station recorded air temperature, relative humidity and pressure, light, wind speed, and root-zone
+    soil moisture, temperature, pH and electrical conductivity, and sent them over 4G to a cloud database.
+    T
+  licence: cc-by-4.0
+  date_maj: '2026-12-31'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - soil moisture
+  - soil electrical conductivity
+  - soil pH
+  - microclimate
+  - air temperature
+  - low-cost sensors
+  - IoT
+  - LTE
+  score: 85
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : farm, soil, weather'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 70 days (28 September - 7 December 2026) of measurements from one solar-powered SEEDTRACE sensing
+    station in an open field of an organic farm in the Limassol district, Cyprus. Every 20 minutes the
+    station recorded…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: ae1c2c33d784
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'Dataset and analysis code for: Quantifying perception–practice gaps in climate-relevant agriculture:
+    A paired analysis of farmers'' responses in the Western Hima'
+  url: https://doi.org/10.5281/zenodo.25833346
+  description: ''
+  licence: cc-by-4.0
+  date_maj: '2026-12-31'
+  techno: ''
+  popularite: 0
+  mots_cles: []
+  score: 83
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, farmer'
+  propose_le: '2027-01-01'
+  publier: false
+  resume: ''
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: c190cb222a2c
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: 'IoT-Based Crop Monitoring Systems for Productivity in Smart Agriculture: Systematic Mapping
+    Dataset and Analysis Code'
+  url: https://doi.org/10.5281/zenodo.25817653
+  description: 'This repository contains the dataset and Python analysis code associated with the systematic
+    mapping study entitled &ldquo;IoT-based crop monitoring systems for productivity in Smart Agriculture:
+    A systematic mapping study.&rdquo; The study examines Internet of Things (IoT)-based crop monitoring
+    systems in Smart Agriculture, focusing on agricultural applications, artificial intelligence (AI)
+    integ'
+  licence: cc-by-4.0
+  date_maj: '2026-12-31'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - Smart agriculture
+  - Internet of Things
+  - Artificial intelligence
+  - Crop monitoring
+  - Crop productivity
+  - Systematic mapping
+  - Decision support systems
+  - Reproducible research
+  score: 82
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : agriculture, crop'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: 'This repository contains the dataset and Python analysis code associated with the systematic
+    mapping study entitled &ldquo;IoT-based crop monitoring systems for productivity in Smart Agriculture:
+    A systematic mapping…'
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+- id: aa0726617f70
+  famille: donnees
+  relecteur: bertrandgorge
+  source: zenodo-agri
+  titre: Data and code for "Rice Roots Favor Clade I nosZ Denitrifiers and Enrich High-Risk Antibiotic
+    Resistance Genes outside Recovered Denitrifier Genomes"
+  url: https://doi.org/10.5281/zenodo.25857162
+  description: 'Metagenome-assembled genomes, figure source data, analysis and figure scripts, and pipeline
+    scripts for a study of paired rhizosphere and bulk-soil metagenomes from 18 fertilized rice columns
+    and nine paddy field plots. The archive contains 106 metagenome-assembled genomes with their metadata,
+    the source tables and scripts for the main figures and most supporting figures, the pipeline scripts
+    for '
+  licence: cc-by-4.0
+  date_maj: '2027-01-01'
+  techno: ''
+  popularite: 0
+  mots_cles:
+  - denitrification
+  - nosZ clades
+  - antibiotic resistance genes
+  - rhizosphere
+  - paddy soil
+  - organic fertilizer
+  - metagenome-assembled genomes
+  score: 79
+  raisons:
+  - licence cc-by-4.0
+  - actif (moins de 3 mois)
+  - 'vocabulaire : fertilizer, soil'
+  propose_le: '2027-01-01'
+  publier: true
+  resume: Metagenome-assembled genomes, figure source data, analysis and figure scripts, and pipeline
+    scripts for a study of paired rhizosphere and bulk-soil metagenomes from 18 fertilized rice columns
+    and nine paddy field…
+  interet: ''
+  pertinence: inconnu
+  redige_par: aucun
+resume_genere_le: 2027-01-01 13:31
